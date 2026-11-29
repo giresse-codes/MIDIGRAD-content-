@@ -7,19 +7,33 @@ dossier, pjson, sortie = sys.argv[1:4]
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(pjson))) + "/.."
 SONS = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../sons"))
 d = json.load(open(pjson)); A = d["ancres"]; fin_voix = d["finVoix"]
-CARTE = fin_voix + 0.25; DUREE = CARTE + 3
+CARTE = fin_voix + 0.25; DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
 voix = next(os.path.join(dossier, f) for f in ("voix.wav", "voix.mp3") if os.path.exists(os.path.join(dossier, f)))
 
-# (fichier, instant, durée max, volume linéaire, fondu de sortie)
-BRUITAGES = [
-    ("coeur", A["serrecoeur"] - 0.1, 2.4, 0.25, 0.8),        # le cœur se serre
-    ("magie-lumiere", A["verset1"] + 0.3, 3.0, 0.22, 1.0),   # rayon de lumière (Colossiens)
-    ("magie-lumiere", A["regarde"], 3.0, 0.22, 1.0),         # la croix apparaît
-    ("magie-lumiere", A["regarder"] + 0.2, 3.0, 0.2, 1.0),   # regarder à Dieu : lumière
-    ("magie-lumiere", A["benis"], 2.5, 0.18, 1.0),           # bénédiction finale
-    ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
-    # MANQUANTS (voir sons/LISTE.md) : chaine.mp3 (≈ A["serre"]), chaine-brisee.mp3 (≈ A["liberer"])
-]
+# (fichier, instant, durée max, volume linéaire, fondu de sortie) — une liste par prédication (nom du json : p01, p02…)
+def bruitages(n):
+    if n == "p01":
+        return [
+            ("coeur", A["serrecoeur"] - 0.1, 2.4, 0.25, 0.8),        # le cœur se serre
+            ("magie-lumiere", A["verset1"] + 0.3, 3.0, 0.22, 1.0),   # rayon de lumière (Colossiens)
+            ("magie-lumiere", A["regarde"], 3.0, 0.22, 1.0),         # la croix apparaît
+            ("magie-lumiere", A["regarder"] + 0.2, 3.0, 0.2, 1.0),   # regarder à Dieu : lumière
+            ("magie-lumiere", A["benis"], 2.5, 0.18, 1.0),           # bénédiction finale
+            ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
+            # MANQUANTS (voir sons/LISTE.md) : chaine.mp3 (≈ A["serre"]), chaine-brisee.mp3 (≈ A["liberer"])
+        ]
+    if n == "p02":
+        return [
+            ("magie-lumiere", A["jesus"], 3.0, 0.2, 1.0),            # la croix se dessine
+            ("porte-fermeture", A["porte"] + 0.7, 1.6, 0.22, 0.4),   # la porte se ferme (claquement ≈ fin de l'animation)
+            ("magie-lumiere", A["solution"], 3.0, 0.2, 1.0),         # la solution : la croix
+            ("magie-lumiere", A["gratuit"] + 0.5, 2.5, 0.18, 1.0),   # gratuitement justifiés : cœur vert
+            ("magie-lumiere", A["aboli"], 3.0, 0.2, 1.0),            # aboli par un seul : rayon or
+            ("magie-lumiere", A["foi"], 2.5, 0.2, 1.0),              # par la foi : rayon or
+            ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
+        ]
+    raise SystemExit(f"BRUITAGES à définir pour {n}")
+BRUITAGES = bruitages(os.path.splitext(os.path.basename(pjson))[0])
 
 def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True, check=True)

@@ -12,6 +12,8 @@ Aucun son n'est fabriqué : s'il manque, il est listé ici et le moment reste sa
 | logo-reveal.mp3 | Carte MIDIGRAD de fin |
 | souffle.mp3 | Souffle doux (réserve) |
 | vent-doux.mp3 | Nappe de vent léger (réserve) |
+| porte-ouverture-fermeture.mp3 | Porte qui s'ouvre puis se ferme (Freesound, « main door opening closing 38280 ») : fichier d'origine |
+| porte-fermeture.mp3 | Extrait 3,0 s → 4,6 s du précédent (la fermeture seule, fondus doux) : prédication n° 2, la porte se ferme |
 
 Le dossier `sons/` de Studio-pov (branche studio-finance) ne contient encore aucun fichier (seulement `.gitkeep`).
 

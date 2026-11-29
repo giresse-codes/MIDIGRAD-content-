@@ -11,7 +11,7 @@ Tout ce format vit sur la branche `predications-courtes`. **Pour chaque nouvelle
 2. **Transcription** : transcris la voix avec faster-whisper (horodatage par mot). **C'est la VOIX qui compte** : compare-la au texte fourni et signale toutes les différences (mots changés, phrases absentes ou ajoutées).
 3. **Texte d'écran** : écris `predications/NN-<titre>/texte-ecran.txt` (version de la voix, sans balises `[ ]`) :
    - une ligne = un bloc : `haut :: …` (texte en haut), `verset=REFERENCE :: …` (carte de verset), `citation>ancre :: …` (mots qui restent affichés en or jusqu'à l'ancre) ;
-   - `/` = retour à la ligne (24 caractères max par ligne, 4 lignes max) ; préfixes de couleur `o:` or, `r:` rouge, `v:` vert, `b:` bleu (1 ou 2 mots-clés par phrase) ; `MOT@nom` = ancre de synchro pour les animations.
+   - `/` = retour à la ligne (24 caractères max par ligne, 4 lignes max) ; préfixes de couleur `o:` or, `r:` rouge, `v:` vert, `b:` bleu (1 ou 2 mots-clés par phrase) ; `MOT@nom` = ancre de synchro pour les animations ; `~MOT` = mot dit par la voix (aligné) mais jamais affiché ; `contact :: …` = ligne de la carte contacts (1re ligne « POUR TOUTE QUESTION », puis libellé / numéro).
 4. **Horodatage précis** (obligatoire, ±3 images) : alignement forcé wav2vec2 du texte sur la voix :
    `python3 predications-studio/outils/aligner.py <voix> <texte-ecran.txt> predications/NN-…/mots-voix.json`
    (whisper large-v3 est décalé d'environ 4 images : ne l'utilise pas seul pour les temps ; recoupe avec whisper medium).
@@ -77,3 +77,4 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 | N° | Titre | Versets |
 |---|---|---|
 | 01 | La chaîne du pardon | Colossiens 3:13 ; Genèse 50:20 |
+| 02 | On va tous aller en enfer ? | Romains 3:19, 3:20, 3:23, 3:24, 3:10-12 ; Romains 10:9 ; Actes 16:31 |

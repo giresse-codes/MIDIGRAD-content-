@@ -5,7 +5,10 @@ import numpy as np, torch, torchaudio.functional as F
 from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 voix, texte, sortie = sys.argv[1:4]
 MOD = "jonatasgrosman/wav2vec2-large-xlsr-53-french"
-CH = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt"}
+CH = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt", "19": "dix-neuf", "23": "vingt-trois", "10": "dix",
+      "12": "douze", "9": "neuf", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
+      "71": "soixante et onze", "30": "trente", "80": "quatre-vingts", "90": "quatre-vingt-dix",
+      "678": "six cent soixante-dix-huit", "847": "huit cent quarante-sept", "999": "neuf cent quatre-vingt-dix-neuf"}
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", voix, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
 audio = np.frombuffer(raw, dtype=np.float32)
 proc = Wav2Vec2Processor.from_pretrained(MOD); model = Wav2Vec2ForCTC.from_pretrained(MOD).eval()
@@ -14,8 +17,8 @@ mots = []
 for l in open(texte, encoding="utf-8"):
     if not l.strip() or l.startswith("#"): continue
     for tok in l.split("::", 1)[1].replace("/", " ").split():
-        tok = re.sub(r"^[rovbg]:", "", tok).split("@")[0]
-        parle = CH.get(re.sub(r"\D", "", tok), None) if re.search(r"\d", tok) else tok
+        tok = re.sub(r"^[rovbg]:", "", tok.lstrip("~")).split("@")[0]
+        parle = ("plus " if tok.startswith("+") else "") + CH[re.sub(r"\D", "", tok)] if re.search(r"\d", tok) else tok
         s = parle.lower().replace("œ", "oe").replace("’", "'")
         ids = [vocab[c] for c in s if c in vocab and c not in "|"]
         if not ids:  # essai sans accents

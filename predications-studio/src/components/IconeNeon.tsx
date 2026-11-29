@@ -299,3 +299,78 @@ export const Partage: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) =>
     <Trait d="M -60 -40 C -30 -100 30 -100 60 -40 M 60 -40 L 40 -50 M 60 -40 L 66 -62" couleur={couleur} trace={trace} />
   </N>
 );
+
+// ——— Porte (cadre néon, battant qui se ferme ; lumière or derrière quand elle est ouverte) ————
+export const Porte: React.FC<IconeProps & {ouvert?: number; lumiere?: string}> = ({couleur = C.blanc, trace = 1, ouvert = 0, lumiere = C.or}) => {
+  const L = 190;
+  const H = 360;
+  const w = L * (1 - 0.8 * ouvert); // largeur apparente du battant (charnière à gauche)
+  const k = 26 * ouvert; // perspective : le bord libre se rapproche
+  return (
+    <>
+      {ouvert > 0.02 && (
+        <>
+          <rect x={-L / 2 + 6} y={-H + 6} width={L - 12} height={H - 6} fill={lumiere} opacity={0.22 * ouvert} />
+          <rect x={-L / 2} y={-H} width={L} height={H} fill={lumiere} opacity={0.18 * ouvert} style={{filter: 'blur(28px)'}} />
+        </>
+      )}
+      <N couleur={couleur}>
+        <Trait d={`M ${-L / 2 - 16} 0 L ${-L / 2 - 16} ${-H - 16} L ${L / 2 + 16} ${-H - 16} L ${L / 2 + 16} 0`} couleur={couleur} trace={trace} ep={6} />
+        <Trait
+          d={`M ${-L / 2} 0 L ${-L / 2} ${-H} L ${-L / 2 + w} ${-H + k} L ${-L / 2 + w} ${-k * 0.4} Z`}
+          couleur={couleur}
+          trace={trace}
+          fill={0.1}
+          ep={5}
+        />
+        <circle cx={-L / 2 + w - 22 * (1 - 0.7 * ouvert)} cy={-H / 2} r={6} fill={couleur} opacity={trace} />
+      </N>
+    </>
+  );
+};
+
+// ——— Tables de la loi (deux tablettes, dix lignes) ——————————————————
+export const Tablettes: React.FC<IconeProps & {lignes?: number}> = ({couleur = C.blanc, trace = 1, lignes = 1}) => {
+  const tab = (x: number) =>
+    `M ${x - 70} 0 L ${x - 70} -190 C ${x - 70} -250 ${x + 70} -250 ${x + 70} -190 L ${x + 70} 0 Z`;
+  return (
+    <N couleur={couleur} fort={0.8}>
+      <Trait d={tab(-76)} couleur={couleur} trace={trace} fill={0.1} />
+      <Trait d={tab(76)} couleur={couleur} trace={trace} fill={0.1} />
+      {Array.from({length: 10}, (_, i) => {
+        const x = i < 5 ? -76 : 76;
+        const y = -176 + (i % 5) * 34;
+        return <Trait key={i} d={`M ${x - 42} ${y} L ${x + 42} ${y}`} couleur={couleur} trace={Math.max(0, Math.min(1, lignes * 10 - i))} ep={4} opacity={0.75} />;
+      })}
+    </N>
+  );
+};
+
+// ——— Nuage de pensée ——————————————————————————————————————————————
+export const NuagePensee: React.FC<IconeProps> = ({couleur = C.rouge, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait
+      d="M -70 -60 C -100 -60 -104 -100 -80 -112 C -86 -146 -44 -160 -24 -140 C -12 -172 40 -170 46 -138 C 76 -150 104 -120 86 -96 C 110 -84 100 -50 70 -54 C 56 -34 20 -36 6 -50 C -14 -32 -56 -36 -70 -60 Z"
+      couleur={couleur}
+      trace={trace}
+      fill={0.12}
+    />
+    <circle cx={-34} cy={-16} r={11} fill={couleur} fillOpacity={0.12} stroke={couleur} strokeWidth={4} opacity={trace} />
+    <circle cx={-52} cy={14} r={6} fill={couleur} fillOpacity={0.12} stroke={couleur} strokeWidth={3.5} opacity={trace} />
+  </N>
+);
+
+// ——— Point d'interrogation ————————————————————————————————————————
+export const Interrogation: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur} fort={1.2}>
+    <Trait d="M -62 -250 C -62 -310 62 -318 62 -248 C 62 -196 0 -192 0 -130 L 0 -96" couleur={couleur} trace={trace} ep={14} />
+    <circle cx={0} cy={-38} r={13} fill={couleur} opacity={Math.max(0, trace * 2 - 1)} />
+  </N>
+);
+
+// ——— Trait de commandement (petit trait vertical, pour compter) ———————
+export const TraitLoi: React.FC<{x: number; y: number; couleur: string; o?: number; h?: number}> = ({x, y, couleur, o = 1, h = 64}) => (
+  <g opacity={o} style={halo(couleur, 0.8)}>
+    <line x1={x} y1={y} x2={x} y2={y - h} stroke={couleur} strokeWidth={9} strokeLinecap="round" />
+  </g>
+);

@@ -5,7 +5,9 @@ import {AuSol, EnLAir, Scene} from '../components/Scene';
 import {Bonhomme, calculer, marche, melange, Pose, POSES} from '../components/Bonhomme';
 import {Bible, Cadenas, Chaine, Coeur, Croix, Poids, Puits, Rayon, SacGrain} from '../components/IconeNeon';
 import {CarteVerset, Citation, Phrase, TexteHaut, usePolice} from '../components/Texte';
-import {CarteMidigrad, FonduNoir} from '../components/CarteMidigrad';
+import {CARTE_DUREE, CarteMidigrad, FonduNoir} from '../components/CarteMidigrad';
+import {CarteContacts} from '../components/CarteContacts';
+import {Filigrane} from '../components/Filigrane';
 import {C, clamp01, lerp, prog, SOL} from '../style';
 
 // « La chaîne du pardon » — prédication courte n° 1
@@ -25,8 +27,8 @@ export const T = {
   s9: A.scene9 - 0.2,
 };
 export const FIN_VOIX = data.finVoix;
-export const CARTE = FIN_VOIX + 0.25; // carte MIDIGRAD (2 s)
-export const NOIR = CARTE + 2; // puis 1 s de noir
+export const CARTE = FIN_VOIX + 0.25; // carte MIDIGRAD (3 s, avec « PRODUIT PAR GENESIS STUDIO »)
+export const NOIR = CARTE + CARTE_DUREE; // puis 1 s de noir
 export const DUREE = NOIR + 1;
 
 const pose = (nom: keyof typeof POSES) => POSES[nom];
@@ -358,6 +360,9 @@ export const Predication01: React.FC = () => {
       )}
       <FonduNoir coupures={Object.values(T).concat([CARTE])} debut={0} finNoir={NOIR} />
       <TexteHaut phrases={PHRASES} coupure={CARTE - 0.05} />
+      {/* pas de carte contacts : la voix de la n° 1 ne lit pas les numéros (le composant ne rend alors rien) */}
+      <CarteContacts phrases={PHRASES} fin={FIN_VOIX} />
+      <Filigrane fin={CARTE} />
       <CarteMidigrad debut={CARTE} />
     </AbsoluteFill>
   );

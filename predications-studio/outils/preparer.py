@@ -3,7 +3,10 @@ Usage : python3 preparer.py mots.json texte-ecran.txt sortie.json
 Alignement caractère par caractère (difflib), insensible aux accents / ponctuation / chiffres écrits."""
 import json, re, sys, unicodedata, difflib
 
-CHIFFRES = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt"}
+CHIFFRES = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt", "19": "dix-neuf", "23": "vingt-trois", "10": "dix",
+      "12": "douze", "9": "neuf", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
+      "71": "soixante et onze", "30": "trente", "80": "quatre-vingts", "90": "quatre-vingt-dix",
+      "678": "six cent soixante-dix-huit", "847": "huit cent quarante-sept", "999": "neuf cent quatre-vingt-dix-neuf"}
 
 def norm(s):
     s = s.lower()
@@ -38,11 +41,13 @@ for l in lignes:
         ligne = []
         for tok in seg.split():
             c = "w"
+            cache = tok.startswith("~")  # ~MOT : dit par la voix, aligné, mais jamais affiché
+            tok = tok.lstrip("~")
             m = re.match(r"^([rovbg]):(.+)$", tok)
             if m: c, tok = m.group(1), m.group(2)
             ancre = None
             if "@" in tok: tok, ancre = tok.split("@", 1)
-            j = {"t": tok, "c": c, "ancre": ancre}
+            j = {"t": tok, "c": c, "ancre": ancre, "cache": cache}
             ligne.append(j); jetons.append(j)
         lines.append(ligne)
     phrases.append({"zone": zone, "ref": ref, "lines": lines, "jusqua": jusqua})
@@ -98,8 +103,10 @@ for p in phrases:
     toks = [j for l in p["lines"] for j in l]
     for j in toks:
         if j["ancre"]: ancres[j["ancre"]] = round(j["s"], 3)
-    out.append({"zone": p["zone"], "ref": p["ref"], "jusqua": p["jusqua"], "start": round(toks[0]["s"], 3),
-                "lines": [[{"t": j["t"], "c": j["c"], "s": round(j["s"], 3)} for j in l] for l in p["lines"]]})
+    vis = [j for j in toks if not j["cache"]] or toks
+    lines = [[{"t": j["t"], "c": j["c"], "s": round(j["s"], 3)} for j in l if not j["cache"]] for l in p["lines"]]
+    out.append({"zone": p["zone"], "ref": p["ref"], "jusqua": p["jusqua"], "start": round(vis[0]["s"], 3),
+                "lines": [l for l in lines if l]})
 # fin de chaque phrase : début de la phrase suivante de la même zone, ou dernier mot + 2,5 s
 for i, p in enumerate(out):
     dern = max(w["s"] for l in p["lines"] for w in l)

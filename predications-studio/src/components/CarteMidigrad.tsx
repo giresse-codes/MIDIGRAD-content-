@@ -3,8 +3,13 @@ import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoCon
 import {C, MONO, W} from '../style';
 import {Scene} from './Scene';
 
-/** Carte de fin MIDIGRAD (2 s) : logo en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD ». `debut` en secondes. */
-export const CarteMidigrad: React.FC<{debut: number; duree?: number}> = ({debut, duree = 2}) => {
+/**
+ * Carte de fin MIDIGRAD (3 s) : logo détouré en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD » ;
+ * en bas, petit et sobre : logo Genesis Studio blanc (~120 px, 70 %) + « PRODUIT PAR GENESIS STUDIO » (gris clair, 22 px).
+ * `debut` en secondes.
+ */
+export const CARTE_DUREE = 3;
+export const CarteMidigrad: React.FC<{debut: number; duree?: number}> = ({debut, duree = CARTE_DUREE}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = f / fps - debut;
@@ -30,22 +35,18 @@ export const CarteMidigrad: React.FC<{debut: number; duree?: number}> = ({debut,
           opacity: lueur,
         }}
       />
-      <div
+      <Img
+        src={staticFile('logo-midigrad-detoure.png')}
         style={{
           position: 'absolute',
           left: W / 2 - D / 2,
           top: 820 - D / 2,
           width: D,
           height: D,
-          borderRadius: '50%',
-          overflow: 'hidden',
           transform: `scale(${echelle})`,
-          boxShadow: `0 0 ${40 * lueur}px ${C.or}66`,
-          filter: `brightness(${0.82 + 0.1 * lueur}) saturate(0.85)`,
+          filter: `drop-shadow(0 0 ${30 * lueur}px ${C.or}66) brightness(${0.82 + 0.1 * lueur}) saturate(0.85)`,
         }}
-      >
-        <Img src={staticFile('logo-midigrad.png')} style={{width: '104%', height: '104%', marginLeft: '-2%', marginTop: '-2%'}} />
-      </div>
+      />
       <div
         style={{
           position: 'absolute',
@@ -61,6 +62,11 @@ export const CarteMidigrad: React.FC<{debut: number; duree?: number}> = ({debut,
         }}
       >
         EUD — CONSISTOIRE <span style={{color: C.or, textShadow: `0 0 14px ${C.or}66`}}>MIDIGRAD</span>
+      </div>
+      {/* mention de production (Genesis Studio) */}
+      <div style={{position: 'absolute', top: 1540, width: W, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: oTexte}}>
+        <Img src={staticFile('logo-genesis-studio-blanc.png')} style={{height: 120, width: Math.round((120 * 411) / 360), opacity: 0.7}} />
+        <div style={{marginTop: 18, fontFamily: MONO, fontWeight: 700, fontSize: 22, letterSpacing: '0.2em', color: '#B8C0CA'}}>PRODUIT PAR GENESIS STUDIO</div>
       </div>
     </AbsoluteFill>
   );

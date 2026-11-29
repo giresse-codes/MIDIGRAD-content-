@@ -20,7 +20,7 @@ export const usePolice = () => {
 };
 
 export type Mot = {t: string; c: Couleur; s: number};
-export type Phrase = {zone: 'haut' | 'verset' | 'citation'; ref: string | null; start: number; end: number; lines: Mot[][]};
+export type Phrase = {zone: 'haut' | 'verset' | 'citation' | 'contact'; ref: string | null; start: number; end: number; lines: Mot[][]};
 
 const FONDU_MOT = 3; // 0,1 s
 const FONDU_PHRASE = 8; // ~0,25 s
@@ -31,7 +31,7 @@ const opPhrase = (f: number, p: Phrase, fps: number, coupure?: number) => {
   return interpolate(f, [fin - FONDU_PHRASE, fin], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 };
 
-const Lignes: React.FC<{p: Phrase; taille: number; espace: number; interligne: number; couleurForcee?: string; f: number; fps: number}> = ({
+export const Lignes: React.FC<{p: Phrase; taille: number; espace: number; interligne: number; couleurForcee?: string; f: number; fps: number}> = ({
   p,
   taille,
   espace,
