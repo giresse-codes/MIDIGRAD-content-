@@ -1,6 +1,6 @@
 # PRÉDICATIONS COURTES — MIDIGRAD
 
-Format court (50 s à 1 min 30, vertical) publié entre les épisodes de la série « Le pardon divin ».
+Format court (1 min à 3 min, vertical) publié entre les épisodes de la série « Le pardon divin ».
 Tout ce format vit sur la branche `predications-courtes`. **Pour chaque nouvelle prédication, applique exactement ces règles.**
 
 ## Commande `#predication N`
@@ -35,7 +35,9 @@ Tout ce format vit sur la branche `predications-courtes`. **Pour chaque nouvelle
     - [ ] 3 couleurs maximum à l'écran ;
     - [ ] aucune balise visible ;
     - [ ] versets exacts, en Louis Segond 1910 (si la voix s'arrête au milieu d'un verset, finir la carte par « … ») ;
-    - [ ] carte MIDIGRAD à la fin.
+    - [ ] filigrane Genesis Studio discret en bas à droite pendant la vidéo ;
+    - [ ] carte MIDIGRAD à la fin, avec « PRODUIT PAR GENESIS STUDIO » ;
+    - [ ] numéros exacts sur la carte contacts (si la voix les lit).
 11. `legende.txt`, commit, puis `git -c push.negotiate=true push` sur `predications-courtes`. Envoie la vidéo.
 
 ## Style (repris EXACTEMENT du style Finance « scène sombre néon » de Studio-pov, adapté à MIDIGRAD)
@@ -51,8 +53,14 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 - **Versets** (`CarteVerset`) : carte au centre, au-dessus du sol ; texte du verset en blanc, mot par mot ; référence en or, en petit, dessous (ex. « COLOSSIENS 3:13 »). Pendant la carte, pas de texte en haut. Texte Louis Segond 1910 exact.
 - **Composition** : beaucoup de vide, 1 à 4 éléments par scène, posés au sol vers le centre. Une idée par scène.
 - **Transitions** : fondu doux par le noir (0,5 s) entre deux scènes ; apparitions en fondu / tracé ; mouvements lents et élégants.
-- **Fin** (exception à la règle Finance) : après la dernière phrase, **2 s de carte MIDIGRAD** (`CarteMidigrad` : logo-midigrad.png en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD » en monospace), puis **1 s de noir**. Pas de « ABONNE-TOI ».
-- **Interdits** : balises entre crochets à l'écran, emoji, sous-titres en bas, gags, couleurs vives, logo ailleurs qu'à la fin.
+- **Logos** (dossier `logos/`) :
+  - **MIDIGRAD** : uniquement à la FIN des prédications courtes (au début ET à la fin seulement pour les épisodes de la série). Fichier : `logos/logo-midigrad-detoure.png` (logo rond détouré, fond transparent ; original : `logo-midigrad-original.jpg`).
+  - **Genesis Studio** (label de production) : filigrane très discret pendant toute la vidéo, dans le coin en bas à droite, au-dessus du sol mais sans gêner les reflets : `logos/logo-genesis-studio-monogramme-blanc.png`, environ 70 px de haut, opacité 18-22 %, sans animation. Il disparaît pendant la carte de fin, où il est remplacé par la mention de production.
+- **Fin** (exception à la règle Finance), après la dernière phrase :
+  1. **Carte contacts** (si la voix lit les numéros) : « POUR TOUTE QUESTION », puis « WHATSAPP : +237 6 71 30 80 90 » et « APPEL : +237 678 847 999 », en monospace, mot par mot sur la voix ; les numéros restent affichés jusqu'à la fin de la lecture.
+  2. **Carte MIDIGRAD**, 3 s : `logo-midigrad-detoure.png` en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD » en monospace ; en bas de cette carte, petit et sobre : le logo `logos/logo-genesis-studio-blanc.png` (environ 120 px de haut, opacité 70 %) et « PRODUIT PAR GENESIS STUDIO » en monospace gris clair, 22 px.
+  3. **1 s de noir**. Pas de « ABONNE-TOI ».
+- **Interdits** : balises entre crochets à l'écran, emoji, sous-titres en bas, gags, couleurs vives, logo MIDIGRAD ailleurs qu'à la fin (le filigrane Genesis Studio est la seule exception).
 
 ## Son
 
