@@ -7,7 +7,9 @@ dossier, pjson, sortie = sys.argv[1:4]
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(pjson))) + "/.."
 SONS = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../sons"))
 d = json.load(open(pjson)); A = d["ancres"]; fin_voix = d["finVoix"]
-CARTE = fin_voix + 0.25; DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
+NOM = os.path.splitext(os.path.basename(pjson))[0]
+# pause entre la fin de la voix et la carte MIDIGRAD (doit rester identique à CARTE dans PredicationNN.tsx)
+CARTE = fin_voix + {"p03": 1.4}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
 voix = next(os.path.join(dossier, f) for f in ("voix.wav", "voix.mp3") if os.path.exists(os.path.join(dossier, f)))
 
 # (fichier, instant, durée max, volume linéaire, fondu de sortie) — une liste par prédication (nom du json : p01, p02…)
@@ -32,8 +34,27 @@ def bruitages(n):
             ("magie-lumiere", A["foi"], 2.5, 0.2, 1.0),              # par la foi : rayon or
             ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
         ]
+    if n == "p03":
+        return [
+            ("magie-lumiere", 0.3, 3.0, 0.18, 1.0),                   # la Bible ouverte se dessine
+            ("souffle", A["tete1"] - 0.4, 1.8, 0.2, 0.8),            # la facture vole vers le président
+            ("magie-lumiere", A["scene6"] + 0.4, 3.0, 0.2, 1.0),     # la croix derrière 2 Corinthiens 5:19
+            ("souffle", A["tombe1"] - 0.1, 1.6, 0.2, 0.8),           # la facture vole vers la croix
+            ("magie-lumiere", A["tombe1"] + 1.2, 2.5, 0.18, 1.0),    # elle s'efface sur la croix
+            ("magie-lumiere", A["scene8b"] + 0.3, 3.0, 0.2, 1.0),    # la bonne nouvelle : croix et rayon
+            ("magie-lumiere", A["tous"], 2.5, 0.18, 1.0),            # les silhouettes s'illuminent
+            ("magie-lumiere", A["agneau"], 2.5, 0.2, 1.0),           # l'Agneau de Dieu
+            ("souffle", A["tete2"] - 0.4, 1.8, 0.2, 0.8),            # la facture tombe chez le président
+            ("souffle", A["tombe2"] - 0.1, 1.6, 0.2, 0.8),           # ça tombe sur Jésus-Christ
+            ("magie-lumiere", A["surabonde"] - 0.2, 3.0, 0.2, 1.0),  # la jauge or monte plus haut
+            ("souffle", A["paye"] - 0.1, 1.8, 0.2, 0.8),             # la facture s'envole vers la lumière
+            ("magie-lumiere", A["coche"], 2.5, 0.18, 1.0),           # la coche verte revient
+            ("magie-lumiere", A["saint"], 3.0, 0.2, 1.2),            # SAINT, JUSTE, PARFAIT
+            ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
+            # MANQUANTS (voir sons/LISTE.md) : papier.mp3 (factures qui s'empilent ≈ A["endette"]), coche.mp3 (≈ A["payer"] + 0.8)
+        ]
     raise SystemExit(f"BRUITAGES à définir pour {n}")
-BRUITAGES = bruitages(os.path.splitext(os.path.basename(pjson))[0])
+BRUITAGES = bruitages(NOM)
 
 def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True, check=True)

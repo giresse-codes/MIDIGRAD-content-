@@ -22,3 +22,5 @@ Le dossier `sons/` de Studio-pov (branche studio-finance) ne contient encore auc
 |---|---|---|---|
 | chaine.mp3 | chain rattle soft / metal chain light | Chaîne qui se dessine et se resserre (léger, court) | n° 1, 00:00 – 00:05 |
 | chaine-brisee.mp3 | chain break soft / chains falling | Chaîne qui se brise et tombe (doux, pas agressif) | n° 1, 01:20.5 |
+| papier.mp3 | paper rustle soft / papers pile | Factures qui s'empilent (léger, court) | n° 3, 00:23.8 |
+| coche.mp3 | soft notification ding / success chime soft | Coche verte qui se dessine (doux) | n° 3, 00:30.0 et 04:16.7 |

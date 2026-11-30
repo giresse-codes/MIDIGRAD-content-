@@ -6,7 +6,7 @@ from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 voix, texte, sortie = sys.argv[1:4]
 MOD = "jonatasgrosman/wav2vec2-large-xlsr-53-french"
 CH = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt", "19": "dix-neuf", "23": "vingt-trois", "10": "dix",
-      "12": "douze", "9": "neuf", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
+      "12": "douze", "9": "neuf", "5": "cinq", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
       "71": "soixante et onze", "30": "trente", "80": "quatre-vingts", "90": "quatre-vingt-dix",
       "678": "six cent soixante-dix-huit", "847": "huit cent quarante-sept", "999": "neuf cent quatre-vingt-dix-neuf"}
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", voix, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
@@ -25,8 +25,18 @@ for l in open(texte, encoding="utf-8"):
             s2 = "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
             ids = [vocab[c] for c in s2 if c in vocab]
         if ids: mots.append((tok, ids))
+# émissions par tranches de 30 s (+1 s de contexte de chaque côté) : une voix de plusieurs minutes
+# d'un seul bloc sature la mémoire (attention quadratique). Pas du modèle : 320 échantillons = 20 ms.
+PAS, TR, CTX = 320, 30 * 16000, 16000
+nb = len(audio) // PAS
+morceaux = []
 with torch.inference_mode():
-    em = torch.log_softmax(model(torch.from_numpy(audio.copy())[None]).logits, -1)
+    for d in range(0, len(audio), TR):
+        a0, a1 = max(0, d - CTX), min(len(audio), d + TR + CTX)
+        lg = torch.log_softmax(model(torch.from_numpy(audio[a0:a1].copy())[None]).logits, -1)[0]
+        k0 = (d - a0) // PAS
+        morceaux.append(lg[k0:k0 + (min(d + TR, len(audio)) - d) // PAS])
+em = torch.cat(morceaux)[None]
 cible = [i for _, ids in mots for i in ids]
 ali, _ = F.forced_align(em, torch.tensor([cible], dtype=torch.int32), blank=proc.tokenizer.pad_token_id)
 ali = ali[0].tolist()

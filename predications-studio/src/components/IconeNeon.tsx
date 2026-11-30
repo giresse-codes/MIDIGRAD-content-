@@ -374,3 +374,108 @@ export const TraitLoi: React.FC<{x: number; y: number; couleur: string; o?: numb
     <line x1={x} y1={y} x2={x} y2={y - h} stroke={couleur} strokeWidth={9} strokeLinecap="round" />
   </g>
 );
+
+// ——— Facture (ticket à bord dentelé) ———————————————————————————————
+export const Facture: React.FC<IconeProps> = ({couleur = C.rouge, trace = 1}) => (
+  <N couleur={couleur} fort={0.9}>
+    <Trait
+      d="M -45 -120 L 45 -120 L 45 -8 L 36 0 L 27 -8 L 18 0 L 9 -8 L 0 0 L -9 -8 L -18 0 L -27 -8 L -36 0 L -45 -8 Z"
+      couleur={couleur}
+      trace={trace}
+      fill={0.13}
+      ep={5}
+    />
+    <Trait d="M -28 -98 L 28 -98 M -28 -80 L 18 -80 M -28 -62 L 28 -62" couleur={couleur} trace={trace} ep={3.5} opacity={0.75} />
+    <Trait d="M 4 -34 L 28 -34" couleur={couleur} trace={trace} ep={6} />
+  </N>
+);
+
+// ——— Coche (validation) ————————————————————————————————————————————
+export const Coche: React.FC<IconeProps> = ({couleur = C.vert, trace = 1}) => (
+  <N couleur={couleur} fort={1.1}>
+    <Trait d="M -70 -80 L -22 -32 L 76 -140" couleur={couleur} trace={trace} ep={14} />
+  </N>
+);
+
+// ——— Panier (anse + corbeille) ————————————————————————————————————
+export const Panier: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <N couleur={couleur} fort={0.7}>
+    <Trait d="M -30 -46 A 30 30 0 0 1 30 -46" couleur={couleur} trace={trace} ep={5} />
+    <Trait d="M -46 -46 L 46 -46 L 34 0 L -34 0 Z" couleur={couleur} trace={trace} fill={0.1} ep={5} />
+    <Trait d="M -16 -38 L -12 -8 M 0 -38 L 0 -8 M 16 -38 L 12 -8" couleur={couleur} trace={trace} ep={3} opacity={0.7} />
+  </N>
+);
+
+// ——— Petite boutique (auvent, vitrine, comptoir, panier en enseigne) ——————
+export const Boutique: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <>
+    <N couleur={couleur} fort={0.7}>
+      <Trait d="M -150 -205 L -150 0 M 150 -205 L 150 0" couleur={couleur} trace={trace} ep={5} />
+      <Trait d="M -172 -300 L 172 -300 L 182 -232 L -182 -232 Z" couleur={couleur} trace={trace} fill={0.08} ep={5} />
+      <Trait
+        d="M -182 -232 Q -159 -200 -136 -232 Q -113 -200 -91 -232 Q -68 -200 -45 -232 Q -22 -200 0 -232 Q 22 -200 45 -232 Q 68 -200 91 -232 Q 113 -200 136 -232 Q 159 -200 182 -232"
+        couleur={couleur}
+        trace={trace}
+        ep={4}
+      />
+      <Trait d="M -150 -96 L 150 -96 M -150 -96 L -150 -70 L 150 -70 L 150 -96" couleur={couleur} trace={trace} ep={4} opacity={0.85} />
+      <Trait d="M -120 -150 L 120 -150" couleur={couleur} trace={trace} ep={3} opacity={0.5} />
+    </N>
+    <g transform="translate(0 -250) scale(0.55)" opacity={0.9}>
+      <Panier couleur={couleur} trace={trace} />
+    </g>
+  </>
+);
+
+// ——— Pain et bouteille d'eau ————————————————————————————————————————
+export const Pain: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <N couleur={couleur} fort={0.7}>
+    <Trait d="M -46 0 C -58 -30 -30 -46 0 -46 C 30 -46 58 -30 46 0 Z" couleur={couleur} trace={trace} fill={0.12} ep={4.5} />
+    <Trait d="M -22 -34 L -12 -14 M 0 -38 L 10 -18 M 22 -34 L 30 -16" couleur={couleur} trace={trace} ep={3.5} opacity={0.75} />
+  </N>
+);
+
+export const Bouteille: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <N couleur={couleur} fort={0.7}>
+    <Trait d="M -16 0 L -16 -72 C -16 -86 -7 -90 -7 -102 L -7 -114 L 7 -114 L 7 -102 C 7 -90 16 -86 16 -72 L 16 0 Z" couleur={couleur} trace={trace} fill={0.1} ep={4.5} />
+    <Trait d="M -16 -44 C -8 -50 8 -38 16 -44" couleur={couleur} trace={trace} ep={3} opacity={0.7} />
+  </N>
+);
+
+// ——— Agneau (l'Agneau de Dieu) ——————————————————————————————————————
+export const Agneau: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur} fort={1.1}>
+    <Trait d="M -40 -46 L -40 0 M -18 -44 L -18 0 M 16 -44 L 16 0 M 38 -46 L 38 0" couleur={couleur} trace={trace} ep={5} />
+    <Trait
+      d="M -60 -50 C -82 -55 -82 -86 -62 -90 C -62 -114 -34 -120 -22 -104 C -12 -122 14 -122 22 -104 C 36 -118 62 -106 56 -86 C 74 -78 68 -50 50 -50 C 40 -36 -50 -36 -60 -50 Z"
+      couleur={couleur}
+      trace={trace}
+      fill={0.13}
+      ep={5}
+    />
+    <Trait d="M 52 -92 C 62 -110 90 -108 96 -90 C 101 -76 89 -64 75 -66 C 62 -68 54 -78 52 -92 Z" couleur={couleur} trace={trace} fill={0.13} ep={5} />
+    <Trait d="M 62 -100 C 52 -104 46 -112 44 -120" couleur={couleur} trace={trace} ep={4} />
+  </N>
+);
+
+// ——— Jauge verticale (niveau en px) ——————————————————————————————————
+export const Jauge: React.FC<{couleur: string; niveau: number; hMax: number; trace?: number; l?: number}> = ({couleur, niveau, hMax, trace = 1, l = 72}) => (
+  <N couleur={couleur} fort={0.9}>
+    <Trait d={`M ${-l / 2} 0 L ${-l / 2} ${-hMax + 16} Q ${-l / 2} ${-hMax} ${-l / 2 + 16} ${-hMax} L ${l / 2 - 16} ${-hMax} Q ${l / 2} ${-hMax} ${l / 2} ${-hMax + 16} L ${l / 2} 0 Z`} couleur={couleur} trace={trace} ep={4} opacity={0.55} />
+    {niveau > 1 && (
+      <>
+        <rect x={-l / 2 + 9} y={-niveau} width={l - 18} height={Math.max(0, niveau - 8)} rx={8} fill={couleur} opacity={0.32} />
+        <line x1={-l / 2 + 9} x2={l / 2 - 9} y1={-niveau} y2={-niveau} stroke={couleur} strokeWidth={6} strokeLinecap="round" />
+      </>
+    )}
+  </N>
+);
+
+// ——— Cocarde (insigne du président), centrée sur (0,0) ——————————————————
+export const Cocarde: React.FC<IconeProps> = ({couleur = C.bleu, trace = 1}) => (
+  <N couleur={couleur} fort={0.9}>
+    <Trait d="M -8 10 L -16 44 L -6 38 L 0 48 M 8 10 L 16 44 L 6 38 L 0 48" couleur={couleur} trace={trace} ep={4} />
+    <circle r={20} fill={couleur} fillOpacity={0.25 * trace} stroke={couleur} strokeWidth={5} opacity={trace} />
+    <circle r={8} fill={couleur} opacity={0.8 * trace} />
+  </N>
+);

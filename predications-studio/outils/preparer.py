@@ -4,7 +4,7 @@ Alignement caractère par caractère (difflib), insensible aux accents / ponctua
 import json, re, sys, unicodedata, difflib
 
 CHIFFRES = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt", "19": "dix-neuf", "23": "vingt-trois", "10": "dix",
-      "12": "douze", "9": "neuf", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
+      "12": "douze", "9": "neuf", "5": "cinq", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
       "71": "soixante et onze", "30": "trente", "80": "quatre-vingts", "90": "quatre-vingt-dix",
       "678": "six cent soixante-dix-huit", "847": "huit cent quarante-sept", "999": "neuf cent quatre-vingt-dix-neuf"}
 
