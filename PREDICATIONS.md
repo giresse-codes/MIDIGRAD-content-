@@ -56,6 +56,7 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 - **Logos** (dossier `logos/`) :
   - **MIDIGRAD** : uniquement à la FIN des prédications courtes (au début ET à la fin seulement pour les épisodes de la série). Fichier : `logos/logo-midigrad-detoure.png` (logo rond détouré, fond transparent ; original : `logo-midigrad-original.jpg`).
   - **Genesis Studio** (label de production) : filigrane très discret pendant toute la vidéo, dans le coin en bas à droite, au-dessus du sol mais sans gêner les reflets : `logos/logo-genesis-studio-monogramme-blanc.png`, environ 70 px de haut, opacité 18-22 %, sans animation. Il disparaît pendant la carte de fin, où il est remplacé par la mention de production.
+- **Méditations de l'apôtre** (variante du format, même style, mêmes logos, même fin) : quand le prompt dit « méditation », affiche en permanence tout en haut un bandeau discret « MÉDITATION PAR L'APÔTRE PARIS TALLA » : JetBrains Mono SemiBold MAJUSCULES, 22 px, espacement 0,18 em, or `#F5B731` à 75 % d'opacité, centré à 6 % de la hauteur, avec un filet fin de 1 px dessous. Il apparaît en fondu doux à la première seconde et reste jusqu'à la carte MIDIGRAD (masqué pendant cette carte). Le texte mot par mot reste à sa place (12-20 % de la hauteur) et ne doit jamais toucher le bandeau. Durée possible jusqu'à 4 min 30.
 - **Fin** (exception à la règle Finance), après la dernière phrase :
   1. **Carte contacts** (si la voix lit les numéros) : « POUR TOUTE QUESTION », puis « WHATSAPP : +237 6 71 30 80 90 » et « APPEL : +237 678 847 999 », en monospace, mot par mot sur la voix ; les numéros restent affichés jusqu'à la fin de la lecture.
   2. **Carte MIDIGRAD**, 3 s : `logo-midigrad-detoure.png` en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD » en monospace ; en bas de cette carte, petit et sobre : le logo `logos/logo-genesis-studio-blanc.png` (environ 120 px de haut, opacité 70 %) et « PRODUIT PAR GENESIS STUDIO » en monospace gris clair, 22 px.
@@ -78,3 +79,4 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 |---|---|---|
 | 01 | La chaîne du pardon | Colossiens 3:13 ; Genèse 50:20 |
 | 02 | On va tous aller en enfer ? | Romains 3:19, 3:20, 3:23, 3:24, 3:10-12 ; Romains 10:9 ; Actes 16:31 |
+| 03 | La facture (méditation) | 2 Corinthiens 5:19 ; Romains 5:19-20 ; Romains 6:1 |
