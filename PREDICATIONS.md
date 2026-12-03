@@ -1,6 +1,6 @@
 # PRÉDICATIONS COURTES — MIDIGRAD
 
-Format court (1 min à 3 min, vertical) publié entre les épisodes de la série « Le pardon divin ».
+Format court (1 min à 3 min, vertical ; méditations jusqu'à 5 min) publié entre les épisodes de la série « Le pardon divin ».
 Tout ce format vit sur la branche `predications-courtes`. **Pour chaque nouvelle prédication, applique exactement ces règles.**
 
 ## Commande `#predication N`
@@ -35,7 +35,7 @@ Tout ce format vit sur la branche `predications-courtes`. **Pour chaque nouvelle
     - [ ] 3 couleurs maximum à l'écran ;
     - [ ] aucune balise visible ;
     - [ ] versets exacts, en Louis Segond 1910 (si la voix s'arrête au milieu d'un verset, finir la carte par « … ») ;
-    - [ ] filigrane Genesis Studio discret en bas à droite pendant la vidéo ;
+    - [ ] AUCUN logo Genesis Studio pendant la vidéo (seulement sur la carte de fin) ;
     - [ ] carte MIDIGRAD à la fin, avec « PRODUIT PAR GENESIS STUDIO » ;
     - [ ] numéros exacts sur la carte contacts (si la voix les lit).
 11. `legende.txt`, commit, puis `git -c push.negotiate=true push` sur `predications-courtes`. Envoie la vidéo.
@@ -55,13 +55,13 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 - **Transitions** : fondu doux par le noir (0,5 s) entre deux scènes ; apparitions en fondu / tracé ; mouvements lents et élégants.
 - **Logos** (dossier `logos/`) :
   - **MIDIGRAD** : uniquement à la FIN des prédications courtes (au début ET à la fin seulement pour les épisodes de la série). Fichier : `logos/logo-midigrad-detoure.png` (logo rond détouré, fond transparent ; original : `logo-midigrad-original.jpg`).
-  - **Genesis Studio** (label de production) : filigrane très discret pendant toute la vidéo, dans le coin en bas à droite, au-dessus du sol mais sans gêner les reflets : `logos/logo-genesis-studio-monogramme-blanc.png`, environ 70 px de haut, opacité 18-22 %, sans animation. Il disparaît pendant la carte de fin, où il est remplacé par la mention de production.
-- **Méditations de l'apôtre** (variante du format, même style, mêmes logos, même fin) : quand le prompt dit « méditation », affiche en permanence tout en haut un bandeau discret « MÉDITATION PAR L'APÔTRE PARIS TALLA » : JetBrains Mono SemiBold MAJUSCULES, 22 px, espacement 0,18 em, or `#F5B731` à 75 % d'opacité, centré à 6 % de la hauteur, avec un filet fin de 1 px dessous. Il apparaît en fondu doux à la première seconde et reste jusqu'à la carte MIDIGRAD (masqué pendant cette carte). Le texte mot par mot reste à sa place (12-20 % de la hauteur) et ne doit jamais toucher le bandeau. Durée possible jusqu'à 4 min 30.
+  - **Genesis Studio** (label de production) : **visible UNIQUEMENT à la fin**, sur la carte MIDIGRAD (logo + « PRODUIT PAR GENESIS STUDIO »). **Aucun filigrane, nulle part ailleurs dans la vidéo** (décision de Giresse du 3 décembre : le filigrane en bas à droite est supprimé).
+- **Méditations de l'apôtre** (variante du format, même style, mêmes logos, même fin) : quand le prompt dit « méditation », affiche en permanence tout en haut un bandeau discret « MÉDITATION PAR L'APÔTRE PARIS TALLA » : JetBrains Mono SemiBold MAJUSCULES, 22 px, espacement 0,18 em, or `#F5B731` à 75 % d'opacité, centré à 6 % de la hauteur, avec un filet fin de 1 px dessous. Il apparaît en fondu doux à la première seconde et reste jusqu'à la carte MIDIGRAD (masqué pendant cette carte). Le texte mot par mot reste à sa place (12-20 % de la hauteur) et ne doit jamais toucher le bandeau. Durée possible jusqu'à 5 min.
 - **Fin** (exception à la règle Finance), après la dernière phrase :
   1. **Carte contacts** (si la voix lit les numéros) : « POUR TOUTE QUESTION », puis « WHATSAPP : +237 6 71 30 80 90 » et « APPEL : +237 678 847 999 », en monospace, mot par mot sur la voix ; les numéros restent affichés jusqu'à la fin de la lecture.
   2. **Carte MIDIGRAD**, 3 s : `logo-midigrad-detoure.png` en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD » en monospace ; en bas de cette carte, petit et sobre : le logo `logos/logo-genesis-studio-blanc.png` (environ 120 px de haut, opacité 70 %) et « PRODUIT PAR GENESIS STUDIO » en monospace gris clair, 22 px.
   3. **1 s de noir**. Pas de « ABONNE-TOI ».
-- **Interdits** : balises entre crochets à l'écran, emoji, sous-titres en bas, gags, couleurs vives, logo MIDIGRAD ailleurs qu'à la fin (le filigrane Genesis Studio est la seule exception).
+- **Interdits** : balises entre crochets à l'écran, emoji, sous-titres en bas, gags, couleurs vives, logo MIDIGRAD ou Genesis Studio ailleurs que sur la carte de fin.
 
 ## Son
 
@@ -80,3 +80,4 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 | 01 | La chaîne du pardon | Colossiens 3:13 ; Genèse 50:20 |
 | 02 | On va tous aller en enfer ? | Romains 3:19, 3:20, 3:23, 3:24, 3:10-12 ; Romains 10:9 ; Actes 16:31 |
 | 03 | La facture (méditation) | 2 Corinthiens 5:19 ; Romains 5:19-20 ; Romains 6:1 |
+| 04 | Tetelestai (méditation) | Jean 3:36 ; Matthieu 23:27 ; Nombres 21:8-9 ; Éphésiens 2:8-9 |
