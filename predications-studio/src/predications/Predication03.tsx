@@ -4,9 +4,8 @@ import data from '../p03.json';
 import {AuSol, EnLAir, Scene} from '../components/Scene';
 import {Bonhomme, calculer, marche, melange, Pose, POSES} from '../components/Bonhomme';
 import {Agneau, Bible, Boutique, Bouteille, Cocarde, Coche, Croix, Facture, Interrogation, Jauge, Pain, Panier, Rayon} from '../components/IconeNeon';
-import {CarteVerset, Phrase, TexteHaut, usePolice} from '../components/Texte';
+import {CarteVerset, Phrase, RefOr, TexteHaut, usePolice} from '../components/Texte';
 import {CARTE_DUREE, CarteMidigrad, FonduNoir} from '../components/CarteMidigrad';
-import {Filigrane} from '../components/Filigrane';
 import {BandeauMeditation} from '../components/BandeauMeditation';
 import {C, MONO, W, clamp01, lerp, prog, SOL} from '../style';
 
@@ -455,35 +454,6 @@ const Scene11b: React.FC<{t: number}> = ({t}) => {
 };
 
 /** référence en or sous le texte du haut (paraphrases : pas de carte de verset) */
-const RefOr: React.FC<{texte: string; de: number; a: number}> = ({texte, de, a}) => {
-  const f = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const t = f / fps;
-  const o = interpolate(t, [de - 0.1, de + 0.3, a - 0.25, a], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  if (o <= 0) return null;
-  return (
-    <AbsoluteFill>
-      <div
-        style={{
-          position: 'absolute',
-          top: 612,
-          width: W,
-          textAlign: 'center',
-          fontFamily: MONO,
-          fontWeight: 700,
-          fontSize: 27,
-          letterSpacing: '0.18em',
-          textIndent: '0.18em',
-          color: C.or,
-          textShadow: `0 0 12px ${C.or}55`,
-          opacity: o,
-        }}
-      >
-        {texte}
-      </div>
-    </AbsoluteFill>
-  );
-};
 
 // ——— Scène 12 : Romains 5:20 — la jauge rouge monte, la jauge or monte plus haut ——————
 const Scene12: React.FC<{t: number}> = ({t}) => {
@@ -623,7 +593,6 @@ export const Predication03: React.FC = () => {
       <RefOr texte="ROMAINS 5:19" de={A.rom519} a={finPhrase(A.rom519fin)} />
       <RefOr texte="ROMAINS 6:1" de={A.rom61} a={finPhrase(A.rom61fin)} />
       <BandeauMeditation fin={CARTE} />
-      <Filigrane fin={CARTE} />
       <CarteMidigrad debut={CARTE} />
     </AbsoluteFill>
   );

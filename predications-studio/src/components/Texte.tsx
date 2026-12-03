@@ -121,7 +121,7 @@ export const Citation: React.FC<{phrases: Phrase[]; y?: number}> = ({phrases, y 
 
 /**
  * Carte de verset au centre, au-dessus du sol. Verset en blanc mot par mot ; référence en or, en petit, dessous.
- * Les pages successives d'un même verset partagent le même cadre.
+ * Les pages successives d'un même verset partagent le même cadre. « JEAN 3:36#2 » = 2e carte distincte de la même référence (affichée « JEAN 3:36 »).
  */
 export const CarteVerset: React.FC<{phrases: Phrase[]; ref_: string; yCentre?: number; hauteur?: number}> = ({
   phrases,
@@ -170,7 +170,38 @@ export const CarteVerset: React.FC<{phrases: Phrase[]; ref_: string; yCentre?: n
             </div>
           ))}
         </div>
-        <div style={{fontSize: 27, letterSpacing: '0.18em', color: C.or, textShadow: `0 0 12px ${C.or}55`, marginTop: 10}}>{ref_}</div>
+        <div style={{fontSize: 27, letterSpacing: '0.18em', color: C.or, textShadow: `0 0 12px ${C.or}55`, marginTop: 10}}>{ref_.replace(/#.*$/, '')}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Référence seule, en or, sous le texte du haut (paraphrase affichée en texte normal, pas en carte de verset). `de`/`a` en secondes ; `top` en px. */
+export const RefOr: React.FC<{texte: string; de: number; a: number; top?: number}> = ({texte, de, a, top = 612}) => {
+  const f = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const t = f / fps;
+  const o = interpolate(t, [de - 0.1, de + 0.3, a - 0.25, a], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  if (o <= 0) return null;
+  return (
+    <AbsoluteFill>
+      <div
+        style={{
+          position: 'absolute',
+          top,
+          width: W,
+          textAlign: 'center',
+          fontFamily: MONO,
+          fontWeight: 700,
+          fontSize: 27,
+          letterSpacing: '0.18em',
+          textIndent: '0.18em',
+          color: C.or,
+          textShadow: `0 0 12px ${C.or}55`,
+          opacity: o,
+        }}
+      >
+        {texte}
       </div>
     </AbsoluteFill>
   );

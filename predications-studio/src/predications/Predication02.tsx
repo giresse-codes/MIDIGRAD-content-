@@ -7,7 +7,6 @@ import {Bible, Coeur, Croix, Interrogation, NuagePensee, Porte, Rayon, Tablettes
 import {CarteVerset, Phrase, TexteHaut, usePolice} from '../components/Texte';
 import {CARTE_DUREE, CarteMidigrad, FonduNoir} from '../components/CarteMidigrad';
 import {CarteContacts} from '../components/CarteContacts';
-import {Filigrane} from '../components/Filigrane';
 import {C, clamp01, H, lerp, prog, SOL} from '../style';
 
 // « On va tous aller en enfer ? » — prédication courte n° 2
@@ -349,7 +348,6 @@ export const Predication02: React.FC = () => {
       )}
       <FonduNoir coupures={Object.values(T).concat([CARTE])} debut={0} finNoir={NOIR} />
       <TexteHaut phrases={PHRASES} coupure={CARTE - 0.05} />
-      <Filigrane fin={CARTE} />
       <CarteMidigrad debut={CARTE} />
     </AbsoluteFill>
   );

@@ -479,3 +479,117 @@ export const Cocarde: React.FC<IconeProps> = ({couleur = C.bleu, trace = 1}) => 
     <circle r={8} fill={couleur} opacity={0.8 * trace} />
   </N>
 );
+
+// ——— Tombeau (sépulcre blanchi) : propre dehors, fissures rouges qui apparaissent dedans ————
+export const Tombeau: React.FC<IconeProps & {fissures?: number; rouge?: string}> = ({couleur = C.blanc, trace = 1, fissures = 0, rouge = C.rouge}) => (
+  <>
+    <N couleur={couleur} fort={0.8}>
+      <Trait d="M -170 0 L -170 -170 C -170 -280 170 -280 170 -170 L 170 0 Z" couleur={couleur} trace={trace} fill={0.08} ep={5} />
+      <Trait d="M -96 0 L -96 -120 C -96 -176 96 -176 96 -120 L 96 0" couleur={couleur} trace={trace} ep={4} opacity={0.8} />
+      <Trait d="M -200 0 L 200 0" couleur={couleur} trace={trace} ep={4} opacity={0.6} />
+    </N>
+    {fissures > 0 && (
+      <N couleur={rouge}>
+        <Trait d="M -40 -150 L -22 -118 L -48 -86 L -26 -54 L -40 -16" couleur={rouge} trace={fissures} ep={4} />
+        <Trait d="M 34 -136 L 18 -104 L 44 -76 L 22 -40 L 36 -10" couleur={rouge} trace={fissures} ep={4} />
+        <Trait d="M -22 -118 L 4 -100 M 18 -104 L -2 -88 M -26 -54 L -2 -60" couleur={rouge} trace={fissures} ep={3} opacity={0.8} />
+      </N>
+    )}
+  </>
+);
+
+// ——— Armoire (porte qui s'entrouvre sur une lueur) ————————————————————
+export const Armoire: React.FC<IconeProps & {ouvert?: number; lueur?: string}> = ({couleur = C.blanc, trace = 1, ouvert = 0, lueur = C.rouge}) => {
+  const L = 200;
+  const H = 330;
+  const w = (L / 2) * (1 - 0.75 * ouvert); // battant droit qui pivote
+  return (
+    <>
+      {ouvert > 0.02 && (
+        <>
+          <rect x={4} y={-H + 12} width={L / 2 - 12} height={H - 24} fill={lueur} opacity={0.3 * ouvert} />
+          <rect x={0} y={-H} width={L / 2} height={H} fill={lueur} opacity={0.25 * ouvert} style={{filter: 'blur(26px)'}} />
+        </>
+      )}
+      <N couleur={couleur} fort={0.8}>
+        <Trait d={`M ${-L / 2} 0 L ${-L / 2} ${-H} L ${L / 2} ${-H} L ${L / 2} 0 Z`} couleur={couleur} trace={trace} fill={0.06} ep={5} />
+        <Trait d={`M ${-L / 2 - 10} ${-H - 8} L ${L / 2 + 10} ${-H - 8}`} couleur={couleur} trace={trace} ep={5} />
+        <Trait d={`M 0 ${-H + 6} L 0 -6`} couleur={couleur} trace={trace} ep={4} />
+        <circle cx={-14} cy={-H / 2} r={5} fill={couleur} opacity={trace} />
+        {/* battant droit */}
+        <Trait d={`M 0 ${-H + 6} L ${w} ${-H + 6 + 18 * ouvert} L ${w} ${-6 - 10 * ouvert} L 0 -6`} couleur={couleur} trace={trace} fill={0.08} ep={4} />
+        <circle cx={w - 14 * (1 - 0.6 * ouvert)} cy={-H / 2} r={5} fill={couleur} opacity={trace} />
+      </N>
+    </>
+  );
+};
+
+// ——— Serpent au sol (petit, ondulé), tête à droite ——————————————————————
+export const SerpentSol: React.FC<IconeProps & {phase?: number}> = ({couleur = C.rouge, trace = 1, phase = 0}) => {
+  const pts = Array.from({length: 13}, (_, i) => {
+    const x = -90 + i * 13;
+    const y = -10 - Math.sin(i * 0.9 + phase) * 9 * (0.4 + i / 13);
+    return `${i ? 'L' : 'M'} ${x.toFixed(1)} ${y.toFixed(1)}`;
+  }).join(' ');
+  return (
+    <N couleur={couleur} fort={0.9}>
+      <Trait d={pts} couleur={couleur} trace={trace} ep={7} />
+      <ellipse cx={82} cy={-14} rx={13} ry={9} fill={couleur} fillOpacity={0.2} stroke={couleur} strokeWidth={4} opacity={trace} />
+    </N>
+  );
+};
+
+// ——— Serpent d'airain : mât (perche + traverse) avec un serpent enroulé ————————
+export const MatSerpent: React.FC<IconeProps & {h?: number}> = ({couleur = C.or, trace = 1, h = 470}) => {
+  const spire = Array.from({length: 60}, (_, i) => {
+    const u = i / 59;
+    const y = -h * 0.2 - u * h * 0.58;
+    const x = Math.sin(u * Math.PI * 7) * (26 + 6 * Math.sin(u * 3));
+    return `${i ? 'L' : 'M'} ${x.toFixed(1)} ${y.toFixed(1)}`;
+  }).join(' ');
+  const yT = -h * 0.82;
+  return (
+    <N couleur={couleur} fort={1.2}>
+      <Trait d={`M 0 0 L 0 ${-h}`} couleur={couleur} trace={trace} ep={7} />
+      <Trait d={`M -70 ${-h + 40} L 70 ${-h + 40}`} couleur={couleur} trace={trace} ep={7} />
+      <Trait d={spire} couleur={couleur} trace={trace} ep={6} />
+      {/* tête posée sur la traverse */}
+      <Trait d={`M 0 ${yT} C 30 ${yT - 30} 54 ${-h + 70} 46 ${-h + 52}`} couleur={couleur} trace={trace} ep={6} />
+      <ellipse cx={50} cy={-h + 50} rx={14} ry={9} fill={couleur} fillOpacity={0.2} stroke={couleur} strokeWidth={4} opacity={trace} />
+    </N>
+  );
+};
+
+// ——— Goutte (très stylisée), bas à y=0 ——————————————————————————————
+export const Goutte: React.FC<IconeProps> = ({couleur = C.rouge, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait d="M 0 -70 C 10 -50 26 -34 26 -18 C 26 -6 14 2 0 2 C -14 2 -26 -6 -26 -18 C -26 -34 -10 -50 0 -70 Z" couleur={couleur} trace={trace} fill={0.14} ep={5} />
+  </N>
+);
+
+// ——— Pièce or marquée d'une croix, centrée sur (0,0) ———————————————————
+export const Piece: React.FC<IconeProps & {r?: number}> = ({couleur = C.or, trace = 1, r = 70}) => (
+  <N couleur={couleur} fort={1.1}>
+    <Trait d={`M ${-r} 0 A ${r} ${r} 0 1 0 ${r} 0 A ${r} ${r} 0 1 0 ${-r} 0`} couleur={couleur} trace={trace} fill={0.13} ep={6} />
+    <Trait d={`M ${-r * 0.82} 0 A ${r * 0.82} ${r * 0.82} 0 1 0 ${r * 0.82} 0 A ${r * 0.82} ${r * 0.82} 0 1 0 ${-r * 0.82} 0`} couleur={couleur} trace={trace} ep={3} opacity={0.6} />
+    <Trait d={`M 0 ${-r * 0.52} L 0 ${r * 0.52} M ${-r * 0.32} ${-r * 0.16} L ${r * 0.32} ${-r * 0.16}`} couleur={couleur} trace={trace} ep={8} />
+  </N>
+);
+
+// ——— Petite église (toit, clocher, croix, porte) ——————————————————————
+export const Eglise: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <N couleur={couleur} fort={0.8}>
+    <Trait d="M -80 0 L -80 -110 L 0 -170 L 80 -110 L 80 0 Z" couleur={couleur} trace={trace} fill={0.08} ep={5} />
+    <Trait d="M -22 0 L -22 -50 A 22 22 0 0 1 22 -50 L 22 0" couleur={couleur} trace={trace} ep={4} />
+    <Trait d="M 0 -170 L 0 -222 M -16 -204 L 16 -204" couleur={couleur} trace={trace} ep={5} />
+    <Trait d="M -50 -96 L -50 -74 M 50 -96 L 50 -74" couleur={couleur} trace={trace} ep={4} opacity={0.7} />
+  </N>
+);
+
+// ——— Croix de rature (X) centrée sur (0,0) ————————————————————————————
+export const Rature: React.FC<IconeProps & {l?: number; h?: number}> = ({couleur = C.rouge, trace = 1, l = 200, h = 120}) => (
+  <N couleur={couleur} fort={1}>
+    <Trait d={`M ${-l / 2} ${-h / 2} L ${l / 2} ${h / 2}`} couleur={couleur} trace={Math.min(1, trace * 2)} ep={8} />
+    <Trait d={`M ${l / 2} ${-h / 2} L ${-l / 2} ${h / 2}`} couleur={couleur} trace={Math.max(0, trace * 2 - 1)} ep={8} />
+  </N>
+);

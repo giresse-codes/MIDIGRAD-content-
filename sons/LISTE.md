@@ -24,3 +24,6 @@ Le dossier `sons/` de Studio-pov (branche studio-finance) ne contient encore auc
 | chaine-brisee.mp3 | chain break soft / chains falling | Chaîne qui se brise et tombe (doux, pas agressif) | n° 1, 01:20.5 |
 | papier.mp3 | paper rustle soft / papers pile | Factures qui s'empilent (léger, court) | n° 3, 00:23.8 |
 | coche.mp3 | soft notification ding / success chime soft | Coche verte qui se dessine (doux) | n° 3, 00:30.0 et 04:16.7 |
+| chaine-brisee.mp3 (aussi) | — | — | n° 4, 04:06 (le péché a été ôté) |
+| armoire.mp3 | wardrobe door creak soft / cabinet open close | Porte d'armoire qui s'entrouvre puis se referme (doux) | n° 4, 02:26 et 02:35 |
+| serpent.mp3 | snake hiss soft | Sifflement léger de serpent (très doux) | n° 4, 02:56 |

@@ -1,10 +1,10 @@
 """Aligne le texte d'écran (texte-ecran.txt) sur l'horodatage mot à mot de la voix (faster-whisper).
-Usage : python3 preparer.py mots.json texte-ecran.txt sortie.json
+Usage : python3 preparer.py mots.json texte-ecran.txt sortie.json [--pause T:D ...]
 Alignement caractère par caractère (difflib), insensible aux accents / ponctuation / chiffres écrits."""
 import json, re, sys, unicodedata, difflib
 
 CHIFFRES = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt", "19": "dix-neuf", "23": "vingt-trois", "10": "dix",
-      "12": "douze", "9": "neuf", "5": "cinq", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
+      "12": "douze", "9": "neuf", "5": "cinq", "36": "trente-six", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
       "71": "soixante et onze", "30": "trente", "80": "quatre-vingts", "90": "quatre-vingt-dix",
       "678": "six cent soixante-dix-huit", "847": "huit cent quarante-sept", "999": "neuf cent quatre-vingt-dix-neuf"}
 
@@ -19,6 +19,14 @@ def chiffres(s):
     return re.sub(r"\d+", lambda m: CHIFFRES.get(m.group(0), m.group(0)), s)
 
 mots = json.load(open(sys.argv[1]))
+# --pause T:D (répétable) : silence de D s inséré dans la voix à l'instant T (même liste que PAUSES dans mixer.py)
+args = sys.argv[1:]
+pauses = []
+while "--pause" in args:
+    i = args.index("--pause"); t, dd = map(float, args[i + 1].split(":")); pauses.append((t, dd)); del args[i:i + 2]
+sys.argv[1:] = args
+decale = lambda x: x + sum(dd for t, dd in pauses if x >= t)
+for m in mots: m["s"], m["e"] = decale(m["s"]), decale(m["e"])
 lignes = [l.rstrip("\n") for l in open(sys.argv[2], encoding="utf-8") if l.strip() and not l.startswith("#")]
 
 # flux de caractères de la voix
@@ -109,7 +117,7 @@ for p in phrases:
                 "lines": [l for l in lines if l]})
 # fin de chaque phrase : début de la phrase suivante de la même zone, ou dernier mot + 2,5 s
 for i, p in enumerate(out):
-    dern = max(w["s"] for l in p["lines"] for w in l)
+    dern = max((w["s"] for l in p["lines"] for w in l), default=p["start"])
     suiv = next((q["start"] for q in out[i + 1:] if q["zone"] == p["zone"]), None)
     if p["zone"] == "haut":
         fin = max(dern + 2.5, dern + 0.4)

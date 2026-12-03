@@ -7,7 +7,6 @@ import {Bible, Cadenas, Chaine, Coeur, Croix, Poids, Puits, Rayon, SacGrain} fro
 import {CarteVerset, Citation, Phrase, TexteHaut, usePolice} from '../components/Texte';
 import {CARTE_DUREE, CarteMidigrad, FonduNoir} from '../components/CarteMidigrad';
 import {CarteContacts} from '../components/CarteContacts';
-import {Filigrane} from '../components/Filigrane';
 import {C, clamp01, lerp, prog, SOL} from '../style';
 
 // « La chaîne du pardon » — prédication courte n° 1
@@ -362,7 +361,6 @@ export const Predication01: React.FC = () => {
       <TexteHaut phrases={PHRASES} coupure={CARTE - 0.05} />
       {/* pas de carte contacts : la voix de la n° 1 ne lit pas les numéros (le composant ne rend alors rien) */}
       <CarteContacts phrases={PHRASES} fin={FIN_VOIX} />
-      <Filigrane fin={CARTE} />
       <CarteMidigrad debut={CARTE} />
     </AbsoluteFill>
   );

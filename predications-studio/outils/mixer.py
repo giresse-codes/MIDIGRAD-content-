@@ -9,7 +9,10 @@ SONS = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 d = json.load(open(pjson)); A = d["ancres"]; fin_voix = d["finVoix"]
 NOM = os.path.splitext(os.path.basename(pjson))[0]
 # pause entre la fin de la voix et la carte MIDIGRAD (doit rester identique à CARTE dans PredicationNN.tsx)
-CARTE = fin_voix + {"p03": 1.4}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
+# silences insérés dans la voix (instant dans la voix d'origine, durée) : même liste que --pause de preparer.py
+PAUSES = {"p04": [(287.55, 1.0)]}.get(NOM, [])  # p04 : « Personne. » seul à l'écran ~2 s
+# (finVoix du json est déjà décalé par les pauses)
+CARTE = fin_voix + {"p03": 1.4, "p04": 1.4}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
 voix = next(os.path.join(dossier, f) for f in ("voix.wav", "voix.mp3") if os.path.exists(os.path.join(dossier, f)))
 
 # (fichier, instant, durée max, volume linéaire, fondu de sortie) — une liste par prédication (nom du json : p01, p02…)
@@ -53,6 +56,24 @@ def bruitages(n):
             ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
             # MANQUANTS (voir sons/LISTE.md) : papier.mp3 (factures qui s'empilent ≈ A["endette"]), coche.mp3 (≈ A["payer"] + 0.8)
         ]
+    if n == "p04":
+        return [
+            ("magie-lumiere", 0.3, 3.0, 0.18, 1.0),                   # la croix derrière Jean 3:36
+            ("magie-lumiere", A["scene2"] + 0.3, 3.0, 0.18, 1.0),    # la Bible ouverte (Tetelestai)
+            ("magie-lumiere", A["expier"] + 0.3, 2.5, 0.18, 1.0),    # la goutte devient lumière
+            ("coeur", A["coeur"] - 0.1, 2.4, 0.2, 0.8),              # il regarde le cœur
+            ("magie-lumiere", A["serpent"], 3.0, 0.2, 1.0),          # le serpent d'airain
+            ("magie-lumiere", A["releve"], 2.5, 0.18, 1.0),          # il relève les yeux
+            ("magie-lumiere", A["grace"] - 0.2, 3.0, 0.2, 1.2),      # GRÂCE
+            ("magie-lumiere", A["ciel"] - 0.3, 2.5, 0.18, 1.0),      # le groupe monte vers la lumière
+            ("magie-lumiere", A["ote"], 2.5, 0.2, 1.0),              # le péché a été ôté
+            ("magie-lumiere", A["verset2"] - 0.3, 2.5, 0.18, 1.0),   # Jean 3:36 (reprise)
+            ("magie-lumiere", A["foi2"] - 0.2, 2.5, 0.18, 1.0),      # la foi : rayon sur les églises
+            ("magie-lumiere", A["saints"] - 0.2, 3.0, 0.2, 1.2),     # SAINTS, JUSTES, PARFAITS
+            ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
+            # MANQUANTS (voir sons/LISTE.md) : armoire.mp3 (≈ A["cachee"], A["placard"]), serpent.mp3 (≈ A["brulant"]),
+            # chaine-brisee.mp3 (≈ A["ote"])
+        ]
     raise SystemExit(f"BRUITAGES à définir pour {n}")
 BRUITAGES = bruitages(NOM)
 
@@ -67,7 +88,20 @@ ln = (f"loudnorm=I=-14:TP=-1:LRA=11:measured_I={m['input_i']}:measured_TP={m['in
 
 entrees = ["-i", voix, "-stream_loop", "-1", "-i", f"{SONS}/musique.mp3"]
 for b in BRUITAGES: entrees += ["-i", f"{SONS}/{b[0]}.mp3"]
-f = [f"[0:a]aresample=48000,{ln},apad=whole_dur={DUREE},asplit=2[v][sc]",
+if PAUSES:  # découpe la voix et insère les silences
+    bornes = [0.0] + [t for t, _ in PAUSES]
+    seg = [f"[0:a]asplit={len(bornes)}" + "".join(f"[va{i}]" for i in range(len(bornes)))]
+    for i, b0 in enumerate(bornes):
+        b1 = f":end={bornes[i + 1]}" if i + 1 < len(bornes) else ""
+        seg.append(f"[va{i}]aresample=48000,atrim=start={b0}{b1},asetpts=PTS-STARTPTS[vs{i}]")
+        if i + 1 < len(bornes):
+            seg.append(f"anullsrc=r=48000:cl=mono,atrim=0:{PAUSES[i][1]}[vp{i}]")
+    ordre = "".join(f"[vs{i}]" + (f"[vp{i}]" if i + 1 < len(bornes) else "") for i in range(len(bornes)))
+    seg.append(f"{ordre}concat=n={2 * len(bornes) - 1}:v=0:a=1[v0]")
+    entree_voix = "[v0]"
+else:
+    seg, entree_voix = [], "[0:a]"
+f = seg + [f"{entree_voix}aresample=48000,{ln},apad=whole_dur={DUREE},asplit=2[v][sc]",
      # musique : ~9 %, fondu d'entrée, ducking sous la voix, fondu de sortie avec la carte
      f"[1:a]aresample=48000,atrim=0:{DUREE},volume=0.09,afade=t=in:d=1.5,afade=t=out:st={CARTE + 1.4}:d=1.6[mu]",
      "[mu][sc]sidechaincompress=threshold=0.03:ratio=4:attack=60:release=600:makeup=1[mud]"]
@@ -78,7 +112,7 @@ for i, (n, t0, dur, vol, fo) in enumerate(BRUITAGES):
              f"volume={vol},adelay={int(t0 * 1000)}:all=1[s{i}]")
     noms.append(f"[s{i}]")
 f.append(f"{''.join(noms)}amix=inputs={len(noms)}:normalize=0:duration=first,atrim=0:{DUREE},"
-         "volume=-0.3dB,alimiter=limit=0.891:attack=5:release=50:level=false[out]")
+         "volume=-0.3dB,alimiter=limit=0.83:attack=5:release=50:level=false[out]")
 run(["ffmpeg", "-y", "-hide_banner"] + entrees + ["-filter_complex", ";".join(f), "-map", "[out]", "-ac", "2", "-ar", "48000", sortie])
 r = run(["ffmpeg", "-hide_banner", "-i", sortie, "-af", "loudnorm=print_format=json", "-f", "null", "-"])
 m2 = json.loads(re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr, re.S).group(0))
