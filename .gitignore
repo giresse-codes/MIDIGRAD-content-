@@ -1,2 +1,10 @@
 rendu/episode1/episode1-tiktok.mp4
 rendu/episode1/episode1-youtube.mp4
+rendu/episode2/episode2-tiktok.mp4
+rendu/episode2/episode2-youtube.mp4
+outils/episode2/*.mp4
+outils/episode2/*.f32
+outils/episode2/*.wav
+outils/episode2/fonts/
+outils/episode2/timeline_v*.json
+outils/episode2/x_*

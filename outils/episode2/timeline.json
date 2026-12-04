@@ -1,0 +1,10333 @@
+{
+"pieces": [
+{
+"kind": "clip",
+"t0": 5.0,
+"t1": 6.25,
+"grade": "nuitbleue",
+"fx": [
+"rougedoux"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "ACC porte marquée",
+"phrase": "(accroche)",
+"sound": "whoosh",
+"shot": "34acc",
+"clip": "E2-34",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 6.25,
+"t1": 7.5,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "ACC le bélier",
+"phrase": "(accroche)",
+"sound": "agneau",
+"shot": "29acc",
+"image": "E2-29"
+},
+{
+"kind": "clip",
+"t0": 7.5,
+"t1": 8.75,
+"grade": "deluge",
+"fx": [
+"pluie",
+"eclairs"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "ACC l'arche dans la tempête",
+"phrase": "(accroche)",
+"sound": "tonnerre",
+"shot": "17acc",
+"clip": "E2-17",
+"src0": 2.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 8.75,
+"t1": 10.0,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "cut",
+"label": "ACC fumée vers la lumière",
+"phrase": "(accroche)",
+"sound": "magie-lumiere",
+"shot": "07acc",
+"clip": "E2-07",
+"src0": 4.0,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 10.0,
+"t1": 13.6,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"segs": [
+{
+"t0": 10.0,
+"t1": 10.4,
+"clip": "E2-01",
+"src0": 0.113,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 10.4,
+"t1": 12.69,
+"clip": "E2-01",
+"src0": 1.401,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 12.69,
+"t1": 13.17,
+"clip": "E2-01",
+"src0": 9.131,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 13.17,
+"t1": 15.28,
+"clip": "E2-01",
+"src0": 1.206,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "E2-01 l'Apôtre devant l'église (salut)",
+"phrase": "Bonjour, bien-aimés !",
+"sound": "ambiance-ville",
+"grade": "none",
+"decor": "EXT"
+},
+{
+"kind": "apostle",
+"t0": 13.6,
+"t1": 17.2,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"segs": [
+{
+"t0": 13.17,
+"t1": 15.28,
+"clip": "E2-01",
+"src0": 1.206,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 15.28,
+"t1": 15.64,
+"clip": "E2-01",
+"src0": 0.209,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 15.64,
+"t1": 16.55,
+"clip": "E2-01",
+"src0": 2.477,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 16.55,
+"t1": 17.2,
+"clip": "E2-01",
+"src0": 8.546,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "cut",
+"label": "E2-01 l'Apôtre devant l'église (salut)",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "EXT"
+},
+{
+"kind": "clip",
+"t0": 17.2,
+"t1": 19.66,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-02 souvenir sépia (habits de peau)",
+"phrase": "La dernière fois",
+"sound": "souffle",
+"shot": "02",
+"clip": "E2-02",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 19.66,
+"t1": 22.119999999999997,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-02 souvenir sépia (habits de peau) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 2.46,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 22.119999999999997,
+"t1": 24.58,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-02 souvenir sépia (habits de peau) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 4.92,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 24.58,
+"t1": 26.8,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-02 souvenir : un animal a dû mourir",
+"phrase": "Un animal a dû mourir",
+"sound": "coeur",
+"shot": "02",
+"clip": "E2-02",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 26.8,
+"t1": 29.3,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"segs": [
+{
+"t0": 26.8,
+"t1": 27.16,
+"clip": "02-silence",
+"src0": 4.866,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 27.16,
+"t1": 28.09,
+"clip": "02-parle-a",
+"src0": 0.334,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 28.09,
+"t1": 28.61,
+"clip": "02-silence",
+"src0": 4.089,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 28.61,
+"t1": 29.85,
+"clip": "02-parle-a",
+"src0": 0.601,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "E2-03 l'Apôtre au pupitre",
+"phrase": "Aujourd'hui, une question",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 29.3,
+"t1": 31.799999999999997,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"segs": [
+{
+"t0": 28.61,
+"t1": 29.85,
+"clip": "02-parle-a",
+"src0": 0.601,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 29.85,
+"t1": 30.31,
+"clip": "E2-A2b",
+"src0": 0.571,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 30.31,
+"t1": 33.44,
+"clip": "02-parle-b",
+"src0": 1.876,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-03 l'Apôtre au pupitre",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 31.799999999999997,
+"t1": 34.3,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"segs": [
+{
+"t0": 30.31,
+"t1": 33.44,
+"clip": "02-parle-b",
+"src0": 1.876,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 33.44,
+"t1": 33.9,
+"clip": "02-silence",
+"src0": 7.847,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 33.9,
+"t1": 34.3,
+"clip": "E2-A2b",
+"src0": 4.439,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-03 l'Apôtre au pupitre",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 34.3,
+"t1": 37.14,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"segs": [
+{
+"t0": 34.3,
+"t1": 34.52,
+"clip": "E2-A2",
+"src0": 4.833,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 34.52,
+"t1": 35.05,
+"clip": "E2-A2",
+"src0": 2.132,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 35.05,
+"t1": 36.02,
+"clip": "E2-A3",
+"src0": 3.929,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 36.02,
+"t1": 36.41,
+"clip": "E2-A4",
+"src0": 2.869,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 36.41,
+"t1": 37.94,
+"clip": "E2-A4",
+"src0": 4.563,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "E2-A2 l'Apôtre ouvre la Bible / parle",
+"phrase": "Pourquoi a-t-il fallu du sang",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "apostle",
+"t0": 37.14,
+"t1": 39.98,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"segs": [
+{
+"t0": 36.41,
+"t1": 37.94,
+"clip": "E2-A4",
+"src0": 4.563,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 37.94,
+"t1": 38.51,
+"clip": "E2-A3",
+"src0": 1.835,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 38.51,
+"t1": 40.94,
+"clip": "E2-A2",
+"src0": 4.071,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-A2 l'Apôtre ouvre la Bible / parle",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "apostle",
+"t0": 39.98,
+"t1": 42.82,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"segs": [
+{
+"t0": 38.51,
+"t1": 40.94,
+"clip": "E2-A2",
+"src0": 4.071,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 40.94,
+"t1": 41.32,
+"clip": "E2-A2",
+"src0": 2.935,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 41.32,
+"t1": 42.82,
+"clip": "E2-A3",
+"src0": 3.13,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-A2 l'Apôtre ouvre la Bible / parle",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "clip",
+"t0": 42.82,
+"t1": 45.83,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-02 sépia : premier acte de pardon",
+"phrase": "premier acte de pardon",
+"sound": "magie-lumiere",
+"shot": "02",
+"clip": "E2-02",
+"src0": 2.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 45.83,
+"t1": 48.84,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-02 sépia : premier acte de pardon (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 5.01,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 48.84,
+"t1": 52.24,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-02 sépia (carte Gn 3:21)",
+"phrase": "Genèse, chapitre trois, verset vingt et un",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 4.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 52.24,
+"t1": 55.64,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-02 sépia (carte Gn 3:21) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 6.45,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 55.64,
+"t1": 58.26,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"segs": [
+{
+"t0": 55.64,
+"t1": 55.67,
+"clip": "E2-A1",
+"src0": 8.705,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 55.67,
+"t1": 56.06,
+"clip": "E2-A1",
+"src0": 1.332,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 56.06,
+"t1": 56.48,
+"clip": "E2-A1",
+"src0": 8.818,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 56.48,
+"t1": 57.84,
+"clip": "E2-A1",
+"src0": 5.47,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 57.84,
+"t1": 58.26,
+"clip": "E2-A1",
+"src0": 8.686,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "fade",
+"label": "E2-A1 l'Apôtre en grand (nef)",
+"phrase": "Seulement, ils n'ont pas compris",
+"sound": "",
+"grade": "none",
+"decor": "NEF"
+},
+{
+"kind": "clip",
+"t0": 58.26,
+"t1": 59.78,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-04 Abel berger",
+"phrase": "deux fils",
+"sound": "agneau",
+"shot": "04",
+"clip": "E2-04",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 59.78,
+"t1": 61.52,
+"grade": "matin",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "cut",
+"label": "E2-05 Caïn laboureur",
+"phrase": "Caïn et Abel",
+"sound": "",
+"shot": "05",
+"clip": "E2-05",
+"src0": 0.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 61.52,
+"t1": 62.78,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-04 Abel et l'agneau",
+"phrase": "Abel fut berger",
+"sound": "agneau",
+"shot": "04",
+"clip": "E2-04",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 62.78,
+"t1": 64.16,
+"grade": "matin",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-05 Caïn laboure",
+"phrase": "Caïn fut laboureur",
+"sound": "travail-terre",
+"shot": "05",
+"clip": "E2-05",
+"src0": 1.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 64.16,
+"t1": 67.04,
+"grade": "matin",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-06 les deux offrandes",
+"phrase": "Un jour, chacun apporte",
+"sound": "",
+"shot": "06",
+"clip": "E2-06",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 67.04,
+"t1": 68.92,
+"grade": "matin",
+"fx": [],
+"rect": [
+0,
+50,
+800,
+450
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-06 recadré sur Caïn",
+"phrase": "Caïn apporte des fruits",
+"sound": "",
+"shot": "06c",
+"clip": "E2-06",
+"src0": 1.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 68.92,
+"t1": 70.96,
+"grade": "matin",
+"fx": [],
+"rect": [
+480,
+60,
+800,
+450
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-06 recadré sur Abel",
+"phrase": "Abel apporte les premiers-nés",
+"sound": "agneau",
+"shot": "06a",
+"clip": "E2-06",
+"src0": 2.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 70.96,
+"t1": 74.24,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "flash",
+"label": "E2-07 la fumée d'Abel monte vers la lumière",
+"phrase": "L'Éternel porta un regard favorable",
+"sound": "magie-lumiere",
+"shot": "07",
+"clip": "E2-07",
+"src0": 1.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 74.24,
+"t1": 77.94,
+"grade": "chute",
+"fx": [],
+"rect": [
+420,
+60,
+860,
+484
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-08 l'offrande de Caïn (fumée rabattue)",
+"phrase": "mais il ne porta pas",
+"sound": "vent-fort",
+"shot": "08",
+"clip": "E2-08",
+"src0": 0.5,
+"speed": 0.865
+},
+{
+"kind": "apostle",
+"t0": 77.94,
+"t1": 80.03,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"segs": [
+{
+"t0": 77.94,
+"t1": 78.27,
+"clip": "E2-A3",
+"src0": 1.233,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 78.27,
+"t1": 78.57,
+"clip": "E2-A3",
+"src0": 4.054,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 78.57,
+"t1": 79.22,
+"clip": "E2-A4",
+"src0": 2.535,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 79.22,
+"t1": 81.69,
+"clip": "E2-A4",
+"src0": 4.263,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-A3 l'Apôtre : « Pourquoi ? »",
+"phrase": "Pourquoi ?",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "apostle",
+"t0": 80.03,
+"t1": 82.12,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"segs": [
+{
+"t0": 79.22,
+"t1": 81.69,
+"clip": "E2-A4",
+"src0": 4.263,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 81.69,
+"t1": 82.11,
+"clip": "E2-A3",
+"src0": 0.127,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 82.11,
+"t1": 82.12,
+"clip": "E2-A2",
+"src0": 4.235,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-A3 l'Apôtre : « Pourquoi ? »",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "clip",
+"t0": 82.12,
+"t1": 84.46000000000001,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-07 (carte Hé 11:4)",
+"phrase": "C'est par la foi qu'Abel",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 3.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 84.46000000000001,
+"t1": 86.8,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-07 (carte Hé 11:4) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 5.34,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 86.8,
+"t1": 88.22,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-07 Abel prie",
+"phrase": "Abel est venu avec foi",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 5.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 88.22,
+"t1": 91.2,
+"grade": "matin",
+"fx": [],
+"rect": [
+480,
+60,
+800,
+450
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-06 Abel et son agneau",
+"phrase": "avec le sang d'un agneau",
+"sound": "agneau",
+"shot": "06a",
+"clip": "E2-06",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 91.2,
+"t1": 92.52,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-09 Caïn irrité",
+"phrase": "Mais Caïn s'est irrité",
+"sound": "vent-fort",
+"shot": "09",
+"clip": "E2-09",
+"src0": 2.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 92.52,
+"t1": 94.64,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "cut",
+"label": "E2-09 la jalousie (gros plan)",
+"phrase": "La jalousie",
+"sound": "",
+"shot": "09",
+"clip": "E2-09",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 94.64,
+"t1": 96.08,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-10 les deux frères au crépuscule",
+"phrase": "il s'est levé contre son frère",
+"sound": "",
+"shot": "10",
+"clip": "E2-10",
+"src0": 1.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 96.08,
+"t1": 98.12,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-11 le champ vide (rien n'est montré)",
+"phrase": "Le premier meurtre",
+"sound": "vent-doux",
+"shot": "11",
+"clip": "E2-11",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 98.12,
+"t1": 100.6,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-07 la lumière sur l'offrande d'Abel",
+"phrase": "Abel offrit ce qui plaisait",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 100.6,
+"t1": 103.46,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-07 (carte Hé 11:4)",
+"phrase": "Le même verset",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 6.99,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 103.46,
+"t1": 106.32000000000001,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-07 (carte Hé 11:4) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 106.32000000000001,
+"t1": 109.18,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-07 (carte Hé 11:4) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 2.86,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 109.18,
+"t1": 111.42,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "flash",
+"label": "E2-02 sépia : le modèle",
+"phrase": "le modèle que Dieu avait manifesté",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 111.42,
+"t1": 113.66,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-02 sépia : le modèle (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 7.24,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 113.66,
+"t1": 116.40666666666667,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-04 (carte Gn 4:4)",
+"phrase": "Genèse, chapitre quatre, verset quatre",
+"sound": "",
+"shot": "04",
+"clip": "E2-04",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 116.40666666666667,
+"t1": 119.15333333333334,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-04 (carte Gn 4:4) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "04",
+"clip": "E2-04",
+"src0": 7.103,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 119.15333333333334,
+"t1": 121.9,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-04 (carte Gn 4:4) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "04",
+"clip": "E2-04",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 121.9,
+"t1": 124.01,
+"grade": "matin",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-05 Caïn et la terre",
+"phrase": "Mais Caïn a offert tout ce qui était beau",
+"sound": "",
+"shot": "05",
+"clip": "E2-05",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 124.01,
+"t1": 126.12,
+"grade": "matin",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-05 Caïn et la terre (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "05",
+"clip": "E2-05",
+"src0": 2.11,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 126.12,
+"t1": 129.2,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-02 sépia (carte Gn 3:17)",
+"phrase": "Car Dieu avait dit à Adam",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 6.77,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 129.2,
+"t1": 132.28,
+"grade": "sepia",
+"fx": [
+"souvenir"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-02 sépia (carte Gn 3:17) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "02",
+"clip": "E2-02",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 132.28,
+"t1": 135.34,
+"grade": "chute",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-08 image : Caïn et ses fruits (carte Gn 4:3)",
+"phrase": "Et Genèse, chapitre quatre, verset trois",
+"sound": "",
+"shot": "08i",
+"image": "E2-08"
+},
+{
+"kind": "image",
+"t0": 135.34,
+"t1": 138.4,
+"grade": "chute",
+"fx": [
+"poussiere"
+],
+"rect": [
+160,
+60,
+960,
+540
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-08 image : Caïn et ses fruits (carte Gn 4:3) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "08i",
+"image": "E2-08"
+},
+{
+"kind": "clip",
+"t0": 138.4,
+"t1": 141.02,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-04 Abel",
+"phrase": "Or Abel n'a rien fait",
+"sound": "",
+"shot": "04",
+"clip": "E2-04",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 141.02,
+"t1": 144.68,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-07 l'offrande d'Abel",
+"phrase": "il a offert à Dieu le sang",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 2.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 144.68,
+"t1": 147.07,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-07 (carte Lv 17:11)",
+"phrase": "Lévitique, chapitre dix-sept",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 7.46,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 147.07,
+"t1": 149.46,
+"grade": "matin",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-07 (carte Lv 17:11) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "07",
+"clip": "E2-07",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 149.46,
+"t1": 152.92,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-11 le champ vide au crépuscule",
+"phrase": "Vous voyez, bien-aimés",
+"sound": "",
+"shot": "11",
+"clip": "E2-11",
+"src0": 4.0,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 152.92,
+"t1": 154.16,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"segs": [
+{
+"t0": 152.92,
+"t1": 154.16,
+"clip": "02-parle-a",
+"src0": 1.773,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "Apôtre en grand (pupitre)",
+"phrase": "grandit maintenant",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "clip",
+"t0": 154.16,
+"t1": 156.29,
+"grade": "deluge",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-12 la ville violente, de loin",
+"phrase": "Les années passent",
+"sound": "foule",
+"shot": "12",
+"clip": "E2-12",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 156.29,
+"t1": 158.42,
+"grade": "deluge",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-12 la ville violente, de loin (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "12",
+"clip": "E2-12",
+"src0": 2.13,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 158.42,
+"t1": 162.12,
+"grade": "deluge",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-12 (carte Gn 6:5)",
+"phrase": "L'Éternel vit que la méchanceté",
+"sound": "",
+"shot": "12",
+"clip": "E2-12",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 162.12,
+"t1": 164.31,
+"grade": "desert",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-13 Noé",
+"phrase": "Mais un homme trouve grâce",
+"sound": "magie-lumiere",
+"shot": "13",
+"clip": "E2-13",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 164.31,
+"t1": 166.5,
+"grade": "desert",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-13 Noé (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "13",
+"clip": "E2-13",
+"src0": 2.19,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 166.5,
+"t1": 168.26,
+"grade": "desert",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-13 l'arche en construction",
+"phrase": "Dieu lui demande de construire",
+"sound": "travail-terre",
+"shot": "13",
+"clip": "E2-13",
+"src0": 5.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 168.26,
+"t1": 169.98,
+"grade": "desert",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-14 Noé construit",
+"phrase": "Pendant des années, Noé construit",
+"sound": "travail-terre",
+"shot": "14n",
+"clip": "E2-14",
+"src0": 4.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 169.98,
+"t1": 171.44,
+"grade": "desert",
+"fx": [
+"peau"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "cut",
+"label": "E2-14 les moqueurs (peau corrigée)",
+"phrase": "pendant que les autres se moquent",
+"sound": "foule",
+"shot": "14m",
+"clip": "E2-14",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 171.44,
+"t1": 173.78,
+"grade": "desert",
+"fx": [
+"peau"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-15 les animaux entrent deux par deux",
+"phrase": "Puis les animaux entrent",
+"sound": "agneau+elephant",
+"shot": "15",
+"clip": "E2-15",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 173.78,
+"t1": 175.48,
+"grade": "deluge",
+"fx": [
+"tremble"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-16 la porte se ferme (secousse)",
+"phrase": "La porte se ferme",
+"sound": "tonnerre",
+"shot": "16",
+"clip": "E2-16",
+"src0": 5.0,
+"speed": 1.0,
+"shake_t": 174.28
+},
+{
+"kind": "clip",
+"t0": 175.48,
+"t1": 179.1,
+"grade": "deluge",
+"fx": [
+"pluie",
+"eclairs"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-17 l'arche dans la tempête",
+"phrase": "Et la pluie tombe",
+"sound": "tonnerre",
+"shot": "17",
+"clip": "E2-17",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 179.1,
+"t1": 182.86,
+"grade": "clair",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-18 la colombe, la lumière revient",
+"phrase": "Quand les eaux se retirent",
+"sound": "ailes",
+"shot": "18",
+"clip": "E2-18",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 182.86,
+"t1": 185.51333333333335,
+"grade": "clair",
+"fx": [
+"fumee"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-19 l'autel de Noé (carte Gn 8:20)",
+"phrase": "Noé bâtit un autel",
+"sound": "feu",
+"shot": "19",
+"clip": "E2-19",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 185.51333333333335,
+"t1": 188.16666666666666,
+"grade": "clair",
+"fx": [
+"fumee"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-19 l'autel de Noé (carte Gn 8:20) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "19",
+"clip": "E2-19",
+"src0": 2.653,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 188.16666666666666,
+"t1": 190.82,
+"grade": "clair",
+"fx": [
+"fumee"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-19 l'autel de Noé (carte Gn 8:20) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "19",
+"clip": "E2-19",
+"src0": 5.307,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 190.82,
+"t1": 194.26,
+"grade": "clair",
+"fx": [
+"fumee"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "cut",
+"label": "E2-19 Noé prie devant l'autel",
+"phrase": "Avant de bâtir sa maison",
+"sound": "",
+"shot": "19",
+"clip": "E2-19",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 194.26,
+"t1": 196.44,
+"grade": "clair",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "flash",
+"label": "E2-20 l'arc-en-ciel apparaît",
+"phrase": "Et Dieu fait une alliance",
+"sound": "magie-lumiere",
+"shot": "20",
+"clip": "E2-20",
+"src0": 1.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 196.44,
+"t1": 198.62,
+"grade": "clair",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-20 l'arc-en-ciel apparaît (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "20",
+"clip": "E2-20",
+"src0": 3.68,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 198.62,
+"t1": 200.66,
+"grade": "nuit",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-21 Abraham sous les étoiles",
+"phrase": "Bien plus tard",
+"sound": "vent-doux",
+"shot": "21",
+"clip": "E2-21",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 200.66,
+"t1": 202.86,
+"grade": "nuit",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-21 Abraham (gros plan)",
+"phrase": "Abraham",
+"sound": "",
+"shot": "21",
+"clip": "E2-21",
+"src0": 4.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 202.86,
+"t1": 205.06,
+"grade": "nuit",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-21 Abraham (gros plan) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "21",
+"clip": "E2-21",
+"src0": 6.7,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 205.06,
+"t1": 207.4,
+"grade": "nuit",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-21 (carte Gn 22:2)",
+"phrase": "Prends ton fils",
+"sound": "",
+"shot": "21",
+"clip": "E2-21",
+"src0": 7.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 207.4,
+"t1": 209.74,
+"grade": "nuit",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-21 (carte Gn 22:2) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "21",
+"clip": "E2-21",
+"src0": 7.51,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 209.74,
+"t1": 211.48,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "flash",
+"label": "E2-22b Abraham à l'aube",
+"phrase": "Abraham se lève de bon matin",
+"sound": "",
+"shot": "22b",
+"clip": "E2-22b",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 211.48,
+"t1": 212.8,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-22 le départ avec l'âne",
+"phrase": "Ils marchent trois jours",
+"sound": "pas-herbe",
+"shot": "22",
+"clip": "E2-22",
+"src0": 2.0,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 212.8,
+"t1": 216.68,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-23 image : la marche, Isaac porte le bois",
+"phrase": "Isaac porte le bois",
+"sound": "pas-herbe",
+"shot": "23",
+"image": "E2-23"
+},
+{
+"kind": "clip",
+"t0": 216.68,
+"t1": 219.57333333333335,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-24 Isaac interroge son père",
+"phrase": "il pose une question",
+"sound": "",
+"shot": "24",
+"clip": "E2-24",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 219.57333333333335,
+"t1": 222.46666666666667,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-24 Isaac interroge son père (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "24",
+"clip": "E2-24",
+"src0": 2.893,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 222.46666666666667,
+"t1": 225.36,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-24 Isaac interroge son père (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "24",
+"clip": "E2-24",
+"src0": 5.787,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 225.36,
+"t1": 227.96,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-25 image : Abraham ému",
+"phrase": "Abraham répond",
+"sound": "",
+"shot": "25",
+"image": "E2-25"
+},
+{
+"kind": "clip",
+"t0": 227.96,
+"t1": 231.94,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-22b Abraham, regard vers le ciel",
+"phrase": "Dieu se pourvoira lui-même",
+"sound": "",
+"shot": "22b",
+"clip": "E2-22b",
+"src0": 5.5,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 231.94,
+"t1": 235.74,
+"grade": "desert2",
+"fx": [
+"poussiere",
+"assombrit"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-26 image : en haut de la montagne (zoom lent vers Abraham)",
+"phrase": "Arrivé en haut",
+"sound": "vent-doux",
+"shot": "26",
+"plx": 0.018,
+"image": "E2-26",
+"dark_t": 235.74
+},
+{
+"kind": "clip",
+"t0": 235.74,
+"t1": 237.68,
+"grade": "desert2",
+"fx": [
+"assombrit"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "cut",
+"label": "E2-26b Abraham main levée (le ciel s'assombrit)",
+"phrase": "Il lève la main",
+"sound": "",
+"shot": "26b",
+"clip": "E2-26b",
+"src0": 0,
+"speed": 1.0,
+"dark_t": 235.74
+},
+{
+"kind": "clip",
+"t0": 237.68,
+"t1": 240.3,
+"grade": "desert2",
+"fx": [
+"rayon"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "flash",
+"label": "E2-26b la lumière de l'ange (rayon doré)",
+"phrase": "Et l'ange de l'Éternel",
+"sound": "magie-lumiere",
+"shot": "26L",
+"clip": "E2-26b",
+"src0": 4.3,
+"speed": 1.0,
+"ray_t": 237.68
+},
+{
+"kind": "clip",
+"t0": 240.3,
+"t1": 242.8,
+"grade": "ange",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-27 l'ange",
+"phrase": "Abraham ! Abraham !",
+"sound": "ailes",
+"shot": "27",
+"clip": "E2-27",
+"src0": 3.0,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 242.8,
+"t1": 243.98,
+"grade": "ange",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-27b image : l'ange arrête Abraham",
+"phrase": "N'avance pas ta main",
+"sound": "",
+"shot": "27b",
+"image": "E2-27b"
+},
+{
+"kind": "image",
+"t0": 243.98,
+"t1": 245.38,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-28 image : Isaac sain et sauf",
+"phrase": "sur l'enfant",
+"sound": "",
+"shot": "28",
+"image": "E2-28"
+},
+{
+"kind": "clip",
+"t0": 245.38,
+"t1": 247.68,
+"grade": "desert2",
+"fx": [
+"rayon"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-26b gros plan : Abraham lève les yeux",
+"phrase": "Abraham lève les yeux",
+"sound": "",
+"shot": "26L",
+"clip": "E2-26b",
+"src0": 7.0,
+"speed": 1.0,
+"ray_t": 245.38
+},
+{
+"kind": "image",
+"t0": 247.68,
+"t1": 250.74,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-29 image : le bélier, cornes dans le buisson",
+"phrase": "un bélier retenu",
+"sound": "agneau",
+"shot": "29",
+"image": "E2-29"
+},
+{
+"kind": "image",
+"t0": 250.74,
+"t1": 254.6,
+"grade": "desert2",
+"fx": [
+"or",
+"fumee"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-30a image : le bélier sur l'autel, fumée",
+"phrase": "Le bélier meurt à la place",
+"sound": "feu",
+"shot": "30a",
+"image": "E2-30a"
+},
+{
+"kind": "apostle",
+"t0": 254.6,
+"t1": 258.17,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"segs": [
+{
+"t0": 254.6,
+"t1": 254.81,
+"clip": "E2-A4",
+"src0": 3.112,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 254.81,
+"t1": 256.33,
+"clip": "E2-A4",
+"src0": 4.611,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 256.33,
+"t1": 257.13,
+"clip": "E2-A2",
+"src0": 1.132,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 257.13,
+"t1": 257.93,
+"clip": "E2-A3",
+"src0": 3.673,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 257.93,
+"t1": 258.77,
+"clip": "E2-A4",
+"src0": 2.522,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "fade",
+"label": "E2-A4 l'Apôtre : « à la place »",
+"phrase": "Retenez bien ce mot",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "apostle",
+"t0": 258.17,
+"t1": 261.74,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"segs": [
+{
+"t0": 257.93,
+"t1": 258.77,
+"clip": "E2-A4",
+"src0": 2.522,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 258.77,
+"t1": 261.56,
+"clip": "E2-A4",
+"src0": 4.048,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 261.56,
+"t1": 261.74,
+"clip": "E2-A3",
+"src0": 1.803,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "cut",
+"label": "E2-A4 l'Apôtre : « à la place »",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "clip",
+"t0": 261.74,
+"t1": 264.20666666666665,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-30c Abraham main sur le cœur",
+"phrase": "Dieu, ici, cherchait",
+"sound": "",
+"shot": "26c",
+"clip": "E2-26b",
+"src0": 6.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 264.20666666666665,
+"t1": 265.6,
+"grade": "crepuscule",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-30c Abraham main sur le cœur (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "26c",
+"clip": "E2-26b",
+"src0": 7.383,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 265.6,
+"t1": 269.14,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"segs": [
+{
+"t0": 265.6,
+"t1": 268.82,
+"clip": "02-parle-b",
+"src0": 3.027,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 268.82,
+"t1": 269.14,
+"clip": "E2-A2b",
+"src0": 1.064,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "fade",
+"label": "Apôtre en grand : « le sacrifice n'est pas l'acte »",
+"phrase": "Le sacrifice n'est pas l'acte",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "clip",
+"t0": 269.14,
+"t1": 271.62,
+"grade": "desert2",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-30b prière de dos (carte 1 S 15:22)",
+"phrase": "Le premier livre de Samuel",
+"sound": "",
+"shot": "30b",
+"clip": "E2-30b",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 271.62,
+"t1": 274.09999999999997,
+"grade": "desert2",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-30b prière de dos (carte 1 S 15:22) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "30b",
+"clip": "E2-30b",
+"src0": 2.48,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 274.09999999999997,
+"t1": 276.58,
+"grade": "desert2",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "cut",
+"label": "E2-30b prière de dos (carte 1 S 15:22) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "30b",
+"clip": "E2-30b",
+"src0": 4.96,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 276.58,
+"t1": 278.69,
+"grade": "desert2",
+"fx": [
+"or",
+"fumee"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-30a image : le bélier sur l'autel",
+"phrase": "Isaac fut sacrifié au travers",
+"sound": "",
+"shot": "30a",
+"image": "E2-30a"
+},
+{
+"kind": "image",
+"t0": 278.69,
+"t1": 280.8,
+"grade": "desert2",
+"fx": [
+"or",
+"fumee"
+],
+"rect": [
+160,
+60,
+960,
+540
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-30a image : le bélier sur l'autel (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "30a",
+"image": "E2-30a"
+},
+{
+"kind": "image",
+"t0": 280.8,
+"t1": 283.48,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-29 image (carte Gn 22:13)",
+"phrase": "Genèse, chapitre vingt-deux, verset treize",
+"sound": "",
+"shot": "29",
+"image": "E2-29"
+},
+{
+"kind": "image",
+"t0": 283.48,
+"t1": 286.15999999999997,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+160,
+60,
+960,
+540
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-29 image (carte Gn 22:13) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "29",
+"image": "E2-29"
+},
+{
+"kind": "image",
+"t0": 286.15999999999997,
+"t1": 288.84,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-29 image (carte Gn 22:13) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "29",
+"image": "E2-29"
+},
+{
+"kind": "image",
+"t0": 288.84,
+"t1": 291.7,
+"grade": "desert2",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-28 image : le père et le fils",
+"phrase": "Isaac fut sacrifié dans le cœur",
+"sound": "",
+"shot": "28",
+"image": "E2-28"
+},
+{
+"kind": "clip",
+"t0": 291.7,
+"t1": 294.1933333333333,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-22b Abraham (carte Gn 22:12)",
+"phrase": "Genèse, chapitre vingt-deux, verset douze",
+"sound": "",
+"shot": "22b",
+"clip": "E2-22b",
+"src0": 3.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 294.1933333333333,
+"t1": 296.68666666666667,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-22b Abraham (carte Gn 22:12) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "22b",
+"clip": "E2-22b",
+"src0": 5.493,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 296.68666666666667,
+"t1": 299.18,
+"grade": "desert2",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "cut",
+"label": "E2-22b Abraham (carte Gn 22:12) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "22b",
+"clip": "E2-22b",
+"src0": 7.357,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 299.18,
+"t1": 302.42,
+"grade": "desert2",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-30b prière (carte Hé 11:17)",
+"phrase": "Et Hébreux, chapitre onze, verset dix-sept",
+"sound": "",
+"shot": "30b",
+"clip": "E2-30b",
+"src0": 4.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 302.42,
+"t1": 305.66,
+"grade": "desert2",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-30b prière (carte Hé 11:17) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "30b",
+"clip": "E2-30b",
+"src0": 6.61,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 305.66,
+"t1": 308.14,
+"grade": "egypte",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-31 les esclaves en Égypte",
+"phrase": "Des siècles plus tard",
+"sound": "foule",
+"shot": "31",
+"clip": "E2-31",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 308.14,
+"t1": 309.44,
+"grade": "egypte",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-31 esclaves (fouet hors champ)",
+"phrase": "esclaves en Égypte",
+"sound": "",
+"shot": "31b",
+"clip": "E2-31",
+"src0": 5.5,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 309.44,
+"t1": 313.02,
+"grade": "egypte",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-32 image : Pharaon refuse",
+"phrase": "Le pharaon refuse",
+"sound": "feu",
+"shot": "32",
+"image": "E2-32"
+},
+{
+"kind": "image",
+"t0": 313.02,
+"t1": 314.3,
+"grade": "egypte",
+"fx": [
+"eclairs"
+],
+"rect": [
+240,
+20,
+800,
+450
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-32 image serrée : la dernière plaie",
+"phrase": "une dernière plaie",
+"sound": "tonnerre",
+"shot": "32z",
+"image": "E2-32"
+},
+{
+"kind": "clip",
+"t0": 314.3,
+"t1": 315.78,
+"grade": "egypte",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-33 la famille et l'agneau",
+"phrase": "Chaque famille d'Israël",
+"sound": "agneau",
+"shot": "33",
+"clip": "E2-33",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 315.78,
+"t1": 317.68,
+"grade": "egypte",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "cut",
+"label": "E2-33 l'agneau sans défaut",
+"phrase": "un agneau sans défaut",
+"sound": "",
+"shot": "33",
+"clip": "E2-33",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 317.68,
+"t1": 320.24,
+"grade": "nuitbleue",
+"fx": [
+"rougedoux"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "fade",
+"label": "E2-34 le sang sur les poteaux",
+"phrase": "et mettre de son sang",
+"sound": "",
+"shot": "34",
+"clip": "E2-34",
+"src0": 2.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 320.24,
+"t1": 322.14,
+"grade": "nuitbleue",
+"fx": [
+"rougedoux"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-34 le linteau",
+"phrase": "et le linteau",
+"sound": "",
+"shot": "34",
+"clip": "E2-34",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 322.14,
+"t1": 325.18,
+"grade": "egypte",
+"fx": [
+"peau"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-35 le repas, prêts à partir",
+"phrase": "Ils mangent le repas debout",
+"sound": "",
+"shot": "35",
+"skin_amt": 0.25,
+"clip": "E2-35",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "image",
+"t0": 325.18,
+"t1": 327.9,
+"grade": "nuitbleue",
+"fx": [
+"ombre"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-36 image : la rue la nuit, l'ombre passe",
+"phrase": "Cette nuit-là",
+"sound": "vent-fort",
+"shot": "36",
+"plx": 0.03,
+"image": "E2-36"
+},
+{
+"kind": "image",
+"t0": 327.9,
+"t1": 330.56,
+"grade": "nuitbleue",
+"fx": [
+"ombre"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-36 image (carte Ex 12:13)",
+"phrase": "Mais Dieu avait dit",
+"sound": "",
+"shot": "36",
+"plx": 0.03,
+"image": "E2-36"
+},
+{
+"kind": "image",
+"t0": 330.56,
+"t1": 333.21999999999997,
+"grade": "nuitbleue",
+"fx": [
+"ombre"
+],
+"rect": [
+160,
+60,
+960,
+540
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-36 image (carte Ex 12:13) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "36",
+"plx": 0.03,
+"image": "E2-36"
+},
+{
+"kind": "image",
+"t0": 333.21999999999997,
+"t1": 335.88,
+"grade": "nuitbleue",
+"fx": [
+"ombre"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "cut",
+"label": "E2-36 image (carte Ex 12:13) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "36",
+"plx": 0.03,
+"image": "E2-36"
+},
+{
+"kind": "clip",
+"t0": 335.88,
+"t1": 338.24,
+"grade": "egypte",
+"fx": [
+"peau"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-35 la famille",
+"phrase": "Ce n'était pas la qualité",
+"sound": "",
+"shot": "35",
+"skin_amt": 0.25,
+"clip": "E2-35",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 338.24,
+"t1": 340.08,
+"grade": "nuitbleue",
+"fx": [
+"rougedoux"
+],
+"rect": [
+480,
+40,
+800,
+450
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "flash",
+"label": "E2-34 gros plan sur la porte",
+"phrase": "C'était le sang sur la porte",
+"sound": "",
+"shot": "34z",
+"clip": "E2-34",
+"src0": 7.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 340.08,
+"t1": 342.46,
+"grade": "egypte",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-37 le peuple sort d'Égypte",
+"phrase": "Et au matin",
+"sound": "foule",
+"shot": "37",
+"clip": "E2-37",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 342.46,
+"t1": 344.38,
+"grade": "egypte",
+"fx": [
+"poussiere"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-37 libre",
+"phrase": "libre",
+"sound": "",
+"shot": "37",
+"clip": "E2-37",
+"src0": 6.0,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 344.38,
+"t1": 347.94,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"segs": [
+{
+"t0": 344.38,
+"t1": 344.49,
+"clip": "E2-A4",
+"src0": 3.207,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 344.49,
+"t1": 345.04,
+"clip": "E2-A4",
+"src0": 4.586,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 345.04,
+"t1": 345.78,
+"clip": "E2-A2",
+"src0": 1.857,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 345.78,
+"t1": 346.32,
+"clip": "E2-A2",
+"src0": 5.791,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 346.32,
+"t1": 346.95,
+"clip": "E2-A4",
+"src0": 3.005,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 346.95,
+"t1": 348.32,
+"clip": "E2-A3",
+"src0": 3.423,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? »",
+"phrase": "Attendons un peu",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "apostle",
+"t0": 347.94,
+"t1": 351.5,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"segs": [
+{
+"t0": 346.95,
+"t1": 348.32,
+"clip": "E2-A3",
+"src0": 3.423,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 348.32,
+"t1": 348.73,
+"clip": "E2-A3",
+"src0": 0.587,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 348.73,
+"t1": 349.86,
+"clip": "E2-A4",
+"src0": 5.784,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 349.86,
+"t1": 350.36,
+"clip": "E2-A2",
+"src0": 0.648,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 350.36,
+"t1": 350.81,
+"clip": "E2-A2",
+"src0": 5.463,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 350.81,
+"t1": 351.32,
+"clip": "E2-A4",
+"src0": 2.987,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 351.32,
+"t1": 351.5,
+"clip": "E2-A3",
+"src0": 3.269,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? »",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "clip",
+"t0": 351.5,
+"t1": 353.8,
+"grade": "dore",
+"fx": [
+"rougedoux",
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-37b la porte à l'aube",
+"phrase": "l'obéissance, la foi et la croyance",
+"sound": "",
+"shot": "37b",
+"clip": "E2-37b",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 353.8,
+"t1": 356.1,
+"grade": "dore",
+"fx": [
+"rougedoux",
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-37b la porte à l'aube (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "37b",
+"clip": "E2-37b",
+"src0": 2.3,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 356.1,
+"t1": 359.12,
+"grade": "dore",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "flash",
+"label": "E2-37c la croix dans la lumière",
+"phrase": "le pardon éternel",
+"sound": "magie-lumiere",
+"shot": "37c",
+"clip": "E2-37c",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 359.12,
+"t1": 362.32,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"segs": [
+{
+"t0": 359.12,
+"t1": 359.18,
+"clip": "E2-A3",
+"src0": 1.169,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 359.18,
+"t1": 360.36,
+"clip": "E2-A3",
+"src0": 3.03,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 360.36,
+"t1": 360.78,
+"clip": "E2-A3",
+"src0": 1.356,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 360.78,
+"t1": 361.69,
+"clip": "E2-A4",
+"src0": 5.56,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 361.69,
+"t1": 362.32,
+"clip": "E2-A2",
+"src0": 1.916,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "fade",
+"label": "E2-A3 l'Apôtre : « qu'avons-nous vu ? »",
+"phrase": "Alors, bien-aimés, qu'avons-nous vu",
+"sound": "",
+"grade": "none",
+"decor": "VITRAUX"
+},
+{
+"kind": "clip",
+"t0": 362.32,
+"t1": 364.02,
+"grade": "dore",
+"fx": [],
+"rect": [
+0,
+135,
+800,
+450
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-38 panneau 1 : Abel et son agneau",
+"phrase": "Abel et son agneau",
+"sound": "whoosh",
+"shot": "38p0",
+"panel": 0,
+"clip": "E2-38",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 364.02,
+"t1": 365.74,
+"grade": "dore",
+"fx": [],
+"rect": [
+80,
+135,
+800,
+450
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-38 panneau 2 : Noé et son autel",
+"phrase": "Noé et son autel",
+"sound": "",
+"shot": "38p1",
+"panel": 1,
+"clip": "E2-38",
+"src0": 1.5,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 365.74,
+"t1": 368.84,
+"grade": "dore",
+"fx": [],
+"rect": [
+400,
+135,
+800,
+450
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-38 panneau 3 : Abraham et le bélier",
+"phrase": "Abraham et le bélier",
+"sound": "",
+"shot": "38p2",
+"panel": 2,
+"clip": "E2-38",
+"src0": 3.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 368.84,
+"t1": 372.52,
+"grade": "dore",
+"fx": [],
+"rect": [
+480,
+135,
+800,
+450
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "cut",
+"label": "E2-38 panneau 4 : l'Égypte et le sang",
+"phrase": "L'Égypte et le sang",
+"sound": "",
+"shot": "38p3",
+"panel": 3,
+"clip": "E2-38",
+"src0": 3.17,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 372.52,
+"t1": 376.46,
+"grade": "dore",
+"fx": [],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-38 la lumière monte",
+"phrase": "une vie est donnée",
+"sound": "magie-lumiere",
+"shot": "38",
+"clip": "E2-38",
+"src0": 5.51,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 376.46,
+"t1": 379.2133333333333,
+"grade": "dore",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"trans": "fade",
+"label": "E2-39 l'agneau (carte Hé 9:22)",
+"phrase": "La Bible le résume ainsi",
+"sound": "",
+"shot": "39",
+"clip": "E2-39",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 379.2133333333333,
+"t1": 381.9666666666667,
+"grade": "dore",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"trans": "fade",
+"label": "E2-39 l'agneau (carte Hé 9:22) (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "39",
+"clip": "E2-39",
+"src0": 2.753,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 381.9666666666667,
+"t1": 384.72,
+"grade": "dore",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"trans": "cut",
+"label": "E2-39 l'agneau (carte Hé 9:22) (suite 2)",
+"phrase": "",
+"sound": "",
+"shot": "39",
+"clip": "E2-39",
+"src0": 5.507,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 384.72,
+"t1": 386.8,
+"grade": "dore",
+"fx": [
+"flou"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-38 flouté : recommencés",
+"phrase": "Mais tous ces sacrifices",
+"sound": "",
+"shot": "38f",
+"clip": "E2-38",
+"src0": 0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 386.8,
+"t1": 388.88,
+"grade": "dore",
+"fx": [
+"flou"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"trans": "fade",
+"label": "E2-38 flouté : recommencés (suite 1)",
+"phrase": "",
+"sound": "",
+"shot": "38f",
+"clip": "E2-38",
+"src0": 2.08,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 388.88,
+"t1": 391.12,
+"grade": "dore",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-37c la croix",
+"phrase": "Ils montraient du doigt",
+"sound": "",
+"shot": "37c",
+"clip": "E2-37c",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "clip",
+"t0": 391.12,
+"t1": 395.02,
+"grade": "dore",
+"fx": [
+"or"
+],
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"trans": "flash",
+"label": "E2-39 l'agneau de Dieu",
+"phrase": "Un jour, Dieu se pourvoirait",
+"sound": "agneau",
+"shot": "39",
+"clip": "E2-39",
+"src0": 5.0,
+"speed": 1.0
+},
+{
+"kind": "apostle",
+"t0": 395.02,
+"t1": 397.8,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"segs": [
+{
+"t0": 395.02,
+"t1": 395.17,
+"clip": "E2-A1",
+"src0": 9.638,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 395.17,
+"t1": 402.64,
+"clip": "E2-A1",
+"src0": 0.5,
+"speed": 0.997,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "E2-A1 l'Apôtre en grand (prochain épisode)",
+"phrase": "Dans le prochain épisode",
+"sound": "",
+"grade": "none",
+"decor": "NEF"
+},
+{
+"kind": "apostle",
+"t0": 397.8,
+"t1": 400.58,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"segs": [
+{
+"t0": 395.17,
+"t1": 402.64,
+"clip": "E2-A1",
+"src0": 0.5,
+"speed": 0.997,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "E2-A1 l'Apôtre en grand (prochain épisode)",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "NEF"
+},
+{
+"kind": "apostle",
+"t0": 400.58,
+"t1": 403.36,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"segs": [
+{
+"t0": 395.17,
+"t1": 402.64,
+"clip": "E2-A1",
+"src0": 0.5,
+"speed": 0.997,
+"talk": 1
+},
+{
+"t0": 402.64,
+"t1": 403.36,
+"clip": "E2-A1",
+"src0": 9.008,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "cut",
+"label": "E2-A1 l'Apôtre en grand (prochain épisode)",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "NEF"
+},
+{
+"kind": "apostle",
+"t0": 403.36,
+"t1": 406.9533333333334,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.13,
+1.03,
+0.6,
+-0.6,
+-0.4,
+0.4
+],
+"segs": [
+{
+"t0": 403.36,
+"t1": 403.4,
+"clip": "E2-A2b",
+"src0": 2.327,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 403.4,
+"t1": 406.32,
+"clip": "02-parle-b",
+"src0": 2.685,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 406.32,
+"t1": 406.85,
+"clip": "02-silence",
+"src0": 4.297,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 406.85,
+"t1": 409.15,
+"clip": "E2-A2b",
+"src0": 5.386,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "Apôtre au pupitre + carte contacts",
+"phrase": "Si vous avez des questions",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 406.9533333333334,
+"t1": 410.5466666666667,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.02,
+1.12,
+0.8,
+-0.2,
+0,
+0
+],
+"segs": [
+{
+"t0": 406.32,
+"t1": 406.85,
+"clip": "02-silence",
+"src0": 4.297,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 406.85,
+"t1": 409.15,
+"clip": "E2-A2b",
+"src0": 5.386,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 409.15,
+"t1": 409.68,
+"clip": "E2-A2b",
+"src0": 3.058,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 409.68,
+"t1": 410.54,
+"clip": "02-parle-a",
+"src0": 4.262,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 410.54,
+"t1": 410.93,
+"clip": "02-silence",
+"src0": 6.349,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "cut",
+"label": "Apôtre au pupitre + carte contacts",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 410.5466666666667,
+"t1": 414.14,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.0,
+1.1,
+0,
+0,
+0,
+0
+],
+"segs": [
+{
+"t0": 409.68,
+"t1": 410.54,
+"clip": "02-parle-a",
+"src0": 4.262,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 410.54,
+"t1": 410.93,
+"clip": "02-silence",
+"src0": 6.349,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 410.93,
+"t1": 418.48,
+"clip": "02-parle-b",
+"src0": 0.0,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "Apôtre au pupitre + carte contacts",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 414.14,
+"t1": 417.73333333333335,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.12,
+1.02,
+0,
+0,
+0,
+0
+],
+"segs": [
+{
+"t0": 410.93,
+"t1": 418.48,
+"clip": "02-parle-b",
+"src0": 0.0,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "Apôtre au pupitre + carte contacts",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 417.73333333333335,
+"t1": 421.3266666666667,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.1,
+1.1,
+-1,
+1,
+0,
+0
+],
+"segs": [
+{
+"t0": 410.93,
+"t1": 418.48,
+"clip": "02-parle-b",
+"src0": 0.0,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 418.48,
+"t1": 422.11,
+"clip": "E2-A2b",
+"src0": 4.224,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "cut",
+"label": "Apôtre au pupitre + carte contacts",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 421.3266666666667,
+"t1": 424.92,
+"rect": [
+0,
+0,
+1280,
+720
+],
+"move": [
+1.1,
+1.1,
+1,
+-1,
+0,
+0
+],
+"segs": [
+{
+"t0": 418.48,
+"t1": 422.11,
+"clip": "E2-A2b",
+"src0": 4.224,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 422.11,
+"t1": 423.02,
+"clip": "E2-A2b",
+"src0": 1.944,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 423.02,
+"t1": 424.47,
+"clip": "02-parle-a",
+"src0": 8.342,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 424.47,
+"t1": 424.92,
+"clip": "02-silence",
+"src0": 7.808,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "cut",
+"label": "Apôtre au pupitre + carte contacts",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "BLEU"
+},
+{
+"kind": "apostle",
+"t0": 424.92,
+"t1": 428.495,
+"rect": [
+240,
+0,
+800,
+450
+],
+"move": [
+1.04,
+1.13,
+-0.6,
+0.6,
+0.5,
+-0.5
+],
+"segs": [
+{
+"t0": 424.92,
+"t1": 425.17,
+"clip": "E2-01",
+"src0": 0.142,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 425.17,
+"t1": 426.26,
+"clip": "E2-01",
+"src0": 2.489,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 426.26,
+"t1": 426.66,
+"clip": "E2-01",
+"src0": 9.202,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 426.66,
+"t1": 427.56,
+"clip": "E2-01",
+"src0": 1.091,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 427.56,
+"t1": 428.02,
+"clip": "E2-01",
+"src0": 0.134,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 428.02,
+"t1": 428.74,
+"clip": "E2-01",
+"src0": 6.274,
+"speed": 1.0,
+"talk": 1
+}
+],
+"trans": "fade",
+"label": "E2-A5 (E2-01) l'Apôtre devant l'église, main sur le cœur",
+"phrase": "Merci d'avoir regardé",
+"sound": "",
+"grade": "none",
+"decor": "EXT"
+},
+{
+"kind": "apostle",
+"t0": 428.495,
+"t1": 432.07,
+"rect": [
+140,
+0,
+1000,
+563
+],
+"move": [
+1.12,
+1.12,
+0,
+0,
+1,
+-1
+],
+"segs": [
+{
+"t0": 428.02,
+"t1": 428.74,
+"clip": "E2-01",
+"src0": 6.274,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 428.74,
+"t1": 429.47,
+"clip": "E2-01",
+"src0": 8.584,
+"speed": 1.0,
+"talk": 0
+},
+{
+"t0": 429.47,
+"t1": 431.39,
+"clip": "E2-01",
+"src0": 6.025,
+"speed": 1.0,
+"talk": 1
+},
+{
+"t0": 431.39,
+"t1": 432.07,
+"clip": "E2-01",
+"src0": 0.054,
+"speed": 1.0,
+"talk": 0
+}
+],
+"trans": "cut",
+"label": "E2-A5 (E2-01) l'Apôtre devant l'église, main sur le cœur",
+"phrase": "",
+"sound": "",
+"grade": "none",
+"decor": "EXT"
+}
+],
+"apostle": [
+{
+"t0": 0.0,
+"t1": 9.0,
+"clip": "02-silence",
+"src0": 0.3,
+"talk": 0
+},
+{
+"t0": 9.0,
+"t1": 10.4,
+"clip": "02-silence",
+"src0": 0.3,
+"talk": 0
+},
+{
+"t0": 10.4,
+"t1": 12.69,
+"clip": "02-parle-a",
+"src0": 0.978,
+"talk": 1
+},
+{
+"t0": 12.69,
+"t1": 13.17,
+"clip": "02-silence",
+"src0": 0.99,
+"talk": 0
+},
+{
+"t0": 13.17,
+"t1": 15.28,
+"clip": "02-parle-b",
+"src0": 2.127,
+"talk": 1
+},
+{
+"t0": 15.28,
+"t1": 15.64,
+"clip": "02-silence",
+"src0": 3.486,
+"talk": 0
+},
+{
+"t0": 15.64,
+"t1": 16.55,
+"clip": "02-parle-a",
+"src0": 0.72,
+"talk": 1
+},
+{
+"t0": 16.55,
+"t1": 17.45,
+"clip": "02-silence",
+"src0": 1.797,
+"talk": 0
+},
+{
+"t0": 17.45,
+"t1": 21.26,
+"clip": "02-parle-b",
+"src0": 2.055,
+"talk": 1
+},
+{
+"t0": 21.26,
+"t1": 21.62,
+"clip": "02-silence",
+"src0": 3.534,
+"talk": 0
+},
+{
+"t0": 21.62,
+"t1": 24.43,
+"clip": "02-parle-a",
+"src0": 5.768,
+"talk": 1
+},
+{
+"t0": 24.43,
+"t1": 25.01,
+"clip": "02-silence",
+"src0": 3.456,
+"talk": 0
+},
+{
+"t0": 25.01,
+"t1": 26.66,
+"clip": "02-parle-b",
+"src0": 1.643,
+"talk": 1
+},
+{
+"t0": 26.66,
+"t1": 27.16,
+"clip": "02-silence",
+"src0": 1.661,
+"talk": 0
+},
+{
+"t0": 27.16,
+"t1": 28.09,
+"clip": "02-parle-a",
+"src0": 3.2,
+"talk": 1
+},
+{
+"t0": 28.09,
+"t1": 28.61,
+"clip": "02-silence",
+"src0": 3.537,
+"talk": 0
+},
+{
+"t0": 28.61,
+"t1": 29.85,
+"clip": "02-parle-b",
+"src0": 6.043,
+"talk": 1
+},
+{
+"t0": 29.85,
+"t1": 30.31,
+"clip": "02-silence",
+"src0": 0.604,
+"talk": 0
+},
+{
+"t0": 30.31,
+"t1": 33.44,
+"clip": "02-parle-a",
+"src0": 1.184,
+"talk": 1
+},
+{
+"t0": 33.44,
+"t1": 33.9,
+"clip": "02-silence",
+"src0": 0.928,
+"talk": 0
+},
+{
+"t0": 33.9,
+"t1": 34.52,
+"clip": "02-parle-b",
+"src0": 1.617,
+"talk": 1
+},
+{
+"t0": 34.52,
+"t1": 35.05,
+"clip": "02-silence",
+"src0": 1.94,
+"talk": 0
+},
+{
+"t0": 35.05,
+"t1": 36.02,
+"clip": "02-parle-a",
+"src0": 5.231,
+"talk": 1
+},
+{
+"t0": 36.02,
+"t1": 36.41,
+"clip": "02-silence",
+"src0": 1.051,
+"talk": 0
+},
+{
+"t0": 36.41,
+"t1": 37.94,
+"clip": "02-parle-b",
+"src0": 0.025,
+"talk": 1
+},
+{
+"t0": 37.94,
+"t1": 38.51,
+"clip": "02-silence",
+"src0": 1.676,
+"talk": 0
+},
+{
+"t0": 38.51,
+"t1": 40.94,
+"clip": "02-parle-a",
+"src0": 2.74,
+"talk": 1
+},
+{
+"t0": 40.94,
+"t1": 41.32,
+"clip": "02-silence",
+"src0": 2.265,
+"talk": 0
+},
+{
+"t0": 41.32,
+"t1": 44.29,
+"clip": "02-parle-b",
+"src0": 4.365,
+"talk": 1
+},
+{
+"t0": 44.29,
+"t1": 44.69,
+"clip": "02-silence",
+"src0": 2.762,
+"talk": 0
+},
+{
+"t0": 44.69,
+"t1": 46.67,
+"clip": "02-parle-a",
+"src0": 4.057,
+"talk": 1
+},
+{
+"t0": 46.67,
+"t1": 47.12,
+"clip": "02-silence",
+"src0": 2.47,
+"talk": 0
+},
+{
+"t0": 47.12,
+"t1": 48.26,
+"clip": "02-parle-b",
+"src0": 4.334,
+"talk": 1
+},
+{
+"t0": 48.26,
+"t1": 48.92,
+"clip": "02-silence",
+"src0": 0.216,
+"talk": 0
+},
+{
+"t0": 48.92,
+"t1": 50.57,
+"clip": "02-parle-a",
+"src0": 7.376,
+"talk": 1
+},
+{
+"t0": 50.57,
+"t1": 51.05,
+"clip": "02-silence",
+"src0": 3.12,
+"talk": 0
+},
+{
+"t0": 51.05,
+"t1": 53.63,
+"clip": "02-parle-b",
+"src0": 4.346,
+"talk": 1
+},
+{
+"t0": 53.63,
+"t1": 54.06,
+"clip": "02-silence",
+"src0": 3.191,
+"talk": 0
+},
+{
+"t0": 54.06,
+"t1": 54.87,
+"clip": "02-parle-a",
+"src0": 3.547,
+"talk": 1
+},
+{
+"t0": 54.87,
+"t1": 55.67,
+"clip": "02-silence",
+"src0": 1.596,
+"talk": 0
+},
+{
+"t0": 55.67,
+"t1": 56.06,
+"clip": "02-parle-b",
+"src0": 0.741,
+"talk": 1
+},
+{
+"t0": 56.06,
+"t1": 56.48,
+"clip": "02-silence",
+"src0": 2.537,
+"talk": 0
+},
+{
+"t0": 56.48,
+"t1": 57.84,
+"clip": "02-parle-a",
+"src0": 0.528,
+"talk": 1
+},
+{
+"t0": 57.84,
+"t1": 58.57,
+"clip": "02-silence",
+"src0": 0.269,
+"talk": 0
+},
+{
+"t0": 58.57,
+"t1": 59.8,
+"clip": "02-parle-b",
+"src0": 1.319,
+"talk": 1
+},
+{
+"t0": 59.8,
+"t1": 60.15,
+"clip": "02-silence",
+"src0": 0.649,
+"talk": 0
+},
+{
+"t0": 60.15,
+"t1": 61.26,
+"clip": "02-parle-a",
+"src0": 2.972,
+"talk": 1
+},
+{
+"t0": 61.26,
+"t1": 61.64,
+"clip": "02-silence",
+"src0": 0.21,
+"talk": 0
+},
+{
+"t0": 61.64,
+"t1": 62.63,
+"clip": "02-parle-b",
+"src0": 0.002,
+"talk": 1
+},
+{
+"t0": 62.63,
+"t1": 63.05,
+"clip": "02-silence",
+"src0": 0.605,
+"talk": 0
+},
+{
+"t0": 63.05,
+"t1": 64.24,
+"clip": "02-parle-a",
+"src0": 0.879,
+"talk": 1
+},
+{
+"t0": 64.24,
+"t1": 64.74,
+"clip": "02-silence",
+"src0": 1.454,
+"talk": 0
+},
+{
+"t0": 64.74,
+"t1": 66.7,
+"clip": "02-parle-b",
+"src0": 0.143,
+"talk": 1
+},
+{
+"t0": 66.7,
+"t1": 67.21,
+"clip": "02-silence",
+"src0": 3.497,
+"talk": 0
+},
+{
+"t0": 67.21,
+"t1": 68.69,
+"clip": "02-parle-a",
+"src0": 5.14,
+"talk": 1
+},
+{
+"t0": 68.69,
+"t1": 69.14,
+"clip": "02-silence",
+"src0": 0.594,
+"talk": 0
+},
+{
+"t0": 69.14,
+"t1": 70.86,
+"clip": "02-parle-b",
+"src0": 1.471,
+"talk": 1
+},
+{
+"t0": 70.86,
+"t1": 71.41,
+"clip": "02-silence",
+"src0": 1.39,
+"talk": 0
+},
+{
+"t0": 71.41,
+"t1": 74.29,
+"clip": "02-parle-a",
+"src0": 2.538,
+"talk": 1
+},
+{
+"t0": 74.29,
+"t1": 74.71,
+"clip": "02-silence",
+"src0": 0.491,
+"talk": 0
+},
+{
+"t0": 74.71,
+"t1": 77.81,
+"clip": "02-parle-b",
+"src0": 3.778,
+"talk": 1
+},
+{
+"t0": 77.81,
+"t1": 78.27,
+"clip": "02-silence",
+"src0": 3.972,
+"talk": 0
+},
+{
+"t0": 78.27,
+"t1": 78.57,
+"clip": "02-parle-a",
+"src0": 4.45,
+"talk": 1
+},
+{
+"t0": 78.57,
+"t1": 79.22,
+"clip": "02-silence",
+"src0": 1.935,
+"talk": 0
+},
+{
+"t0": 79.22,
+"t1": 81.69,
+"clip": "02-parle-b",
+"src0": 0.436,
+"talk": 1
+},
+{
+"t0": 81.69,
+"t1": 82.11,
+"clip": "02-silence",
+"src0": 0.409,
+"talk": 0
+},
+{
+"t0": 82.11,
+"t1": 82.9,
+"clip": "02-parle-a",
+"src0": 3.104,
+"talk": 1
+},
+{
+"t0": 82.9,
+"t1": 83.48,
+"clip": "02-silence",
+"src0": 1.059,
+"talk": 0
+},
+{
+"t0": 83.48,
+"t1": 86.36,
+"clip": "02-parle-b",
+"src0": 3.871,
+"talk": 1
+},
+{
+"t0": 86.36,
+"t1": 86.95,
+"clip": "02-silence",
+"src0": 0.646,
+"talk": 0
+},
+{
+"t0": 86.95,
+"t1": 90.94,
+"clip": "02-parle-a",
+"src0": 0.135,
+"talk": 1
+},
+{
+"t0": 90.94,
+"t1": 91.51,
+"clip": "02-silence",
+"src0": 3.804,
+"talk": 0
+},
+{
+"t0": 91.51,
+"t1": 92.55,
+"clip": "02-parle-b",
+"src0": 3.439,
+"talk": 1
+},
+{
+"t0": 92.55,
+"t1": 92.94,
+"clip": "02-silence",
+"src0": 0.586,
+"talk": 0
+},
+{
+"t0": 92.94,
+"t1": 95.98,
+"clip": "02-parle-a",
+"src0": 3.699,
+"talk": 1
+},
+{
+"t0": 95.98,
+"t1": 96.44,
+"clip": "02-silence",
+"src0": 0.108,
+"talk": 0
+},
+{
+"t0": 96.44,
+"t1": 97.5,
+"clip": "02-parle-b",
+"src0": 3.427,
+"talk": 1
+},
+{
+"t0": 97.5,
+"t1": 98.16,
+"clip": "02-silence",
+"src0": 3.914,
+"talk": 0
+},
+{
+"t0": 98.16,
+"t1": 100.19,
+"clip": "02-parle-a",
+"src0": 6.751,
+"talk": 1
+},
+{
+"t0": 100.19,
+"t1": 100.66,
+"clip": "02-silence",
+"src0": 2.785,
+"talk": 0
+},
+{
+"t0": 100.66,
+"t1": 103.04,
+"clip": "02-parle-b",
+"src0": 1.35,
+"talk": 1
+},
+{
+"t0": 103.04,
+"t1": 103.43,
+"clip": "02-silence",
+"src0": 1.467,
+"talk": 0
+},
+{
+"t0": 103.43,
+"t1": 104.1,
+"clip": "02-parle-a",
+"src0": 1.533,
+"talk": 1
+},
+{
+"t0": 104.1,
+"t1": 104.46,
+"clip": "02-silence",
+"src0": 3.088,
+"talk": 0
+},
+{
+"t0": 104.46,
+"t1": 105.47,
+"clip": "02-parle-b",
+"src0": 3.483,
+"talk": 1
+},
+{
+"t0": 105.47,
+"t1": 105.93,
+"clip": "02-silence",
+"src0": 3.116,
+"talk": 0
+},
+{
+"t0": 105.93,
+"t1": 107.04,
+"clip": "02-parle-a",
+"src0": 2.881,
+"talk": 1
+},
+{
+"t0": 107.04,
+"t1": 107.42,
+"clip": "02-silence",
+"src0": 0.892,
+"talk": 0
+},
+{
+"t0": 107.42,
+"t1": 112.82,
+"clip": "02-parle-b",
+"src0": 1.745,
+"talk": 1
+},
+{
+"t0": 112.82,
+"t1": 113.64,
+"clip": "02-silence",
+"src0": 3.94,
+"talk": 0
+},
+{
+"t0": 113.64,
+"t1": 115.64,
+"clip": "02-parle-a",
+"src0": 6.693,
+"talk": 1
+},
+{
+"t0": 115.64,
+"t1": 116.16,
+"clip": "02-silence",
+"src0": 3.224,
+"talk": 0
+},
+{
+"t0": 116.16,
+"t1": 121.19,
+"clip": "02-parle-b",
+"src0": 2.062,
+"talk": 1
+},
+{
+"t0": 121.19,
+"t1": 122.24,
+"clip": "02-silence",
+"src0": 2.959,
+"talk": 0
+},
+{
+"t0": 122.24,
+"t1": 125.84,
+"clip": "02-parle-a",
+"src0": 1.417,
+"talk": 1
+},
+{
+"t0": 125.84,
+"t1": 126.29,
+"clip": "02-silence",
+"src0": 2.071,
+"talk": 0
+},
+{
+"t0": 126.29,
+"t1": 131.83,
+"clip": "02-parle-b",
+"src0": 0.715,
+"talk": 1
+},
+{
+"t0": 131.83,
+"t1": 132.2,
+"clip": "02-silence",
+"src0": 0.116,
+"talk": 0
+},
+{
+"t0": 132.2,
+"t1": 137.32,
+"clip": "02-parle-a",
+"src0": 0.132,
+"talk": 1
+},
+{
+"t0": 137.32,
+"t1": 138.49,
+"clip": "02-silence",
+"src0": 1.118,
+"talk": 0
+},
+{
+"t0": 138.49,
+"t1": 142.24,
+"clip": "02-parle-b",
+"src0": 0.985,
+"talk": 1
+},
+{
+"t0": 142.24,
+"t1": 142.71,
+"clip": "02-silence",
+"src0": 2.77,
+"talk": 0
+},
+{
+"t0": 142.71,
+"t1": 143.76,
+"clip": "02-parle-a",
+"src0": 8.417,
+"talk": 1
+},
+{
+"t0": 143.76,
+"t1": 144.25,
+"clip": "02-silence",
+"src0": 1.789,
+"talk": 0
+},
+{
+"t0": 144.25,
+"t1": 146.35,
+"clip": "02-parle-b",
+"src0": 5.107,
+"talk": 1
+},
+{
+"t0": 146.35,
+"t1": 146.94,
+"clip": "02-silence",
+"src0": 3.952,
+"talk": 0
+},
+{
+"t0": 146.94,
+"t1": 148.59,
+"clip": "02-parle-a",
+"src0": 7.831,
+"talk": 1
+},
+{
+"t0": 148.59,
+"t1": 149.53,
+"clip": "02-silence",
+"src0": 1.459,
+"talk": 0
+},
+{
+"t0": 149.53,
+"t1": 152.54,
+"clip": "02-parle-b",
+"src0": 1.001,
+"talk": 1
+},
+{
+"t0": 152.54,
+"t1": 152.91,
+"clip": "02-silence",
+"src0": 0.907,
+"talk": 0
+},
+{
+"t0": 152.91,
+"t1": 154.6,
+"clip": "02-parle-a",
+"src0": 1.605,
+"talk": 1
+},
+{
+"t0": 154.6,
+"t1": 155.07,
+"clip": "02-silence",
+"src0": 0.817,
+"talk": 0
+},
+{
+"t0": 155.07,
+"t1": 158.03,
+"clip": "02-parle-b",
+"src0": 2.864,
+"talk": 1
+},
+{
+"t0": 158.03,
+"t1": 158.55,
+"clip": "02-silence",
+"src0": 3.601,
+"talk": 0
+},
+{
+"t0": 158.55,
+"t1": 161.86,
+"clip": "02-parle-a",
+"src0": 5.496,
+"talk": 1
+},
+{
+"t0": 161.86,
+"t1": 162.27,
+"clip": "02-silence",
+"src0": 1.918,
+"talk": 0
+},
+{
+"t0": 162.27,
+"t1": 162.99,
+"clip": "02-parle-b",
+"src0": 4.46,
+"talk": 1
+},
+{
+"t0": 162.99,
+"t1": 163.52,
+"clip": "02-silence",
+"src0": 3.199,
+"talk": 0
+},
+{
+"t0": 163.52,
+"t1": 164.63,
+"clip": "02-parle-a",
+"src0": 0.741,
+"talk": 1
+},
+{
+"t0": 164.63,
+"t1": 165.37,
+"clip": "02-silence",
+"src0": 2.642,
+"talk": 0
+},
+{
+"t0": 165.37,
+"t1": 165.78,
+"clip": "02-parle-b",
+"src0": 6.496,
+"talk": 1
+},
+{
+"t0": 165.78,
+"t1": 166.83,
+"clip": "02-silence",
+"src0": 3.129,
+"talk": 0
+},
+{
+"t0": 166.83,
+"t1": 173.49,
+"clip": "02-parle-a",
+"src0": 2.393,
+"talk": 1
+},
+{
+"t0": 173.49,
+"t1": 173.9,
+"clip": "02-silence",
+"src0": 1.912,
+"talk": 0
+},
+{
+"t0": 173.9,
+"t1": 175.16,
+"clip": "02-parle-b",
+"src0": 1.123,
+"talk": 1
+},
+{
+"t0": 175.16,
+"t1": 175.89,
+"clip": "02-silence",
+"src0": 3.157,
+"talk": 0
+},
+{
+"t0": 175.89,
+"t1": 176.82,
+"clip": "02-parle-a",
+"src0": 2.966,
+"talk": 1
+},
+{
+"t0": 176.82,
+"t1": 177.21,
+"clip": "02-silence",
+"src0": 3.203,
+"talk": 0
+},
+{
+"t0": 177.21,
+"t1": 178.65,
+"clip": "02-parle-b",
+"src0": 5.937,
+"talk": 1
+},
+{
+"t0": 178.65,
+"t1": 179.08,
+"clip": "02-silence",
+"src0": 1.583,
+"talk": 0
+},
+{
+"t0": 179.08,
+"t1": 180.29,
+"clip": "02-parle-a",
+"src0": 3.468,
+"talk": 1
+},
+{
+"t0": 180.29,
+"t1": 180.84,
+"clip": "02-silence",
+"src0": 3.787,
+"talk": 0
+},
+{
+"t0": 180.84,
+"t1": 182.38,
+"clip": "02-parle-b",
+"src0": 4.356,
+"talk": 1
+},
+{
+"t0": 182.38,
+"t1": 183.03,
+"clip": "02-silence",
+"src0": 0.68,
+"talk": 0
+},
+{
+"t0": 183.03,
+"t1": 190.07,
+"clip": "02-parle-a",
+"src0": 0.357,
+"talk": 1
+},
+{
+"t0": 190.07,
+"t1": 190.93,
+"clip": "02-silence",
+"src0": 0.605,
+"talk": 0
+},
+{
+"t0": 190.93,
+"t1": 192.16,
+"clip": "02-parle-b",
+"src0": 5.719,
+"talk": 1
+},
+{
+"t0": 192.16,
+"t1": 192.87,
+"clip": "02-silence",
+"src0": 3.226,
+"talk": 0
+},
+{
+"t0": 192.87,
+"t1": 193.82,
+"clip": "02-parle-a",
+"src0": 1.301,
+"talk": 1
+},
+{
+"t0": 193.82,
+"t1": 194.38,
+"clip": "02-silence",
+"src0": 3.306,
+"talk": 0
+},
+{
+"t0": 194.38,
+"t1": 196.01,
+"clip": "02-parle-b",
+"src0": 5.803,
+"talk": 1
+},
+{
+"t0": 196.01,
+"t1": 196.62,
+"clip": "02-silence",
+"src0": 2.629,
+"talk": 0
+},
+{
+"t0": 196.62,
+"t1": 197.79,
+"clip": "02-parle-a",
+"src0": 3.042,
+"talk": 1
+},
+{
+"t0": 197.79,
+"t1": 198.63,
+"clip": "02-silence",
+"src0": 2.195,
+"talk": 0
+},
+{
+"t0": 198.63,
+"t1": 201.51,
+"clip": "02-parle-b",
+"src0": 0.612,
+"talk": 1
+},
+{
+"t0": 201.51,
+"t1": 201.99,
+"clip": "02-silence",
+"src0": 0.057,
+"talk": 0
+},
+{
+"t0": 201.99,
+"t1": 204.5,
+"clip": "02-parle-a",
+"src0": 7.126,
+"talk": 1
+},
+{
+"t0": 204.5,
+"t1": 204.9,
+"clip": "02-silence",
+"src0": 2.599,
+"talk": 0
+},
+{
+"t0": 204.9,
+"t1": 205.99,
+"clip": "02-parle-b",
+"src0": 3.402,
+"talk": 1
+},
+{
+"t0": 205.99,
+"t1": 206.35,
+"clip": "02-silence",
+"src0": 3.734,
+"talk": 0
+},
+{
+"t0": 206.35,
+"t1": 206.91,
+"clip": "02-parle-a",
+"src0": 4.03,
+"talk": 1
+},
+{
+"t0": 206.91,
+"t1": 207.3,
+"clip": "02-silence",
+"src0": 3.487,
+"talk": 0
+},
+{
+"t0": 207.3,
+"t1": 208.04,
+"clip": "02-parle-b",
+"src0": 5.626,
+"talk": 1
+},
+{
+"t0": 208.04,
+"t1": 208.57,
+"clip": "02-silence",
+"src0": 0.844,
+"talk": 0
+},
+{
+"t0": 208.57,
+"t1": 209.13,
+"clip": "02-parle-a",
+"src0": 2.34,
+"talk": 1
+},
+{
+"t0": 209.13,
+"t1": 209.69,
+"clip": "02-silence",
+"src0": 1.172,
+"talk": 0
+},
+{
+"t0": 209.69,
+"t1": 211.1,
+"clip": "02-parle-b",
+"src0": 1.477,
+"talk": 1
+},
+{
+"t0": 211.1,
+"t1": 211.92,
+"clip": "02-silence",
+"src0": 2.346,
+"talk": 0
+},
+{
+"t0": 211.92,
+"t1": 214.79,
+"clip": "02-parle-a",
+"src0": 1.81,
+"talk": 1
+},
+{
+"t0": 214.79,
+"t1": 215.55,
+"clip": "02-silence",
+"src0": 1.676,
+"talk": 0
+},
+{
+"t0": 215.55,
+"t1": 217.79,
+"clip": "02-parle-b",
+"src0": 0.696,
+"talk": 1
+},
+{
+"t0": 217.79,
+"t1": 218.45,
+"clip": "02-silence",
+"src0": 3.64,
+"talk": 0
+},
+{
+"t0": 218.45,
+"t1": 219.9,
+"clip": "02-parle-a",
+"src0": 2.972,
+"talk": 1
+},
+{
+"t0": 219.9,
+"t1": 220.57,
+"clip": "02-silence",
+"src0": 1.833,
+"talk": 0
+},
+{
+"t0": 220.57,
+"t1": 221.58,
+"clip": "02-parle-b",
+"src0": 3.815,
+"talk": 1
+},
+{
+"t0": 221.58,
+"t1": 222.26,
+"clip": "02-silence",
+"src0": 3.617,
+"talk": 0
+},
+{
+"t0": 222.26,
+"t1": 224.39,
+"clip": "02-parle-a",
+"src0": 3.247,
+"talk": 1
+},
+{
+"t0": 224.39,
+"t1": 225.46,
+"clip": "02-silence",
+"src0": 3.671,
+"talk": 0
+},
+{
+"t0": 225.46,
+"t1": 226.36,
+"clip": "02-parle-b",
+"src0": 3.336,
+"talk": 1
+},
+{
+"t0": 226.36,
+"t1": 227.09,
+"clip": "02-silence",
+"src0": 2.127,
+"talk": 0
+},
+{
+"t0": 227.09,
+"t1": 227.6,
+"clip": "02-parle-a",
+"src0": 4.89,
+"talk": 1
+},
+{
+"t0": 227.6,
+"t1": 228.21,
+"clip": "02-silence",
+"src0": 0.075,
+"talk": 0
+},
+{
+"t0": 228.21,
+"t1": 231.09,
+"clip": "02-parle-b",
+"src0": 2.055,
+"talk": 1
+},
+{
+"t0": 231.09,
+"t1": 232.01,
+"clip": "02-silence",
+"src0": 0.732,
+"talk": 0
+},
+{
+"t0": 232.01,
+"t1": 232.77,
+"clip": "02-parle-a",
+"src0": 0.036,
+"talk": 1
+},
+{
+"t0": 232.77,
+"t1": 233.43,
+"clip": "02-silence",
+"src0": 3.197,
+"talk": 0
+},
+{
+"t0": 233.43,
+"t1": 235.37,
+"clip": "02-parle-b",
+"src0": 0.967,
+"talk": 1
+},
+{
+"t0": 235.37,
+"t1": 236.15,
+"clip": "02-silence",
+"src0": 1.894,
+"talk": 0
+},
+{
+"t0": 236.15,
+"t1": 236.91,
+"clip": "02-parle-a",
+"src0": 6.592,
+"talk": 1
+},
+{
+"t0": 236.91,
+"t1": 238.13,
+"clip": "02-silence",
+"src0": 2.226,
+"talk": 0
+},
+{
+"t0": 238.13,
+"t1": 239.85,
+"clip": "02-parle-b",
+"src0": 1.9,
+"talk": 1
+},
+{
+"t0": 239.85,
+"t1": 240.35,
+"clip": "02-silence",
+"src0": 2.073,
+"talk": 0
+},
+{
+"t0": 240.35,
+"t1": 241.03,
+"clip": "02-parle-a",
+"src0": 5.093,
+"talk": 1
+},
+{
+"t0": 241.03,
+"t1": 241.59,
+"clip": "02-silence",
+"src0": 3.137,
+"talk": 0
+},
+{
+"t0": 241.59,
+"t1": 242.27,
+"clip": "02-parle-b",
+"src0": 0.729,
+"talk": 1
+},
+{
+"t0": 242.27,
+"t1": 243.05,
+"clip": "02-silence",
+"src0": 2.241,
+"talk": 0
+},
+{
+"t0": 243.05,
+"t1": 244.78,
+"clip": "02-parle-a",
+"src0": 2.018,
+"talk": 1
+},
+{
+"t0": 244.78,
+"t1": 245.65,
+"clip": "02-silence",
+"src0": 1.108,
+"talk": 0
+},
+{
+"t0": 245.65,
+"t1": 246.81,
+"clip": "02-parle-b",
+"src0": 4.935,
+"talk": 1
+},
+{
+"t0": 246.81,
+"t1": 247.41,
+"clip": "02-silence",
+"src0": 2.031,
+"talk": 0
+},
+{
+"t0": 247.41,
+"t1": 250.35,
+"clip": "02-parle-a",
+"src0": 3.882,
+"talk": 1
+},
+{
+"t0": 250.35,
+"t1": 251.2,
+"clip": "02-silence",
+"src0": 3.04,
+"talk": 0
+},
+{
+"t0": 251.2,
+"t1": 254.19,
+"clip": "02-parle-b",
+"src0": 4.161,
+"talk": 1
+},
+{
+"t0": 254.19,
+"t1": 254.81,
+"clip": "02-silence",
+"src0": 1.773,
+"talk": 0
+},
+{
+"t0": 254.81,
+"t1": 256.33,
+"clip": "02-parle-a",
+"src0": 5.102,
+"talk": 1
+},
+{
+"t0": 256.33,
+"t1": 257.13,
+"clip": "02-silence",
+"src0": 2.022,
+"talk": 0
+},
+{
+"t0": 257.13,
+"t1": 257.93,
+"clip": "02-parle-b",
+"src0": 3.457,
+"talk": 1
+},
+{
+"t0": 257.93,
+"t1": 258.77,
+"clip": "02-silence",
+"src0": 2.771,
+"talk": 0
+},
+{
+"t0": 258.77,
+"t1": 261.56,
+"clip": "02-parle-a",
+"src0": 3.194,
+"talk": 1
+},
+{
+"t0": 261.56,
+"t1": 262.05,
+"clip": "02-silence",
+"src0": 2.133,
+"talk": 0
+},
+{
+"t0": 262.05,
+"t1": 268.82,
+"clip": "02-parle-b",
+"src0": 0.373,
+"talk": 1
+},
+{
+"t0": 268.82,
+"t1": 269.2,
+"clip": "02-silence",
+"src0": 3.766,
+"talk": 0
+},
+{
+"t0": 269.2,
+"t1": 275.79,
+"clip": "02-parle-a",
+"src0": 2.279,
+"talk": 1
+},
+{
+"t0": 275.79,
+"t1": 276.71,
+"clip": "02-silence",
+"src0": 3.506,
+"talk": 0
+},
+{
+"t0": 276.71,
+"t1": 284.11,
+"clip": "02-parle-b",
+"src0": 0.141,
+"talk": 1
+},
+{
+"t0": 284.11,
+"t1": 287.86,
+"clip": "02-parle-a",
+"src0": 1.584,
+"talk": 1
+},
+{
+"t0": 287.86,
+"t1": 288.5,
+"clip": "02-silence",
+"src0": 2.238,
+"talk": 0
+},
+{
+"t0": 288.5,
+"t1": 288.77,
+"clip": "02-parle-b",
+"src0": 6.867,
+"talk": 1
+},
+{
+"t0": 288.77,
+"t1": 289.18,
+"clip": "02-silence",
+"src0": 3.36,
+"talk": 0
+},
+{
+"t0": 289.18,
+"t1": 291.13,
+"clip": "02-parle-a",
+"src0": 1.083,
+"talk": 1
+},
+{
+"t0": 291.13,
+"t1": 291.58,
+"clip": "02-silence",
+"src0": 0.486,
+"talk": 0
+},
+{
+"t0": 291.58,
+"t1": 298.78,
+"clip": "02-parle-b",
+"src0": 0.155,
+"talk": 1
+},
+{
+"t0": 298.78,
+"t1": 299.19,
+"clip": "02-silence",
+"src0": 0.29,
+"talk": 0
+},
+{
+"t0": 299.19,
+"t1": 303.52,
+"clip": "02-parle-a",
+"src0": 1.328,
+"talk": 1
+},
+{
+"t0": 303.52,
+"t1": 303.87,
+"clip": "02-silence",
+"src0": 0.292,
+"talk": 0
+},
+{
+"t0": 303.87,
+"t1": 305.12,
+"clip": "02-parle-b",
+"src0": 4.218,
+"talk": 1
+},
+{
+"t0": 305.12,
+"t1": 306.06,
+"clip": "02-silence",
+"src0": 3.136,
+"talk": 0
+},
+{
+"t0": 306.06,
+"t1": 309.17,
+"clip": "02-parle-a",
+"src0": 6.046,
+"talk": 1
+},
+{
+"t0": 309.17,
+"t1": 309.62,
+"clip": "02-silence",
+"src0": 0.618,
+"talk": 0
+},
+{
+"t0": 309.62,
+"t1": 311.7,
+"clip": "02-parle-b",
+"src0": 3.917,
+"talk": 1
+},
+{
+"t0": 311.7,
+"t1": 312.32,
+"clip": "02-silence",
+"src0": 2.641,
+"talk": 0
+},
+{
+"t0": 312.32,
+"t1": 316.9,
+"clip": "02-parle-a",
+"src0": 0.753,
+"talk": 1
+},
+{
+"t0": 316.9,
+"t1": 317.28,
+"clip": "02-silence",
+"src0": 3.531,
+"talk": 0
+},
+{
+"t0": 317.28,
+"t1": 317.83,
+"clip": "02-parle-b",
+"src0": 6.773,
+"talk": 1
+},
+{
+"t0": 317.83,
+"t1": 318.32,
+"clip": "02-silence",
+"src0": 0.878,
+"talk": 0
+},
+{
+"t0": 318.32,
+"t1": 321.5,
+"clip": "02-parle-a",
+"src0": 6.353,
+"talk": 1
+},
+{
+"t0": 321.5,
+"t1": 322.26,
+"clip": "02-silence",
+"src0": 1.593,
+"talk": 0
+},
+{
+"t0": 322.26,
+"t1": 323.71,
+"clip": "02-parle-b",
+"src0": 2.972,
+"talk": 1
+},
+{
+"t0": 323.71,
+"t1": 324.12,
+"clip": "02-silence",
+"src0": 3.959,
+"talk": 0
+},
+{
+"t0": 324.12,
+"t1": 324.78,
+"clip": "02-parle-a",
+"src0": 7.65,
+"talk": 1
+},
+{
+"t0": 324.78,
+"t1": 325.28,
+"clip": "02-silence",
+"src0": 0.646,
+"talk": 0
+},
+{
+"t0": 325.28,
+"t1": 326.01,
+"clip": "02-parle-b",
+"src0": 2.943,
+"talk": 1
+},
+{
+"t0": 326.01,
+"t1": 326.52,
+"clip": "02-silence",
+"src0": 2.062,
+"talk": 0
+},
+{
+"t0": 326.52,
+"t1": 327.71,
+"clip": "02-parle-a",
+"src0": 2.937,
+"talk": 1
+},
+{
+"t0": 327.71,
+"t1": 328.32,
+"clip": "02-silence",
+"src0": 0.783,
+"talk": 0
+},
+{
+"t0": 328.32,
+"t1": 335.11,
+"clip": "02-parle-b",
+"src0": 0.242,
+"talk": 1
+},
+{
+"t0": 335.11,
+"t1": 335.97,
+"clip": "02-silence",
+"src0": 2.889,
+"talk": 0
+},
+{
+"t0": 335.97,
+"t1": 337.99,
+"clip": "02-parle-a",
+"src0": 0.153,
+"talk": 1
+},
+{
+"t0": 337.99,
+"t1": 338.57,
+"clip": "02-silence",
+"src0": 2.216,
+"talk": 0
+},
+{
+"t0": 338.57,
+"t1": 339.75,
+"clip": "02-parle-b",
+"src0": 2.806,
+"talk": 1
+},
+{
+"t0": 339.75,
+"t1": 340.44,
+"clip": "02-silence",
+"src0": 0.072,
+"talk": 0
+},
+{
+"t0": 340.44,
+"t1": 340.94,
+"clip": "02-parle-a",
+"src0": 3.1,
+"talk": 1
+},
+{
+"t0": 340.94,
+"t1": 341.49,
+"clip": "02-silence",
+"src0": 2.496,
+"talk": 0
+},
+{
+"t0": 341.49,
+"t1": 342.3,
+"clip": "02-parle-b",
+"src0": 3.453,
+"talk": 1
+},
+{
+"t0": 342.3,
+"t1": 342.98,
+"clip": "02-silence",
+"src0": 0.257,
+"talk": 0
+},
+{
+"t0": 342.98,
+"t1": 343.35,
+"clip": "02-parle-a",
+"src0": 9.339,
+"talk": 1
+},
+{
+"t0": 343.35,
+"t1": 344.49,
+"clip": "02-silence",
+"src0": 3.153,
+"talk": 0
+},
+{
+"t0": 344.49,
+"t1": 345.04,
+"clip": "02-parle-b",
+"src0": 6.802,
+"talk": 1
+},
+{
+"t0": 345.04,
+"t1": 345.78,
+"clip": "02-silence",
+"src0": 0.419,
+"talk": 0
+},
+{
+"t0": 345.78,
+"t1": 346.32,
+"clip": "02-parle-a",
+"src0": 2.472,
+"talk": 1
+},
+{
+"t0": 346.32,
+"t1": 346.95,
+"clip": "02-silence",
+"src0": 0.158,
+"talk": 0
+},
+{
+"t0": 346.95,
+"t1": 348.32,
+"clip": "02-parle-b",
+"src0": 4.814,
+"talk": 1
+},
+{
+"t0": 348.32,
+"t1": 348.73,
+"clip": "02-silence",
+"src0": 1.082,
+"talk": 0
+},
+{
+"t0": 348.73,
+"t1": 349.86,
+"clip": "02-parle-a",
+"src0": 1.13,
+"talk": 1
+},
+{
+"t0": 349.86,
+"t1": 350.36,
+"clip": "02-silence",
+"src0": 1.689,
+"talk": 0
+},
+{
+"t0": 350.36,
+"t1": 350.81,
+"clip": "02-parle-b",
+"src0": 6.471,
+"talk": 1
+},
+{
+"t0": 350.81,
+"t1": 351.32,
+"clip": "02-silence",
+"src0": 3.276,
+"talk": 0
+},
+{
+"t0": 351.32,
+"t1": 352.54,
+"clip": "02-parle-a",
+"src0": 2.232,
+"talk": 1
+},
+{
+"t0": 352.54,
+"t1": 352.94,
+"clip": "02-silence",
+"src0": 0.597,
+"talk": 0
+},
+{
+"t0": 352.94,
+"t1": 353.41,
+"clip": "02-parle-b",
+"src0": 6.508,
+"talk": 1
+},
+{
+"t0": 353.41,
+"t1": 353.8,
+"clip": "02-silence",
+"src0": 2.282,
+"talk": 0
+},
+{
+"t0": 353.8,
+"t1": 354.58,
+"clip": "02-parle-a",
+"src0": 6.353,
+"talk": 1
+},
+{
+"t0": 354.58,
+"t1": 355.33,
+"clip": "02-silence",
+"src0": 0.358,
+"talk": 0
+},
+{
+"t0": 355.33,
+"t1": 358.53,
+"clip": "02-parle-b",
+"src0": 0.25,
+"talk": 1
+},
+{
+"t0": 358.53,
+"t1": 359.18,
+"clip": "02-silence",
+"src0": 2.753,
+"talk": 0
+},
+{
+"t0": 359.18,
+"t1": 360.36,
+"clip": "02-parle-a",
+"src0": 3.687,
+"talk": 1
+},
+{
+"t0": 360.36,
+"t1": 360.78,
+"clip": "02-silence",
+"src0": 0.29,
+"talk": 0
+},
+{
+"t0": 360.78,
+"t1": 361.69,
+"clip": "02-parle-b",
+"src0": 6.231,
+"talk": 1
+},
+{
+"t0": 361.69,
+"t1": 362.35,
+"clip": "02-silence",
+"src0": 2.538,
+"talk": 0
+},
+{
+"t0": 362.35,
+"t1": 363.41,
+"clip": "02-parle-a",
+"src0": 7.046,
+"talk": 1
+},
+{
+"t0": 363.41,
+"t1": 364.25,
+"clip": "02-silence",
+"src0": 0.335,
+"talk": 0
+},
+{
+"t0": 364.25,
+"t1": 365.4,
+"clip": "02-parle-b",
+"src0": 5.48,
+"talk": 1
+},
+{
+"t0": 365.4,
+"t1": 366.03,
+"clip": "02-silence",
+"src0": 0.266,
+"talk": 0
+},
+{
+"t0": 366.03,
+"t1": 368.46,
+"clip": "02-parle-a",
+"src0": 6.402,
+"talk": 1
+},
+{
+"t0": 368.46,
+"t1": 369.24,
+"clip": "02-silence",
+"src0": 1.815,
+"talk": 0
+},
+{
+"t0": 369.24,
+"t1": 369.78,
+"clip": "02-parle-b",
+"src0": 2.377,
+"talk": 1
+},
+{
+"t0": 369.78,
+"t1": 370.15,
+"clip": "02-silence",
+"src0": 2.212,
+"talk": 0
+},
+{
+"t0": 370.15,
+"t1": 370.98,
+"clip": "02-parle-a",
+"src0": 8.359,
+"talk": 1
+},
+{
+"t0": 370.98,
+"t1": 371.5,
+"clip": "02-silence",
+"src0": 1.071,
+"talk": 0
+},
+{
+"t0": 371.5,
+"t1": 372.53,
+"clip": "02-parle-b",
+"src0": 0.843,
+"talk": 1
+},
+{
+"t0": 372.53,
+"t1": 373.12,
+"clip": "02-silence",
+"src0": 2.108,
+"talk": 0
+},
+{
+"t0": 373.12,
+"t1": 376.1,
+"clip": "02-parle-a",
+"src0": 1.638,
+"talk": 1
+},
+{
+"t0": 376.1,
+"t1": 376.85,
+"clip": "02-silence",
+"src0": 0.438,
+"talk": 0
+},
+{
+"t0": 376.85,
+"t1": 380.62,
+"clip": "02-parle-b",
+"src0": 0.61,
+"talk": 1
+},
+{
+"t0": 380.62,
+"t1": 381.27,
+"clip": "02-silence",
+"src0": 0.202,
+"talk": 0
+},
+{
+"t0": 381.27,
+"t1": 383.86,
+"clip": "02-parle-a",
+"src0": 1.465,
+"talk": 1
+},
+{
+"t0": 383.86,
+"t1": 384.68,
+"clip": "02-silence",
+"src0": 1.248,
+"talk": 0
+},
+{
+"t0": 384.68,
+"t1": 391.25,
+"clip": "02-parle-b",
+"src0": 0.299,
+"talk": 1
+},
+{
+"t0": 391.25,
+"t1": 391.81,
+"clip": "02-silence",
+"src0": 3.038,
+"talk": 0
+},
+{
+"t0": 391.81,
+"t1": 394.3,
+"clip": "02-parle-a",
+"src0": 2.134,
+"talk": 1
+},
+{
+"t0": 394.3,
+"t1": 395.17,
+"clip": "02-silence",
+"src0": 2.0,
+"talk": 0
+},
+{
+"t0": 395.17,
+"t1": 402.57,
+"clip": "02-parle-b",
+"src0": 0.027,
+"talk": 1
+},
+{
+"t0": 402.57,
+"t1": 402.64,
+"clip": "02-parle-a",
+"src0": 3.394,
+"talk": 1
+},
+{
+"t0": 402.64,
+"t1": 403.4,
+"clip": "02-silence",
+"src0": 0.073,
+"talk": 0
+},
+{
+"t0": 403.4,
+"t1": 406.32,
+"clip": "02-parle-b",
+"src0": 1.16,
+"talk": 1
+},
+{
+"t0": 406.32,
+"t1": 406.85,
+"clip": "02-silence",
+"src0": 0.061,
+"talk": 0
+},
+{
+"t0": 406.85,
+"t1": 409.15,
+"clip": "02-parle-a",
+"src0": 5.535,
+"talk": 1
+},
+{
+"t0": 409.15,
+"t1": 409.68,
+"clip": "02-silence",
+"src0": 2.204,
+"talk": 0
+},
+{
+"t0": 409.68,
+"t1": 410.54,
+"clip": "02-parle-b",
+"src0": 1.267,
+"talk": 1
+},
+{
+"t0": 410.54,
+"t1": 410.93,
+"clip": "02-silence",
+"src0": 1.899,
+"talk": 0
+},
+{
+"t0": 410.93,
+"t1": 420.63,
+"clip": "02-parle-a",
+"src0": 0.14,
+"talk": 1
+},
+{
+"t0": 420.63,
+"t1": 422.11,
+"clip": "02-parle-b",
+"src0": 0.645,
+"talk": 1
+},
+{
+"t0": 422.11,
+"t1": 423.02,
+"clip": "02-silence",
+"src0": 3.276,
+"talk": 0
+},
+{
+"t0": 423.02,
+"t1": 424.47,
+"clip": "02-parle-a",
+"src0": 3.63,
+"talk": 1
+},
+{
+"t0": 424.47,
+"t1": 425.17,
+"clip": "02-silence",
+"src0": 1.98,
+"talk": 0
+},
+{
+"t0": 425.17,
+"t1": 426.26,
+"clip": "02-parle-b",
+"src0": 5.392,
+"talk": 1
+},
+{
+"t0": 426.26,
+"t1": 426.66,
+"clip": "02-silence",
+"src0": 1.572,
+"talk": 0
+},
+{
+"t0": 426.66,
+"t1": 427.56,
+"clip": "02-parle-a",
+"src0": 4.535,
+"talk": 1
+},
+{
+"t0": 427.56,
+"t1": 428.02,
+"clip": "02-silence",
+"src0": 2.751,
+"talk": 0
+},
+{
+"t0": 428.02,
+"t1": 428.74,
+"clip": "02-parle-b",
+"src0": 6.71,
+"talk": 1
+},
+{
+"t0": 428.74,
+"t1": 429.47,
+"clip": "02-silence",
+"src0": 1.371,
+"talk": 0
+},
+{
+"t0": 429.47,
+"t1": 431.39,
+"clip": "02-parle-a",
+"src0": 6.6,
+"talk": 1
+},
+{
+"t0": 431.39,
+"t1": 440.39,
+"clip": "02-silence",
+"src0": 0.3,
+"talk": 0
+},
+{
+"t0": 440.39,
+"t1": 443.77,
+"clip": "02-silence",
+"src0": 0.3,
+"talk": 0
+}
+],
+"medallion": [
+{
+"t0": 17.2,
+"t1": 26.8
+},
+{
+"t0": 42.82,
+"t1": 55.64
+},
+{
+"t0": 58.26,
+"t1": 77.94
+},
+{
+"t0": 82.12,
+"t1": 152.92
+},
+{
+"t0": 154.16,
+"t1": 254.6
+},
+{
+"t0": 261.74,
+"t1": 265.6
+},
+{
+"t0": 269.14,
+"t1": 344.38
+},
+{
+"t0": 351.5,
+"t1": 359.12
+},
+{
+"t0": 362.32,
+"t1": 395.02
+}
+],
+"titles": [
+{
+"t0": 28.28,
+"t1": 31.28,
+"lines": [
+"LE SANG DES SACRIFICES"
+],
+"center": false
+},
+{
+"t0": 58.26,
+"t1": 61.059999999999995,
+"lines": [
+"CAÏN ET ABEL"
+],
+"center": false
+},
+{
+"t0": 154.16,
+"t1": 156.96,
+"lines": [
+"NOÉ ET L'ARCHE"
+],
+"center": false
+},
+{
+"t0": 198.62,
+"t1": 201.42000000000002,
+"lines": [
+"ABRAHAM ET ISAAC"
+],
+"center": false
+},
+{
+"t0": 257.08,
+"t1": 259.68,
+"lines": [
+"À LA PLACE"
+],
+"center": false
+},
+{
+"t0": 305.66,
+"t1": 308.46000000000004,
+"lines": [
+"LA NUIT DE LA PÂQUE"
+],
+"center": false
+},
+{
+"t0": 391.12,
+"t1": 394.32,
+"lines": [
+"L'AGNEAU DE DIEU"
+],
+"center": false
+},
+{
+"t0": 5.15,
+"t1": 7.95,
+"lines": [
+"POURQUOI FALLAIT-IL",
+"DU SANG ?"
+],
+"center": true
+},
+{
+"t0": 8.0,
+"t1": 9.9,
+"lines": [
+"LE PARDON DIVIN",
+"ÉPISODE 2"
+],
+"center": true
+}
+],
+"cards": [
+{
+"t0": 38.44,
+"t1": 42.44,
+"ref": "HÉBREUX 9:22",
+"text": "« Sans effusion de sang il n'y a pas de pardon. »",
+"end_word": 40.78
+},
+{
+"t0": 51.02,
+"t1": 55.26,
+"ref": "GENÈSE 3:21",
+"text": "« L'Éternel Dieu fit à Adam et à sa femme des habits de peau, et il les en revêtit. »",
+"end_word": 54.76
+},
+{
+"t0": 82.12,
+"t1": 86.72,
+"ref": "HÉBREUX 11:4",
+"text": "« C'est par la foi qu'Abel offrit à Dieu un sacrifice plus excellent que celui de Caïn. »",
+"end_word": 86.22
+},
+{
+"t0": 103.42,
+"t1": 107.46,
+"ref": "HÉBREUX 11:4",
+"text": "« C'est par elle qu'il fut déclaré juste, Dieu approuvant ses offrandes. »",
+"end_word": 106.96
+},
+{
+"t0": 116.2,
+"t1": 121.46,
+"ref": "GENÈSE 4:4",
+"text": "« Et Abel, de son côté, en fit une des premiers-nés de son troupeau et de leur graisse. »",
+"end_word": 120.96
+},
+{
+"t0": 129.8,
+"t1": 133.8,
+"ref": "GENÈSE 3:17",
+"text": "« Le sol sera maudit à cause de toi. »",
+"end_word": 131.68
+},
+{
+"t0": 134.32,
+"t1": 138.32,
+"ref": "GENÈSE 4:3",
+"text": "« Caïn fit à l'Éternel une offrande des fruits de la terre. »",
+"end_word": 137.08
+},
+{
+"t0": 146.86,
+"t1": 150.86,
+"ref": "LÉVITIQUE 17:11",
+"text": "« Car l'âme de la chair est dans le sang. »",
+"end_word": 148.46
+},
+{
+"t0": 158.42,
+"t1": 162.42,
+"ref": "GENÈSE 6:5",
+"text": "« L'Éternel vit que la méchanceté des hommes était grande sur la terre. »",
+"end_word": 161.66
+},
+{
+"t0": 182.86,
+"t1": 190.20000000000002,
+"ref": "GENÈSE 8:20",
+"text": "« Noé bâtit un autel à l'Éternel ; il prit de toutes les bêtes pures et de tous les oiseaux purs, et il offrit des holocaustes sur l'autel. »",
+"end_word": 189.9
+},
+{
+"t0": 205.06,
+"t1": 209.24,
+"ref": "GENÈSE 22:2",
+"text": "« Prends ton fils, ton unique, celui que tu aimes, Isaac. »",
+"end_word": 208.74
+},
+{
+"t0": 272.8,
+"t1": 276.8,
+"ref": "1 SAMUEL 15:22",
+"text": "« Voici, l'obéissance vaut mieux que les sacrifices. »",
+"end_word": 275.42
+},
+{
+"t0": 283.22,
+"t1": 288.06,
+"ref": "GENÈSE 22:13",
+"text": "« Abraham alla prendre le bélier, et l'offrit en holocauste à la place de son fils. »",
+"end_word": 287.56
+},
+{
+"t0": 294.02,
+"t1": 299.08,
+"ref": "GENÈSE 22:12",
+"text": "« Je sais maintenant que tu crains Dieu, et que tu ne m'as pas refusé ton fils, ton unique. »",
+"end_word": 298.58
+},
+{
+"t0": 301.34,
+"t1": 305.5,
+"ref": "HÉBREUX 11:17",
+"text": "« C'est par la foi qu'Abraham offrit Isaac, lorsqu'il fut mis à l'épreuve. »",
+"end_word": 305.0
+},
+{
+"t0": 329.02,
+"t1": 335.34000000000003,
+"ref": "EXODE 12:13",
+"text": "« Le sang vous servira de signe sur les maisons où vous serez ; je verrai le sang, et je passerai par-dessus vous. »",
+"end_word": 335.04
+},
+{
+"t0": 381.22,
+"t1": 386.72,
+"ref": "HÉBREUX 9:22",
+"text": "« Sans effusion de sang il n'y a pas de pardon. »",
+"end_word": 383.7
+}
+],
+"subs": [
+{
+"t0": 10.4,
+"t1": 11.28,
+"lines": [
+"BONJOUR, BIEN-AIMÉS !"
+],
+"kw": [
+"BIEN-AIMÉS"
+],
+"text": "Bonjour, bien-aimés !"
+},
+{
+"t0": 11.28,
+"t1": 12.89,
+"lines": [
+"C'EST L'APÔTRE",
+"PARIS TALLA."
+],
+"kw": [
+"TALLA"
+],
+"text": "C'est l'apôtre Paris Talla."
+},
+{
+"t0": 13.04,
+"t1": 15.28,
+"lines": [
+"BIENVENUE DANS LE DEUXIÈME",
+"ÉPISODE DE NOTRE SÉRIE"
+],
+"kw": [],
+"text": "Bienvenue dans le deuxième épisode de notre série"
+},
+{
+"t0": 15.28,
+"t1": 16.73,
+"lines": [
+"« LE PARDON DIVIN »."
+],
+"kw": [
+"PARDON"
+],
+"text": "« Le pardon divin »."
+},
+{
+"t0": 17.2,
+"t1": 19.2,
+"lines": [
+"LA DERNIÈRE FOIS, NOUS AVONS",
+"VU COMMENT LE PÉCHÉ EST"
+],
+"kw": [
+"PÉCHÉ"
+],
+"text": "La dernière fois, nous avons vu comment le péché est"
+},
+{
+"t0": 19.2,
+"t1": 20.12,
+"lines": [
+"ENTRÉ DANS LE MONDE."
+],
+"kw": [],
+"text": "entré dans le monde."
+},
+{
+"t0": 20.12,
+"t1": 23.0,
+"lines": [
+"ET NOUS AVONS VU QUE DIEU",
+"LUI-MÊME A COUVERT ADAM ET"
+],
+"kw": [
+"DIEU"
+],
+"text": "Et nous avons vu que Dieu lui-même a couvert Adam et"
+},
+{
+"t0": 23.0,
+"t1": 24.58,
+"lines": [
+"ÈVE AVEC DES",
+"HABITS DE PEAU."
+],
+"kw": [],
+"text": "Ève avec des habits de peau."
+},
+{
+"t0": 24.58,
+"t1": 26.79,
+"lines": [
+"UN ANIMAL A DÛ MOURIR."
+],
+"kw": [],
+"text": "Un animal a dû mourir."
+},
+{
+"t0": 26.8,
+"t1": 28.07,
+"lines": [
+"AUJOURD'HUI,",
+"UNE QUESTION :"
+],
+"kw": [],
+"text": "Aujourd'hui, une question :"
+},
+{
+"t0": 28.28,
+"t1": 29.84,
+"lines": [
+"POURQUOI FALLAIT-IL",
+"DU SANG ?"
+],
+"kw": [
+"SANG"
+],
+"text": "pourquoi fallait-il du sang ?"
+},
+{
+"t0": 29.84,
+"t1": 32.16,
+"lines": [
+"POURQUOI, TOUT AU LONG",
+"DE L'HISTOIRE, LES HOMMES"
+],
+"kw": [],
+"text": "Pourquoi, tout au long de l'histoire, les hommes"
+},
+{
+"t0": 32.16,
+"t1": 33.33,
+"lines": [
+"ONT-ILS OFFERT",
+"DES SACRIFICES ?"
+],
+"kw": [
+"SACRIFICES"
+],
+"text": "ont-ils offert des sacrifices ?"
+},
+{
+"t0": 33.72,
+"t1": 36.1,
+"lines": [
+"ALLONS-Y ENSEMBLE. POURQUOI",
+"A-T-IL FALLU DU SANG ?"
+],
+"kw": [
+"SANG"
+],
+"text": "Allons-y ensemble. Pourquoi a-t-il fallu du sang ?"
+},
+{
+"t0": 36.1,
+"t1": 38.09,
+"lines": [
+"HÉBREUX, CHAPITRE NEUF,",
+"VERSET VINGT-DEUX :"
+],
+"kw": [],
+"text": "Hébreux, chapitre neuf, verset vingt-deux :"
+},
+{
+"t0": 38.44,
+"t1": 41.03,
+"lines": [
+"« SANS EFFUSION DE SANG",
+"IL N'Y A PAS DE PARDON. »"
+],
+"kw": [
+"SANG",
+"PARDON"
+],
+"text": "« Sans effusion de sang il n'y a pas de pardon. »"
+},
+{
+"t0": 41.28,
+"t1": 43.38,
+"lines": [
+"CE QUI DÉMONTRE QUE DIEU A",
+"MANIFESTÉ LE PREMIER ACTE"
+],
+"kw": [
+"DIEU"
+],
+"text": "Ce qui démontre que Dieu a manifesté le premier acte"
+},
+{
+"t0": 43.38,
+"t1": 46.14,
+"lines": [
+"DE PARDON EN ADAM. APRÈS",
+"LEUR DÉSOBÉISSANCE, APRÈS"
+],
+"kw": [
+"PARDON"
+],
+"text": "de pardon en Adam. Après leur désobéissance, après"
+},
+{
+"t0": 46.14,
+"t1": 48.47,
+"lines": [
+"LEUR PÉCHÉ, DIEU A",
+"PARDONNÉ ADAM ET ÈVE."
+],
+"kw": [
+"PÉCHÉ",
+"DIEU"
+],
+"text": "leur péché, Dieu a pardonné Adam et Ève."
+},
+{
+"t0": 48.84,
+"t1": 50.67,
+"lines": [
+"GENÈSE, CHAPITRE TROIS,",
+"VERSET VINGT ET UN :"
+],
+"kw": [],
+"text": "Genèse, chapitre trois, verset vingt et un :"
+},
+{
+"t0": 51.02,
+"t1": 53.22,
+"lines": [
+"« L'ÉTERNEL DIEU FIT À ADAM",
+"ET À SA FEMME DES HABITS"
+],
+"kw": [
+"DIEU"
+],
+"text": "« L'Éternel Dieu fit à Adam et à sa femme des habits"
+},
+{
+"t0": 53.22,
+"t1": 55.01,
+"lines": [
+"DE PEAU, ET IL",
+"LES EN REVÊTIT. »"
+],
+"kw": [],
+"text": "de peau, et il les en revêtit. »"
+},
+{
+"t0": 55.64,
+"t1": 57.97,
+"lines": [
+"SEULEMENT, ILS N'ONT PAS",
+"COMPRIS L'ACTE DE DIEU."
+],
+"kw": [
+"DIEU"
+],
+"text": "Seulement, ils n'ont pas compris l'acte de Dieu."
+},
+{
+"t0": 58.26,
+"t1": 59.78,
+"lines": [
+"ADAM ET ÈVE ONT",
+"EU DEUX FILS :"
+],
+"kw": [],
+"text": "Adam et Ève ont eu deux fils :"
+},
+{
+"t0": 59.78,
+"t1": 63.62,
+"lines": [
+"CAÏN ET ABEL. « ABEL",
+"FUT BERGER, ET CAÏN FUT"
+],
+"kw": [
+"ABEL",
+"CAÏN"
+],
+"text": "Caïn et Abel. « Abel fut berger, et Caïn fut"
+},
+{
+"t0": 63.62,
+"t1": 66.44,
+"lines": [
+"LABOUREUR. » UN JOUR, CHACUN",
+"APPORTE UNE OFFRANDE À"
+],
+"kw": [
+"OFFRANDE"
+],
+"text": "laboureur. » Un jour, chacun apporte une offrande à"
+},
+{
+"t0": 66.44,
+"t1": 66.83,
+"lines": [
+"DIEU."
+],
+"kw": [
+"DIEU"
+],
+"text": "Dieu."
+},
+{
+"t0": 67.04,
+"t1": 68.73,
+"lines": [
+"CAÏN APPORTE DES",
+"FRUITS DE LA TERRE."
+],
+"kw": [
+"CAÏN"
+],
+"text": "Caïn apporte des fruits de la terre."
+},
+{
+"t0": 68.92,
+"t1": 70.96,
+"lines": [
+"ABEL APPORTE LES",
+"PREMIERS-NÉS DE SON TROUPEAU."
+],
+"kw": [
+"ABEL"
+],
+"text": "Abel apporte les premiers-nés de son troupeau."
+},
+{
+"t0": 70.96,
+"t1": 73.5,
+"lines": [
+"« L'ÉTERNEL PORTA UN REGARD",
+"FAVORABLE SUR ABEL ET"
+],
+"kw": [
+"ABEL"
+],
+"text": "« L'Éternel porta un regard favorable sur Abel et"
+},
+{
+"t0": 73.5,
+"t1": 76.0,
+"lines": [
+"SUR SON OFFRANDE ; MAIS",
+"IL NE PORTA PAS UN REGARD"
+],
+"kw": [
+"OFFRANDE"
+],
+"text": "sur son offrande ; mais il ne porta pas un regard"
+},
+{
+"t0": 76.0,
+"t1": 77.94,
+"lines": [
+"FAVORABLE SUR CAÏN ET",
+"SUR SON OFFRANDE. »"
+],
+"kw": [
+"CAÏN",
+"OFFRANDE"
+],
+"text": "favorable sur Caïn et sur son offrande. »"
+},
+{
+"t0": 77.94,
+"t1": 80.48,
+"lines": [
+"POURQUOI ? LA BIBLE NOUS",
+"RÉPOND DANS HÉBREUX,"
+],
+"kw": [],
+"text": "Pourquoi ? La Bible nous répond dans Hébreux,"
+},
+{
+"t0": 80.48,
+"t1": 81.73,
+"lines": [
+"CHAPITRE ONZE,",
+"VERSET QUATRE :"
+],
+"kw": [],
+"text": "chapitre onze, verset quatre :"
+},
+{
+"t0": 82.12,
+"t1": 84.36,
+"lines": [
+"« C'EST PAR LA FOI",
+"QU'ABEL OFFRIT À DIEU UN"
+],
+"kw": [
+"FOI",
+"DIEU"
+],
+"text": "« C'est par la foi qu'Abel offrit à Dieu un"
+},
+{
+"t0": 84.36,
+"t1": 86.47,
+"lines": [
+"SACRIFICE PLUS EXCELLENT",
+"QUE CELUI DE CAÏN. »"
+],
+"kw": [
+"CAÏN",
+"SACRIFICE"
+],
+"text": "sacrifice plus excellent que celui de Caïn. »"
+},
+{
+"t0": 86.8,
+"t1": 89.26,
+"lines": [
+"ABEL EST VENU AVEC FOI, ET",
+"AVEC LE SANG D'UN AGNEAU,"
+],
+"kw": [
+"SANG",
+"ABEL",
+"FOI",
+"AGNEAU"
+],
+"text": "Abel est venu avec foi, et avec le sang d'un agneau,"
+},
+{
+"t0": 89.26,
+"t1": 91.17,
+"lines": [
+"COMME DIEU L'AVAIT",
+"MONTRÉ DANS LE JARDIN."
+],
+"kw": [
+"DIEU"
+],
+"text": "comme Dieu l'avait montré dans le jardin."
+},
+{
+"t0": 91.2,
+"t1": 92.52,
+"lines": [
+"MAIS CAÏN S'EST IRRITÉ."
+],
+"kw": [
+"CAÏN"
+],
+"text": "Mais Caïn s'est irrité."
+},
+{
+"t0": 92.52,
+"t1": 94.39,
+"lines": [
+"LA JALOUSIE EST",
+"ENTRÉE DANS SON CŒUR,"
+],
+"kw": [],
+"text": "La jalousie est entrée dans son cœur,"
+},
+{
+"t0": 94.64,
+"t1": 96.08,
+"lines": [
+"IL S'EST LEVÉ",
+"CONTRE SON FRÈRE."
+],
+"kw": [],
+"text": "il s'est levé contre son frère."
+},
+{
+"t0": 96.08,
+"t1": 97.59,
+"lines": [
+"LE PREMIER MEURTRE",
+"DE L'HISTOIRE."
+],
+"kw": [],
+"text": "Le premier meurtre de l'histoire."
+},
+{
+"t0": 98.12,
+"t1": 100.37,
+"lines": [
+"ABEL OFFRIT CE QUI",
+"PLAISAIT LE PLUS À DIEU."
+],
+"kw": [
+"ABEL",
+"DIEU"
+],
+"text": "Abel offrit ce qui plaisait le plus à Dieu."
+},
+{
+"t0": 100.6,
+"t1": 102.42,
+"lines": [
+"LE MÊME VERSET, HÉBREUX,",
+"CHAPITRE ONZE, VERSET"
+],
+"kw": [],
+"text": "Le même verset, Hébreux, chapitre onze, verset"
+},
+{
+"t0": 102.42,
+"t1": 103.19,
+"lines": [
+"QUATRE, LE DIT :"
+],
+"kw": [],
+"text": "quatre, le dit :"
+},
+{
+"t0": 103.42,
+"t1": 106.0,
+"lines": [
+"« C'EST PAR ELLE QU'IL",
+"FUT DÉCLARÉ JUSTE, DIEU"
+],
+"kw": [
+"DIEU"
+],
+"text": "« C'est par elle qu'il fut déclaré juste, Dieu"
+},
+{
+"t0": 106.0,
+"t1": 107.21,
+"lines": [
+"APPROUVANT SES",
+"OFFRANDES. »"
+],
+"kw": [],
+"text": "approuvant ses offrandes. »"
+},
+{
+"t0": 107.78,
+"t1": 110.38,
+"lines": [
+"C'EST-À-DIRE QU'ABEL A",
+"OFFERT LE MODÈLE QUE DIEU"
+],
+"kw": [
+"DIEU"
+],
+"text": "C'est-à-dire qu'Abel a offert le modèle que Dieu"
+},
+{
+"t0": 110.38,
+"t1": 112.83,
+"lines": [
+"AVAIT MANIFESTÉ À LEURS",
+"PARENTS EN TUANT L'ANIMAL."
+],
+"kw": [],
+"text": "avait manifesté à leurs parents en tuant l'animal."
+},
+{
+"t0": 113.66,
+"t1": 115.75,
+"lines": [
+"GENÈSE, CHAPITRE",
+"QUATRE, VERSET QUATRE :"
+],
+"kw": [],
+"text": "Genèse, chapitre quatre, verset quatre :"
+},
+{
+"t0": 116.2,
+"t1": 119.4,
+"lines": [
+"« ET ABEL, DE SON CÔTÉ, EN",
+"FIT UNE DES PREMIERS-NÉS"
+],
+"kw": [
+"ABEL"
+],
+"text": "« Et Abel, de son côté, en fit une des premiers-nés"
+},
+{
+"t0": 119.4,
+"t1": 121.21,
+"lines": [
+"DE SON TROUPEAU ET",
+"DE LEUR GRAISSE. »"
+],
+"kw": [],
+"text": "de son troupeau et de leur graisse. »"
+},
+{
+"t0": 121.9,
+"t1": 124.54,
+"lines": [
+"MAIS CAÏN A OFFERT TOUT CE",
+"QUI ÉTAIT BEAU, MAIS QUI"
+],
+"kw": [
+"CAÏN"
+],
+"text": "Mais Caïn a offert tout ce qui était beau, mais qui"
+},
+{
+"t0": 124.54,
+"t1": 125.97,
+"lines": [
+"VENAIT DE LA",
+"TERRE MAUDITE."
+],
+"kw": [],
+"text": "venait de la terre maudite."
+},
+{
+"t0": 126.12,
+"t1": 128.34,
+"lines": [
+"CAR DIEU AVAIT DIT À ADAM,",
+"DANS GENÈSE, CHAPITRE"
+],
+"kw": [
+"DIEU"
+],
+"text": "Car Dieu avait dit à Adam, dans Genèse, chapitre"
+},
+{
+"t0": 128.34,
+"t1": 129.49,
+"lines": [
+"TROIS, VERSET DIX-SEPT :"
+],
+"kw": [],
+"text": "trois, verset dix-sept :"
+},
+{
+"t0": 129.8,
+"t1": 131.93,
+"lines": [
+"« LE SOL SERA MAUDIT",
+"À CAUSE DE TOI. »"
+],
+"kw": [],
+"text": "« Le sol sera maudit à cause de toi. »"
+},
+{
+"t0": 132.28,
+"t1": 134.32,
+"lines": [
+"ET GENÈSE, CHAPITRE QUATRE,",
+"VERSET TROIS, NOUS DIT :"
+],
+"kw": [],
+"text": "Et Genèse, chapitre quatre, verset trois, nous dit :"
+},
+{
+"t0": 134.32,
+"t1": 136.8,
+"lines": [
+"« CAÏN FIT À L'ÉTERNEL UNE",
+"OFFRANDE DES FRUITS DE LA"
+],
+"kw": [
+"CAÏN",
+"OFFRANDE"
+],
+"text": "« Caïn fit à l'Éternel une offrande des fruits de la"
+},
+{
+"t0": 136.8,
+"t1": 137.33,
+"lines": [
+"TERRE. »"
+],
+"kw": [],
+"text": "terre. »"
+},
+{
+"t0": 138.4,
+"t1": 140.34,
+"lines": [
+"OR ABEL N'A RIEN FAIT DE",
+"LUI-MÊME POUR PLAIRE À"
+],
+"kw": [
+"ABEL"
+],
+"text": "Or Abel n'a rien fait de lui-même pour plaire à"
+},
+{
+"t0": 140.34,
+"t1": 143.2,
+"lines": [
+"DIEU, MAIS IL A OFFERT À",
+"DIEU LE SANG, QUI SYMBOLISE"
+],
+"kw": [
+"SANG",
+"DIEU"
+],
+"text": "Dieu, mais il a offert à Dieu le sang, qui symbolise"
+},
+{
+"t0": 143.2,
+"t1": 143.85,
+"lines": [
+"UNE VIE."
+],
+"kw": [
+"VIE"
+],
+"text": "une vie."
+},
+{
+"t0": 144.68,
+"t1": 146.41,
+"lines": [
+"LÉVITIQUE, CHAPITRE",
+"DIX-SEPT, VERSET ONZE :"
+],
+"kw": [],
+"text": "Lévitique, chapitre dix-sept, verset onze :"
+},
+{
+"t0": 146.86,
+"t1": 148.71,
+"lines": [
+"« CAR L'ÂME DE LA CHAIR",
+"EST DANS LE SANG. »"
+],
+"kw": [
+"SANG"
+],
+"text": "« Car l'âme de la chair est dans le sang. »"
+},
+{
+"t0": 149.46,
+"t1": 150.27,
+"lines": [
+"VOUS VOYEZ, BIEN-AIMÉS :"
+],
+"kw": [
+"BIEN-AIMÉS"
+],
+"text": "Vous voyez, bien-aimés :"
+},
+{
+"t0": 150.46,
+"t1": 152.67,
+"lines": [
+"LE PÉCHÉ QUI AVAIT",
+"COMMENCÉ DANS UNE PENSÉE"
+],
+"kw": [
+"PÉCHÉ"
+],
+"text": "le péché qui avait commencé dans une pensée"
+},
+{
+"t0": 152.92,
+"t1": 154.16,
+"lines": [
+"GRANDIT MAINTENANT",
+"JUSQU'À LA MORT."
+],
+"kw": [
+"MORT"
+],
+"text": "grandit maintenant jusqu'à la mort."
+},
+{
+"t0": 154.16,
+"t1": 157.36,
+"lines": [
+"LES ANNÉES PASSENT, ET",
+"LA TERRE SE REMPLIT DE"
+],
+"kw": [],
+"text": "Les années passent, et la terre se remplit de"
+},
+{
+"t0": 157.36,
+"t1": 158.09,
+"lines": [
+"VIOLENCE."
+],
+"kw": [],
+"text": "violence."
+},
+{
+"t0": 158.42,
+"t1": 160.72,
+"lines": [
+"« L'ÉTERNEL VIT QUE LA",
+"MÉCHANCETÉ DES HOMMES ÉTAIT"
+],
+"kw": [],
+"text": "« L'Éternel vit que la méchanceté des hommes était"
+},
+{
+"t0": 160.72,
+"t1": 161.91,
+"lines": [
+"GRANDE SUR LA TERRE. »"
+],
+"kw": [],
+"text": "grande sur la terre. »"
+},
+{
+"t0": 162.12,
+"t1": 164.75,
+"lines": [
+"MAIS UN HOMME TROUVE",
+"GRÂCE AUX YEUX DE DIEU :"
+],
+"kw": [
+"DIEU"
+],
+"text": "Mais un homme trouve grâce aux yeux de Dieu :"
+},
+{
+"t0": 165.16,
+"t1": 165.81,
+"lines": [
+"NOÉ."
+],
+"kw": [
+"NOÉ"
+],
+"text": "Noé."
+},
+{
+"t0": 166.5,
+"t1": 168.26,
+"lines": [
+"DIEU LUI DEMANDE DE",
+"CONSTRUIRE UNE ARCHE."
+],
+"kw": [
+"ARCHE",
+"DIEU"
+],
+"text": "Dieu lui demande de construire une arche."
+},
+{
+"t0": 168.26,
+"t1": 170.58,
+"lines": [
+"PENDANT DES ANNÉES, NOÉ",
+"CONSTRUIT, PENDANT QUE LES"
+],
+"kw": [
+"NOÉ"
+],
+"text": "Pendant des années, Noé construit, pendant que les"
+},
+{
+"t0": 170.58,
+"t1": 172.96,
+"lines": [
+"AUTRES SE MOQUENT. PUIS",
+"LES ANIMAUX ENTRENT, DEUX"
+],
+"kw": [],
+"text": "autres se moquent. Puis les animaux entrent, deux"
+},
+{
+"t0": 172.96,
+"t1": 173.55,
+"lines": [
+"PAR DEUX."
+],
+"kw": [],
+"text": "par deux."
+},
+{
+"t0": 173.78,
+"t1": 177.68,
+"lines": [
+"LA PORTE SE FERME. ET LA",
+"PLUIE TOMBE, QUARANTE JOURS"
+],
+"kw": [
+"PORTE"
+],
+"text": "La porte se ferme. Et la pluie tombe, quarante jours"
+},
+{
+"t0": 177.68,
+"t1": 178.77,
+"lines": [
+"ET QUARANTE NUITS."
+],
+"kw": [],
+"text": "et quarante nuits."
+},
+{
+"t0": 179.1,
+"t1": 181.32,
+"lines": [
+"QUAND LES EAUX SE RETIRENT,",
+"QUELLE EST LA PREMIÈRE"
+],
+"kw": [],
+"text": "Quand les eaux se retirent, quelle est la première"
+},
+{
+"t0": 181.32,
+"t1": 182.49,
+"lines": [
+"CHOSE QUE FAIT NOÉ ?"
+],
+"kw": [
+"NOÉ"
+],
+"text": "chose que fait Noé ?"
+},
+{
+"t0": 182.86,
+"t1": 184.62,
+"lines": [
+"« NOÉ BÂTIT UN",
+"AUTEL À L'ÉTERNEL ;"
+],
+"kw": [
+"NOÉ",
+"AUTEL"
+],
+"text": "« Noé bâtit un autel à l'Éternel ;"
+},
+{
+"t0": 184.62,
+"t1": 187.1,
+"lines": [
+"IL PRIT DE TOUTES LES",
+"BÊTES PURES ET DE TOUS LES"
+],
+"kw": [],
+"text": "il prit de toutes les bêtes pures et de tous les"
+},
+{
+"t0": 187.1,
+"t1": 189.52,
+"lines": [
+"OISEAUX PURS, ET IL",
+"OFFRIT DES HOLOCAUSTES SUR"
+],
+"kw": [],
+"text": "oiseaux purs, et il offrit des holocaustes sur"
+},
+{
+"t0": 189.52,
+"t1": 190.15,
+"lines": [
+"L'AUTEL. »"
+],
+"kw": [],
+"text": "l'autel. »"
+},
+{
+"t0": 190.82,
+"t1": 192.25,
+"lines": [
+"AVANT DE BÂTIR SA MAISON,"
+],
+"kw": [],
+"text": "Avant de bâtir sa maison,"
+},
+{
+"t0": 192.46,
+"t1": 193.97,
+"lines": [
+"IL BÂTIT UN AUTEL."
+],
+"kw": [
+"AUTEL"
+],
+"text": "il bâtit un autel."
+},
+{
+"t0": 194.26,
+"t1": 196.15,
+"lines": [
+"ET DIEU FAIT UNE",
+"ALLIANCE AVEC LUI :"
+],
+"kw": [
+"DIEU",
+"ALLIANCE"
+],
+"text": "Et Dieu fait une alliance avec lui :"
+},
+{
+"t0": 196.46,
+"t1": 197.93,
+"lines": [
+"L'ARC-EN-CIEL",
+"DANS LA NUÉE."
+],
+"kw": [],
+"text": "l'arc-en-ciel dans la nuée."
+},
+{
+"t0": 198.62,
+"t1": 200.66,
+"lines": [
+"BIEN PLUS TARD, DIEU",
+"APPELLE UN HOMME :"
+],
+"kw": [
+"DIEU"
+],
+"text": "Bien plus tard, Dieu appelle un homme :"
+},
+{
+"t0": 200.66,
+"t1": 201.35,
+"lines": [
+"ABRAHAM."
+],
+"kw": [
+"ABRAHAM"
+],
+"text": "Abraham."
+},
+{
+"t0": 201.86,
+"t1": 203.8,
+"lines": [
+"ET UN JOUR, DIEU LUI",
+"DEMANDE LA CHOSE LA PLUS"
+],
+"kw": [
+"DIEU"
+],
+"text": "Et un jour, Dieu lui demande la chose la plus"
+},
+{
+"t0": 203.8,
+"t1": 204.49,
+"lines": [
+"DIFFICILE :"
+],
+"kw": [],
+"text": "difficile :"
+},
+{
+"t0": 205.06,
+"t1": 208.17,
+"lines": [
+"« PRENDS TON FILS, TON",
+"UNIQUE, CELUI QUE TU AIMES,"
+],
+"kw": [],
+"text": "« Prends ton fils, ton unique, celui que tu aimes,"
+},
+{
+"t0": 208.52,
+"t1": 208.99,
+"lines": [
+"ISAAC. »"
+],
+"kw": [
+"ISAAC"
+],
+"text": "Isaac. »"
+},
+{
+"t0": 209.74,
+"t1": 211.21,
+"lines": [
+"ABRAHAM SE LÈVE",
+"DE BON MATIN."
+],
+"kw": [
+"ABRAHAM"
+],
+"text": "Abraham se lève de bon matin."
+},
+{
+"t0": 211.48,
+"t1": 212.8,
+"lines": [
+"ILS MARCHENT TROIS JOURS."
+],
+"kw": [],
+"text": "Ils marchent trois jours."
+},
+{
+"t0": 212.8,
+"t1": 214.93,
+"lines": [
+"ISAAC PORTE LE",
+"BOIS SUR SON DOS."
+],
+"kw": [
+"PORTE",
+"ISAAC"
+],
+"text": "Isaac porte le bois sur son dos."
+},
+{
+"t0": 215.34,
+"t1": 217.83,
+"lines": [
+"ET EN MONTANT LA MONTAGNE,",
+"IL POSE UNE QUESTION :"
+],
+"kw": [],
+"text": "Et en montant la montagne, il pose une question :"
+},
+{
+"t0": 218.58,
+"t1": 221.69,
+"lines": [
+"VOICI LE FEU ET LE BOIS,",
+"« VOICI LE FEU ET LE BOIS ;"
+],
+"kw": [],
+"text": "Voici le feu et le bois, « Voici le feu et le bois ;"
+},
+{
+"t0": 222.1,
+"t1": 224.59,
+"lines": [
+"MAIS OÙ EST L'AGNEAU",
+"POUR L'HOLOCAUSTE ? »"
+],
+"kw": [],
+"text": "mais où est l'agneau pour l'holocauste ? »"
+},
+{
+"t0": 225.36,
+"t1": 226.29,
+"lines": [
+"ABRAHAM RÉPOND :"
+],
+"kw": [
+"ABRAHAM"
+],
+"text": "Abraham répond :"
+},
+{
+"t0": 226.98,
+"t1": 227.61,
+"lines": [
+"« MON FILS,"
+],
+"kw": [],
+"text": "« Mon fils,"
+},
+{
+"t0": 227.96,
+"t1": 230.34,
+"lines": [
+"DIEU SE POURVOIRA",
+"LUI-MÊME DE L'AGNEAU POUR"
+],
+"kw": [
+"DIEU"
+],
+"text": "Dieu se pourvoira lui-même de l'agneau pour"
+},
+{
+"t0": 230.34,
+"t1": 231.13,
+"lines": [
+"L'HOLOCAUSTE. »"
+],
+"kw": [],
+"text": "l'holocauste. »"
+},
+{
+"t0": 231.94,
+"t1": 232.95,
+"lines": [
+"ARRIVÉ EN HAUT,"
+],
+"kw": [],
+"text": "Arrivé en haut,"
+},
+{
+"t0": 233.36,
+"t1": 235.41,
+"lines": [
+"ABRAHAM PLACE SON",
+"FILS SUR L'AUTEL."
+],
+"kw": [
+"PLACE",
+"ABRAHAM"
+],
+"text": "Abraham place son fils sur l'autel."
+},
+{
+"t0": 235.74,
+"t1": 237.03,
+"lines": [
+"IL LÈVE LA MAIN."
+],
+"kw": [],
+"text": "Il lève la main."
+},
+{
+"t0": 237.68,
+"t1": 239.77,
+"lines": [
+"ET L'ANGE DE",
+"L'ÉTERNEL L'APPELLE :"
+],
+"kw": [],
+"text": "Et l'ange de l'Éternel l'appelle :"
+},
+{
+"t0": 240.3,
+"t1": 241.99,
+"lines": [
+"« ABRAHAM ! ABRAHAM !"
+],
+"kw": [
+"ABRAHAM"
+],
+"text": "« Abraham ! Abraham !"
+},
+{
+"t0": 242.8,
+"t1": 244.95,
+"lines": [
+"N'AVANCE PAS TA",
+"MAIN SUR L'ENFANT. »"
+],
+"kw": [],
+"text": "N'avance pas ta main sur l'enfant. »"
+},
+{
+"t0": 245.38,
+"t1": 248.7,
+"lines": [
+"ABRAHAM LÈVE LES YEUX, ET",
+"IL VOIT UN BÉLIER RETENU"
+],
+"kw": [
+"ABRAHAM",
+"BÉLIER"
+],
+"text": "Abraham lève les yeux, et il voit un bélier retenu"
+},
+{
+"t0": 248.7,
+"t1": 250.43,
+"lines": [
+"PAR LES CORNES",
+"DANS UN BUISSON."
+],
+"kw": [],
+"text": "par les cornes dans un buisson."
+},
+{
+"t0": 250.74,
+"t1": 254.13,
+"lines": [
+"LE BÉLIER MEURT À",
+"LA PLACE D'ISAAC."
+],
+"kw": [
+"PLACE",
+"BÉLIER"
+],
+"text": "Le bélier meurt à la place d'Isaac."
+},
+{
+"t0": 254.6,
+"t1": 256.47,
+"lines": [
+"RETENEZ BIEN CE",
+"MOT, BIEN-AIMÉS :"
+],
+"kw": [
+"BIEN-AIMÉS"
+],
+"text": "Retenez bien ce mot, bien-aimés :"
+},
+{
+"t0": 257.08,
+"t1": 257.93,
+"lines": [
+"À LA PLACE."
+],
+"kw": [
+"PLACE"
+],
+"text": "à la place."
+},
+{
+"t0": 258.72,
+"t1": 261.49,
+"lines": [
+"QUELQU'UN MEURT À",
+"LA PLACE D'UN AUTRE."
+],
+"kw": [
+"PLACE"
+],
+"text": "Quelqu'un meurt à la place d'un autre."
+},
+{
+"t0": 261.74,
+"t1": 264.74,
+"lines": [
+"DIEU, ICI, CHERCHAIT",
+"L'OBÉISSANCE AU TRAVERS DU CŒUR"
+],
+"kw": [
+"DIEU"
+],
+"text": "Dieu, ici, cherchait l'obéissance au travers du cœur"
+},
+{
+"t0": 264.74,
+"t1": 267.7,
+"lines": [
+"D'ABRAHAM. LE SACRIFICE",
+"N'EST PAS L'ACTE, MAIS"
+],
+"kw": [
+"SACRIFICE"
+],
+"text": "d'Abraham. Le sacrifice n'est pas l'acte, mais"
+},
+{
+"t0": 267.7,
+"t1": 268.91,
+"lines": [
+"L'OBÉISSANCE, EN FAIT."
+],
+"kw": [],
+"text": "l'obéissance, en fait."
+},
+{
+"t0": 269.14,
+"t1": 271.9,
+"lines": [
+"LE PREMIER LIVRE DE SAMUEL,",
+"CHAPITRE QUINZE, VERSET"
+],
+"kw": [],
+"text": "Le premier livre de Samuel, chapitre quinze, verset"
+},
+{
+"t0": 271.9,
+"t1": 272.69,
+"lines": [
+"VINGT-DEUX, LE DIT :"
+],
+"kw": [],
+"text": "vingt-deux, le dit :"
+},
+{
+"t0": 272.8,
+"t1": 275.04,
+"lines": [
+"« VOICI, L'OBÉISSANCE",
+"VAUT MIEUX QUE LES"
+],
+"kw": [],
+"text": "« Voici, l'obéissance vaut mieux que les"
+},
+{
+"t0": 275.04,
+"t1": 275.67,
+"lines": [
+"SACRIFICES. »"
+],
+"kw": [
+"SACRIFICES"
+],
+"text": "sacrifices. »"
+},
+{
+"t0": 276.58,
+"t1": 279.3,
+"lines": [
+"ISAAC FUT SACRIFIÉ AU TRAVERS",
+"DE L'AGNEAU QUE DIEU A"
+],
+"kw": [
+"DIEU",
+"ISAAC"
+],
+"text": "Isaac fut sacrifié au travers de l'agneau que Dieu a"
+},
+{
+"t0": 279.3,
+"t1": 280.29,
+"lines": [
+"MONTRÉ À ABRAHAM."
+],
+"kw": [
+"ABRAHAM"
+],
+"text": "montré à Abraham."
+},
+{
+"t0": 280.8,
+"t1": 282.95,
+"lines": [
+"GENÈSE, CHAPITRE",
+"VINGT-DEUX, VERSET TREIZE :"
+],
+"kw": [],
+"text": "Genèse, chapitre vingt-deux, verset treize :"
+},
+{
+"t0": 283.22,
+"t1": 285.96,
+"lines": [
+"« ABRAHAM ALLA PRENDRE",
+"LE BÉLIER, ET L'OFFRIT EN"
+],
+"kw": [
+"ABRAHAM",
+"BÉLIER"
+],
+"text": "« Abraham alla prendre le bélier, et l'offrit en"
+},
+{
+"t0": 285.96,
+"t1": 287.81,
+"lines": [
+"HOLOCAUSTE À LA",
+"PLACE DE SON FILS. »"
+],
+"kw": [
+"PLACE",
+"HOLOCAUSTE"
+],
+"text": "holocauste à la place de son fils. »"
+},
+{
+"t0": 288.84,
+"t1": 291.17,
+"lines": [
+"ISAAC FUT SACRIFIÉ DANS",
+"LE CŒUR DE SON PÈRE."
+],
+"kw": [
+"ISAAC"
+],
+"text": "Isaac fut sacrifié dans le cœur de son père."
+},
+{
+"t0": 291.7,
+"t1": 293.75,
+"lines": [
+"GENÈSE, CHAPITRE",
+"VINGT-DEUX, VERSET DOUZE :"
+],
+"kw": [],
+"text": "Genèse, chapitre vingt-deux, verset douze :"
+},
+{
+"t0": 294.02,
+"t1": 296.36,
+"lines": [
+"« JE SAIS MAINTENANT QUE",
+"TU CRAINS DIEU, ET QUE TU"
+],
+"kw": [
+"DIEU"
+],
+"text": "« Je sais maintenant que tu crains Dieu, et que tu"
+},
+{
+"t0": 296.36,
+"t1": 298.83,
+"lines": [
+"NE M'AS PAS REFUSÉ TON",
+"FILS, TON UNIQUE. »"
+],
+"kw": [],
+"text": "ne m'as pas refusé ton fils, ton unique. »"
+},
+{
+"t0": 299.18,
+"t1": 301.34,
+"lines": [
+"ET HÉBREUX, CHAPITRE",
+"ONZE, VERSET DIX-SEPT :"
+],
+"kw": [],
+"text": "Et Hébreux, chapitre onze, verset dix-sept :"
+},
+{
+"t0": 301.34,
+"t1": 303.36,
+"lines": [
+"« C'EST PAR LA FOI",
+"QU'ABRAHAM OFFRIT ISAAC,"
+],
+"kw": [
+"FOI",
+"ISAAC"
+],
+"text": "« C'est par la foi qu'Abraham offrit Isaac,"
+},
+{
+"t0": 303.36,
+"t1": 305.25,
+"lines": [
+"LORSQU'IL FUT MIS",
+"À L'ÉPREUVE. »"
+],
+"kw": [],
+"text": "lorsqu'il fut mis à l'épreuve. »"
+},
+{
+"t0": 305.66,
+"t1": 307.92,
+"lines": [
+"DES SIÈCLES PLUS TARD,",
+"LES DESCENDANTS D'ABRAHAM"
+],
+"kw": [],
+"text": "Des siècles plus tard, les descendants d'Abraham"
+},
+{
+"t0": 307.92,
+"t1": 309.39,
+"lines": [
+"SONT ESCLAVES EN ÉGYPTE."
+],
+"kw": [
+"ÉGYPTE"
+],
+"text": "sont esclaves en Égypte."
+},
+{
+"t0": 309.44,
+"t1": 311.63,
+"lines": [
+"LE PHARAON REFUSE DE",
+"LES LAISSER PARTIR."
+],
+"kw": [],
+"text": "Le pharaon refuse de les laisser partir."
+},
+{
+"t0": 311.94,
+"t1": 313.99,
+"lines": [
+"ALORS DIEU ANNONCE",
+"UNE DERNIÈRE PLAIE."
+],
+"kw": [
+"DIEU"
+],
+"text": "Alors Dieu annonce une dernière plaie."
+},
+{
+"t0": 314.3,
+"t1": 316.46,
+"lines": [
+"CHAQUE FAMILLE D'ISRAËL",
+"DOIT PRENDRE UN AGNEAU SANS"
+],
+"kw": [
+"AGNEAU"
+],
+"text": "Chaque famille d'Israël doit prendre un agneau sans"
+},
+{
+"t0": 316.46,
+"t1": 319.6,
+"lines": [
+"DÉFAUT, L'IMMOLER, ET",
+"METTRE DE SON SANG SUR LES"
+],
+"kw": [
+"SANG"
+],
+"text": "défaut, l'immoler, et mettre de son sang sur les"
+},
+{
+"t0": 319.6,
+"t1": 321.71,
+"lines": [
+"DEUX POTEAUX ET LE",
+"LINTEAU DE LA PORTE."
+],
+"kw": [
+"PORTE"
+],
+"text": "deux poteaux et le linteau de la porte."
+},
+{
+"t0": 322.14,
+"t1": 324.81,
+"lines": [
+"ILS MANGENT LE REPAS",
+"DEBOUT, PRÊTS À PARTIR."
+],
+"kw": [],
+"text": "Ils mangent le repas debout, prêts à partir."
+},
+{
+"t0": 325.18,
+"t1": 327.9,
+"lines": [
+"CETTE NUIT-LÀ, LA MORT",
+"PASSE SUR L'ÉGYPTE."
+],
+"kw": [
+"MORT"
+],
+"text": "Cette nuit-là, la mort passe sur l'Égypte."
+},
+{
+"t0": 327.9,
+"t1": 329.02,
+"lines": [
+"MAIS DIEU AVAIT DIT :"
+],
+"kw": [
+"DIEU"
+],
+"text": "Mais Dieu avait dit :"
+},
+{
+"t0": 329.02,
+"t1": 331.82,
+"lines": [
+"« LE SANG VOUS SERVIRA DE",
+"SIGNE SUR LES MAISONS OÙ"
+],
+"kw": [
+"SANG",
+"SIGNE"
+],
+"text": "« Le sang vous servira de signe sur les maisons où"
+},
+{
+"t0": 331.82,
+"t1": 334.46,
+"lines": [
+"VOUS SEREZ ; JE VERRAI",
+"LE SANG, ET JE PASSERAI"
+],
+"kw": [
+"SANG"
+],
+"text": "vous serez ; je verrai le sang, et je passerai"
+},
+{
+"t0": 334.46,
+"t1": 335.29,
+"lines": [
+"PAR-DESSUS VOUS. »"
+],
+"kw": [],
+"text": "par-dessus vous. »"
+},
+{
+"t0": 335.88,
+"t1": 337.6,
+"lines": [
+"CE N'ÉTAIT PAS LA QUALITÉ",
+"DE LA FAMILLE QUI LA"
+],
+"kw": [],
+"text": "Ce n'était pas la qualité de la famille qui la"
+},
+{
+"t0": 337.6,
+"t1": 339.87,
+"lines": [
+"SAUVAIT. C'ÉTAIT LE",
+"SANG SUR LA PORTE."
+],
+"kw": [
+"SANG",
+"PORTE"
+],
+"text": "sauvait. C'était le sang sur la porte."
+},
+{
+"t0": 340.08,
+"t1": 343.41,
+"lines": [
+"ET AU MATIN, LE PEUPLE",
+"SORT D'ÉGYPTE, LIBRE."
+],
+"kw": [
+"LIBRE"
+],
+"text": "Et au matin, le peuple sort d'Égypte, libre."
+},
+{
+"t0": 344.38,
+"t1": 345.21,
+"lines": [
+"ATTENDONS UN PEU…"
+],
+"kw": [],
+"text": "Attendons un peu…"
+},
+{
+"t0": 345.42,
+"t1": 346.47,
+"lines": [
+"QU'EST-CE QUE J'AI DIT ?"
+],
+"kw": [],
+"text": "Qu'est-ce que j'ai dit ?"
+},
+{
+"t0": 346.82,
+"t1": 348.94,
+"lines": [
+"CE N'EST PAS LA QUALITÉ",
+"DE LA FAMILLE, CE QU'ELLE"
+],
+"kw": [],
+"text": "Ce n'est pas la qualité de la famille, ce qu'elle"
+},
+{
+"t0": 348.94,
+"t1": 350.98,
+"lines": [
+"AVAIT FAIT OU PAS,",
+"QUI LA SAUVAIT ;"
+],
+"kw": [],
+"text": "avait fait ou pas, qui la sauvait ;"
+},
+{
+"t0": 350.98,
+"t1": 354.61,
+"lines": [
+"C'ÉTAIT L'OBÉISSANCE,",
+"LA FOI ET LA CROYANCE."
+],
+"kw": [
+"FOI"
+],
+"text": "c'était l'obéissance, la foi et la croyance."
+},
+{
+"t0": 354.96,
+"t1": 357.3,
+"lines": [
+"ET IL EN EST DE MÊME POUR",
+"LE PARDON ÉTERNEL DE NOS"
+],
+"kw": [
+"PARDON"
+],
+"text": "Et il en est de même pour le pardon éternel de nos"
+},
+{
+"t0": 357.3,
+"t1": 358.57,
+"lines": [
+"PÉCHÉS PAR JÉSUS-CHRIST."
+],
+"kw": [
+"JÉSUS-CHRIST"
+],
+"text": "péchés par Jésus-Christ."
+},
+{
+"t0": 359.12,
+"t1": 361.91,
+"lines": [
+"ALORS, BIEN-AIMÉS,",
+"QU'AVONS-NOUS VU AUJOURD'HUI ?"
+],
+"kw": [
+"BIEN-AIMÉS"
+],
+"text": "Alors, bien-aimés, qu'avons-nous vu aujourd'hui ?"
+},
+{
+"t0": 362.32,
+"t1": 363.57,
+"lines": [
+"ABEL ET SON AGNEAU."
+],
+"kw": [
+"ABEL",
+"AGNEAU"
+],
+"text": "Abel et son agneau."
+},
+{
+"t0": 364.02,
+"t1": 365.49,
+"lines": [
+"NOÉ ET SON AUTEL."
+],
+"kw": [
+"NOÉ",
+"AUTEL"
+],
+"text": "Noé et son autel."
+},
+{
+"t0": 365.74,
+"t1": 368.41,
+"lines": [
+"ABRAHAM ET LE BÉLIER À",
+"LA PLACE DE SON FILS."
+],
+"kw": [
+"PLACE",
+"ABRAHAM",
+"BÉLIER"
+],
+"text": "Abraham et le bélier à la place de son fils."
+},
+{
+"t0": 368.84,
+"t1": 371.33,
+"lines": [
+"L'ÉGYPTE ET LE SANG",
+"SUR LES PORTES."
+],
+"kw": [
+"SANG"
+],
+"text": "L'Égypte et le sang sur les portes."
+},
+{
+"t0": 371.5,
+"t1": 374.58,
+"lines": [
+"À CHAQUE FOIS, UNE VIE",
+"EST DONNÉE POUR COUVRIR LE"
+],
+"kw": [
+"VIE"
+],
+"text": "À chaque fois, une vie est donnée pour couvrir le"
+},
+{
+"t0": 374.58,
+"t1": 376.33,
+"lines": [
+"PÉCHÉ OU SAUVER QUELQU'UN."
+],
+"kw": [
+"PÉCHÉ"
+],
+"text": "péché ou sauver quelqu'un."
+},
+{
+"t0": 376.46,
+"t1": 379.44,
+"lines": [
+"LA BIBLE LE RÉSUME AINSI,",
+"DANS HÉBREUX, CHAPITRE"
+],
+"kw": [],
+"text": "La Bible le résume ainsi, dans Hébreux, chapitre"
+},
+{
+"t0": 379.44,
+"t1": 380.65,
+"lines": [
+"NEUF, VERSET VINGT-DEUX :"
+],
+"kw": [],
+"text": "neuf, verset vingt-deux :"
+},
+{
+"t0": 381.22,
+"t1": 383.95,
+"lines": [
+"« SANS EFFUSION DE SANG",
+"IL N'Y A PAS DE PARDON. »"
+],
+"kw": [
+"SANG",
+"PARDON"
+],
+"text": "« Sans effusion de sang il n'y a pas de pardon. »"
+},
+{
+"t0": 384.72,
+"t1": 386.98,
+"lines": [
+"MAIS TOUS CES SACRIFICES",
+"DEVAIENT ÊTRE RECOMMENCÉS,"
+],
+"kw": [
+"SACRIFICES"
+],
+"text": "Mais tous ces sacrifices devaient être recommencés,"
+},
+{
+"t0": 386.98,
+"t1": 388.49,
+"lines": [
+"ENCORE ET ENCORE."
+],
+"kw": [],
+"text": "encore et encore."
+},
+{
+"t0": 388.88,
+"t1": 391.12,
+"lines": [
+"ILS MONTRAIENT DU DOIGT",
+"QUELQUE CHOSE DE PLUS GRAND."
+],
+"kw": [],
+"text": "Ils montraient du doigt quelque chose de plus grand."
+},
+{
+"t0": 391.12,
+"t1": 394.45,
+"lines": [
+"UN JOUR, DIEU SE POURVOIRAIT",
+"LUI-MÊME DE L'AGNEAU."
+],
+"kw": [
+"DIEU"
+],
+"text": "Un jour, Dieu se pourvoirait lui-même de l'agneau."
+},
+{
+"t0": 395.02,
+"t1": 397.64,
+"lines": [
+"DANS LE PROCHAIN ÉPISODE,",
+"NOUS SUIVRONS MOÏSE ET LE"
+],
+"kw": [],
+"text": "Dans le prochain épisode, nous suivrons Moïse et le"
+},
+{
+"t0": 397.64,
+"t1": 398.84,
+"lines": [
+"PEUPLE DANS LE DÉSERT :"
+],
+"kw": [],
+"text": "peuple dans le désert :"
+},
+{
+"t0": 398.84,
+"t1": 401.66,
+"lines": [
+"LA MANNE, LE TABERNACLE,",
+"ET LES SACRIFICES QUE DIEU"
+],
+"kw": [
+"SACRIFICES",
+"DIEU"
+],
+"text": "la manne, le tabernacle, et les sacrifices que Dieu"
+},
+{
+"t0": 401.66,
+"t1": 402.75,
+"lines": [
+"A DONNÉS À SON PEUPLE."
+],
+"kw": [],
+"text": "a donnés à son peuple."
+},
+{
+"t0": 403.36,
+"t1": 405.9,
+"lines": [
+"SI VOUS AVEZ DES QUESTIONS,",
+"OU SI VOUS VOULEZ PRIER"
+],
+"kw": [],
+"text": "Si vous avez des questions, ou si vous voulez prier"
+},
+{
+"t0": 405.9,
+"t1": 406.47,
+"lines": [
+"AVEC NOUS,"
+],
+"kw": [],
+"text": "avec nous,"
+},
+{
+"t0": 406.86,
+"t1": 409.03,
+"lines": [
+"CONTACTEZ LE PASTEUR YANNICK",
+"OU LE PASTEUR EMMANUEL."
+],
+"kw": [],
+"text": "contactez le pasteur Yannick ou le pasteur Emmanuel."
+},
+{
+"t0": 409.28,
+"t1": 412.696,
+"lines": [
+"SUR WHATSAPP : PLUS DEUX",
+"CENT TRENTE-SEPT, SIX,"
+],
+"kw": [
+"WHATSAPP"
+],
+"text": "Sur WhatsApp : plus deux cent trente-sept, six,"
+},
+{
+"t0": 412.696,
+"t1": 414.766,
+"lines": [
+"SOIXANTE ET ONZE,",
+"TRENTE, QUATRE-VINGTS,"
+],
+"kw": [],
+"text": "soixante et onze, trente, quatre-vingts,"
+},
+{
+"t0": 414.766,
+"t1": 415.43,
+"lines": [
+"QUATRE-VINGT-DIX."
+],
+"kw": [],
+"text": "quatre-vingt-dix."
+},
+{
+"t0": 415.66,
+"t1": 417.09,
+"lines": [
+"POUR UN APPEL DIRECT :"
+],
+"kw": [],
+"text": "Pour un appel direct :"
+},
+{
+"t0": 417.1,
+"t1": 419.2717,
+"lines": [
+"PLUS DEUX CENT",
+"TRENTE-SEPT, SIX CENT"
+],
+"kw": [],
+"text": "plus deux cent trente-sept, six cent"
+},
+{
+"t0": 419.2717,
+"t1": 420.9633,
+"lines": [
+"SOIXANTE-DIX-HUIT, HUIT",
+"CENT QUARANTE-SEPT, NEUF"
+],
+"kw": [],
+"text": "soixante-dix-huit, huit cent quarante-sept, neuf"
+},
+{
+"t0": 420.9633,
+"t1": 421.89,
+"lines": [
+"CENT",
+"QUATRE-VINGT-DIX-NEUF."
+],
+"kw": [],
+"text": "cent quatre-vingt-dix-neuf."
+},
+{
+"t0": 422.4,
+"t1": 424.67,
+"lines": [
+"LES NUMÉROS S'AFFICHENT",
+"AUSSI À L'ÉCRAN."
+],
+"kw": [],
+"text": "Les numéros s'affichent aussi à l'écran."
+},
+{
+"t0": 424.92,
+"t1": 426.18,
+"lines": [
+"MERCI D'AVOIR REGARDÉ."
+],
+"kw": [],
+"text": "Merci d'avoir regardé."
+},
+{
+"t0": 426.18,
+"t1": 428.93,
+"lines": [
+"PARTAGEZ CETTE VIDÉO,",
+"ET RESTEZ AVEC NOUS."
+],
+"kw": [],
+"text": "Partagez cette vidéo, et restez avec nous."
+},
+{
+"t0": 429.04,
+"t1": 431.59,
+"lines": [
+"VOUS ÊTES INFINIMENT",
+"BÉNIS EN JÉSUS-CHRIST."
+],
+"kw": [
+"JÉSUS-CHRIST",
+"BÉNIS"
+],
+"text": "Vous êtes infiniment bénis en Jésus-Christ."
+}
+],
+"specials": [
+{
+"t0": 0,
+"t1": 5.0,
+"kind": "logo"
+},
+{
+"t0": 432.07,
+"t1": 435.07,
+"kind": "endcard",
+"lines": [
+"À SUIVRE :",
+"ÉPISODE 3",
+"LE DÉSERT ET LE TABERNACLE"
+]
+},
+{
+"t0": 435.07,
+"t1": 440.07,
+"kind": "logo_close",
+"fadeout": true
+}
+],
+"contacts": {
+"t0": 403.36,
+"t1": 425.02000000000004,
+"wa0": 410.46,
+"wa1": 415.18,
+"call0": 417.1,
+"call1": 421.64
+},
+"duration": 440.0667,
+"V0": 10.4,
+"story0": 10.4
+}
