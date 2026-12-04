@@ -10,6 +10,15 @@ Narrateur : l'Apôtre Paris Talla. Même style, même qualité et mêmes outils 
 
 == RÈGLE D'OR : ON NE PEUT PLUS RIEN RÉGÉNÉRER ==
 Le temps manque. Aucun clip et aucune image ne seront refaits. Tu travailles UNIQUEMENT avec ce qui est livré, et c'est à toi de rattraper toutes les erreurs de Gemini et de Veo avec tes outils. Donne-toi à fond : chaque plan doit être propre, vivant et juste. Ne demande pas de nouveaux fichiers ; trouve une solution, applique-la, et note-la dans le rapport.
+PRIORITÉ AUX CLIPS VIDÉO. Si un clip Veo a une erreur, corrige-la D'ABORD dans le clip (fenêtre, ralenti, recadrage, flou, inpainting, correction de couleur). L'image du plan, animée, n'est utilisée QUE si l'erreur est trop grande pour être corrigée, ou si le plan n'existe qu'en image (plans d'Isaac refusés par Veo). Les images sont un secours, jamais un premier choix.
+
+== RÈGLE DE SYNCHRONISATION (problème n° 1 de l'épisode 1) ==
+L'image ne doit JAMAIS être en avance ni en retard sur la voix. Tout est calé sur l'horodatage par mot de la voix réelle :
+- chaque changement de plan, réaction, geste, titre, carte de verset et bruitage commence SUR son mot-clé (tolérance ±3 images, soit ±0,1 s) ; une transition commence au plus 3 images avant le mot, jamais après ;
+- la bouche de l'Apôtre ne bouge que quand la voix parle, et ne reste jamais fermée pendant qu'il parle (±3 images) ;
+- les sous-titres apparaissent avec le premier mot et disparaissent après le dernier mot de la phrase ;
+- aucun décalage cumulé : vérifie l'audio et la vidéo du fichier final (même durée, aucun retard : contrôle avec ffprobe les start_time des deux pistes, et compare 10 points répartis sur toute la vidéo entre la feuille de montage et le rendu) ;
+- livre dans rendu/episode2/controle-synchro.md un tableau de ces 10 points (mot / temps dans la voix / temps où le plan change dans le rendu / écart en images). Un écart > 3 images → corriger et refaire le rendu.
 
 0. RÉCEPTION DES FICHIERS
 - Giresse envoie les clips (.mp4), les IMAGES (.png / .jpg) et la voix off en plusieurs messages (20 fichiers max par message). Ne rien commencer avant « TOUT EST ENVOYÉ ». Après chaque message : répondre seulement par la liste des fichiers reçus.
@@ -99,15 +108,16 @@ c) H.264 CRF 18, yuv420p, 30 fps, AAC 192 kb/s, +faststart.
 - Légende : rendu/episode2/legende.txt (texte en bas de ce fichier).
 - GitHub refuse les fichiers > 100 Mo : ne pas pousser les vidéos trop lourdes, les livrer directement.
 
-9. DÉROULÉ (URGENT)
-Pas d'attente entre les étapes : inventaire → contrôle et sauvetage → feuille de montage → extrait de 30 s (envoie-le, mais continue sans attendre) → rendu complet → revue finale → livraison. Ne t'arrête que si la voix manque.
+9. DÉROULÉ (URGENT, NON-STOP)
+Ordre d'envoi de Giresse : la voix d'abord, puis toutes les images, puis toutes les vidéos. Après chaque envoi, réponds seulement par la liste des fichiers reçus. Quand il écrit « OK, LANCE LE RENDU », travaille SANS T'ARRÊTER jusqu'au rendu final : inventaire → contrôle et sauvetage → feuille de montage → extrait de 30 s (envoie-le pour qu'il le regarde, mais N'ATTENDS PAS sa réponse, continue directement) → rendu complet → contrôle de synchronisation → revue finale → livraison. Ne t'arrête que si la voix manque.
 
 10. REVUE FINALE OBLIGATOIRE (avant livraison)
 Revoir tout le rendu (une image toutes les 2 s + chaque raccord) et remplir avec oui/non et la preuve (horodatage) :
 [ ] Ouverture MIDIGRAD (nouveau logo) et fermeture MIDIGRAD + « PRODUIT PAR GENESIS STUDIO »
 [ ] Aucun logo Genesis Studio ailleurs
 [ ] L'Apôtre parle : bouche synchronisée avec la voix, actif tout le temps
-[ ] Chaque plan tombe sur son mot (±3 images)
+[ ] Synchronisation parfaite : chaque plan tombe sur son mot (±3 images), ni image en avance ni voix en avance (controle-synchro.md rempli)
+[ ] Clips vidéo utilisés en priorité ; images animées seulement en secours (liste dans rapport-sauvetage.md)
 [ ] Personnages cohérents d'un plan à l'autre (peau brun foncé, mêmes visages, mêmes vêtements)
 [ ] Aucune erreur de génération visible (mains, visages, objets, décor, texte, filigrane)
 [ ] Bon bélier (sommet aride, seul, cornes dans le buisson)
