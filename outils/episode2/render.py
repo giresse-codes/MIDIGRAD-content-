@@ -406,6 +406,16 @@ def medallion_assets(d):
     _med[d] = (inner, ring, tmp)
     return _med[d]
 
+def dip(A, B, a, tr):
+    """Transition sans superposition : A s'efface vers le sombre (ou la lumière pour « flash »), puis B apparaît.
+    Jamais deux images l'une sur l'autre, donc jamais de main ou de visage en double."""
+    a = min(1.0, max(0.0, a))
+    if a < 0.5: src, k = A, 2 * a
+    else: src, k = B, 2 - 2 * a
+    if tr == "flash":
+        return cv2.addWeighted(src, 1 - 0.75 * k, np.full_like(src, (205, 240, 255)), 0.75 * k, 0)
+    return cv2.convertScaleAbs(src, alpha=1 - 0.8 * k)
+
 def apostle_src(t, segs=None):
     """Image 1280x720 de l'Apôtre au temps t (piste parole/silence avec fondus 3 images)."""
     if segs is None: segs = TL["apostle"]
@@ -417,7 +427,7 @@ def apostle_src(t, segs=None):
     s = segs[lo]
     img = CL.get(s["clip"], s["src0"] + (t - s["t0"]) * s.get("speed", 1.0))
     xf = 3 / FPS
-    if lo > 0 and t < s["t0"] + xf:  # fondu depuis le segment précédent
+    if lo > 0 and t < s["t0"] + xf and s.get("xf", 1):  # fondu seulement si les postures se raccordent
         p = segs[lo - 1]
         prev = CL.get(p["clip"], p["src0"] + (t - p["t0"]) * p.get("speed", 1.0))
         a = (t - s["t0"]) / xf
@@ -590,22 +600,14 @@ def story_frame(t, outw, outh):
         if tr != "cut" and t >= q["t0"] - pre:
             dur = (8 if tr != "flash" else 10) / FPS
             a = (t - (q["t0"] - pre)) / dur
-            img2 = piece_frame(q, t, outw, outh)
-            img = cv2.addWeighted(img, 1 - a, img2, a, 0)
-            if tr == "flash":
-                fl = 1 - abs(a - 0.5) * 2
-                img = cv2.addWeighted(img, 1, np.full_like(img, (180, 230, 255)), 0.22 * fl, 0)
+            img = dip(img, piece_frame(q, t, outw, outh), a, tr)
     # pièce courante: fin de la transition entrante
     tr = p.get("trans", "fade")
     if idx > 0 and tr != "cut":
         pre = 3 / FPS; dur = (8 if tr != "flash" else 10) / FPS
         if t < p["t0"] - pre + dur:
             a = (t - (p["t0"] - pre)) / dur
-            img0 = piece_frame(PIECES[idx - 1], t, outw, outh)
-            img = cv2.addWeighted(img0, 1 - a, img, a, 0)
-            if tr == "flash":
-                fl = 1 - abs(a - 0.5) * 2
-                img = cv2.addWeighted(img, 1, np.full_like(img, (180, 230, 255)), 0.22 * fl, 0)
+            img = dip(piece_frame(PIECES[idx - 1], t, outw, outh), img, a, tr)
     return img, p
 
 _cc = {}

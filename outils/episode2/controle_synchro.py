@@ -39,12 +39,16 @@ for c in chosen:
     rows.append((c["phrase"], round(t - V0, 3), round(t, 3), round(tr, 3), round((tr - t) * FPS)))
 
 # bouche de l'Apôtre : pour chaque image, parle (piste) == parle (voix) ?
-sp = []
-for s_, e_ in vad["speech"]:   # pauses <= 0,35 s : la bouche continue (règle du prompt)
-    if sp and s_ - sp[-1][1] <= 0.35: sp[-1][1] = e_
-    else: sp.append([s_, e_])
-def voice_talk(tv):
-    return any(s - 0.02 <= tv <= e + 0.02 for s, e in sp)
+def merged(gap):
+    out = []
+    for s_, e_ in vad["speech"]:
+        if out and s_ - out[-1][1] < gap: out[-1][1] = e_
+        else: out.append([s_, e_])
+    return out
+SP_MED = merged(0.351)   # médaillon : pause <= 0,35 s, la bouche continue
+SP_BIG = merged(0.6)     # Apôtre en grand : respiration < 0,6 s = même geste ralenti x0,45
+def voice_talk(tv, big=False):
+    return any(s - 0.02 <= tv <= e + 0.02 for s, e in (SP_BIG if big else SP_MED))
 bad = 0; tot = 0; worst = 0
 segs = [s for p in tl["pieces"] if p.get("kind") == "apostle" for s in p["segs"]] + tl["apostle"]
 def track_talk(t, lst):
@@ -55,10 +59,11 @@ big = [s for p in tl["pieces"] if p.get("kind") == "apostle" for s in p["segs"]]
 runs = []
 for n in range(int(V0 * FPS), int((V0 + 421.3) * FPS)):
     t = n / FPS
-    tt = track_talk(t, big) if any(p["t0"] <= t < p["t1"] for p in tl["pieces"] if p.get("kind") == "apostle") else track_talk(t, tl["apostle"])
+    isbig = any(p["t0"] <= t < p["t1"] for p in tl["pieces"] if p.get("kind") == "apostle")
+    tt = track_talk(t, big) if isbig else track_talk(t, tl["apostle"])
     if tt is None: continue
     tot += 1
-    ok = tt == voice_talk(t - V0)
+    ok = tt == voice_talk(t - V0, isbig)
     runs.append(ok)
 # un écart n'est un défaut que s'il dure plus de 3 images d'affilée
 cur = 0; longest = 0
@@ -81,5 +86,5 @@ with open(sys.argv[2], "w") as f:
     f.write(f"\nÉcart maximal : {mx} image(s) (tolérance ±3). {'CONFORME' if mx <= 3 else 'NON CONFORME → corriger et refaire le rendu'}.\n\n")
     f.write("## Bouche de l'Apôtre\n\n")
     f.write(f"Images contrôlées : {tot}. La piste de l'Apôtre (clips en grand + médaillon) est comparée image par image à la détection de voix "
-            f"(pause > 0,35 s → bouche fermée). Plus long désaccord continu : {longest} image(s) ; images en désaccord au-delà de 3 images : {bad}.\n")
+            f"(médaillon : pause > 0,35 s → bouche fermée ; Apôtre en grand : respiration < 0,6 s → même geste ralenti ×0,45, pause ≥ 0,6 s → bouche fermée). Plus long désaccord continu : {longest} image(s) ; images en désaccord au-delà de 3 images : {bad}.\n")
 print(open(sys.argv[2]).read())

@@ -1,27 +1,29 @@
 # Feuille de montage — épisode 2 « Le sang des sacrifices »
 
 Temps de la vidéo en mm:ss.images (30 i/s). La voix commence à 10.40 s dans la vidéo : temps vidéo = temps voix + 10.40 s.
-Chaque plan commence sur le premier mot de sa phrase (horodatage par mot faster-whisper large-v3) ; les transitions démarrent 3 images avant le mot.
+Chaque plan commence sur le premier mot de sa phrase (horodatage par mot faster-whisper large-v3) ; les transitions démarrent 3 images avant le mot. « fade » = passage par le sombre et « flash » = passage par la lumière, en 8 ou 10 images, sans jamais superposer deux images.
 Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SUIVRE » puis MIDIGRAD + « PRODUIT PAR GENESIS STUDIO ».
 
 | Temps vidéo | Temps voix | Phrase (mot déclencheur) | Plan | Source | Effet | Son |
 |---|---|---|---|---|---|---|
-| 00:05.00 |   -5.40 | (accroche) | ACC porte marquée | clips/E2-34.mp4 @6.0 s ×1.0 | flash, rougedoux, nuitbleue | whoosh |
+| 00:05.00 |   -5.40 | (accroche) | ACC porte marquée | clips/E2-34.mp4 @5.0 s ×1.0 | flash, rougedoux, nuitbleue | whoosh |
 | 00:06.08 |   -4.15 | (accroche) | ACC le bélier | images/E2-29.jpg (animée) | cut, poussiere, desert2 | agneau |
 | 00:07.15 |   -2.90 | (accroche) | ACC l'arche dans la tempête | clips/E2-17.mp4 @2.0 s ×1.0 | cut, pluie, eclairs, deluge | tonnerre |
 | 00:08.22 |   -1.65 | (accroche) | ACC fumée vers la lumière | clips/E2-07.mp4 @4.0 s ×1.0 | cut, or, matin | magie-lumiere |
 | 00:10.00 |   -0.40 | Bonjour, bien-aimés ! | E2-01 l'Apôtre devant l'église (salut) | Apôtre en grand : E2-01 | fade | ambiance-ville |
-| 00:13.18 |    3.20 |  | E2-01 l'Apôtre devant l'église (salut) | Apôtre en grand : E2-01 | cut |  |
+| 00:12.25 |    2.42 |  | E2-01 l'Apôtre devant l'église (salut) | Apôtre en grand : E2-01 | cut |  |
+| 00:15.19 |    5.24 |  | E2-01 l'Apôtre devant l'église (salut) | Apôtre en grand : E2-01 | cut |  |
+| 00:16.17 |    6.15 |  | E2-01 l'Apôtre devant l'église (salut) | Apôtre en grand : E2-01 | cut |  |
 | 00:17.06 |    6.80 | La dernière fois | E2-02 souvenir sépia (habits de peau) | clips/E2-02.mp4 @0 s ×1.0 | fade, souvenir, sepia | souffle |
 | 00:19.20 |    9.26 |  | E2-02 souvenir sépia (habits de peau) (suite 1) | clips/E2-02.mp4 @2.46 s ×1.0 | fade, souvenir, sepia |  |
 | 00:22.04 |   11.72 |  | E2-02 souvenir sépia (habits de peau) (suite 2) | clips/E2-02.mp4 @4.92 s ×1.0 | cut, souvenir, sepia |  |
 | 00:24.17 |   14.18 | Un animal a dû mourir | E2-02 souvenir : un animal a dû mourir | clips/E2-02.mp4 @6.0 s ×1.0 | cut, souvenir, sepia | coeur |
-| 00:26.24 |   16.40 | Aujourd'hui, une question | E2-03 l'Apôtre au pupitre | Apôtre en grand : 02-parle-a, 02-silence | fade |  |
-| 00:29.09 |   18.90 |  | E2-03 l'Apôtre au pupitre | Apôtre en grand : 02-parle-a, 02-parle-b, E2-A2b | cut |  |
-| 00:31.24 |   21.40 |  | E2-03 l'Apôtre au pupitre | Apôtre en grand : 02-parle-b, 02-silence, E2-A2b | cut |  |
-| 00:34.09 |   23.90 | Pourquoi a-t-il fallu du sang | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2, E2-A3, E2-A4 | fade |  |
-| 00:37.04 |   26.74 |  | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2, E2-A3, E2-A4 | cut |  |
-| 00:39.29 |   29.58 |  | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2, E2-A3 | cut |  |
+| 00:26.24 |   16.40 | Aujourd'hui, une question | E2-03 l'Apôtre au pupitre | Apôtre en grand : 02-parle-a | fade |  |
+| 00:30.16 |   20.15 |  | E2-03 l'Apôtre au pupitre | Apôtre en grand : 02-parle-a | cut |  |
+| 00:34.09 |   23.90 | Pourquoi a-t-il fallu du sang | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2 | fade |  |
+| 00:36.12 |   26.01 |  | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2 | cut |  |
+| 00:38.15 |   28.11 |  | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2 | cut |  |
+| 00:41.10 |   30.92 |  | E2-A2 l'Apôtre ouvre la Bible / parle | Apôtre en grand : E2-A2 | cut |  |
 | 00:42.25 |   32.42 | premier acte de pardon | E2-02 sépia : premier acte de pardon | clips/E2-02.mp4 @2.0 s ×1.0 | flash, souvenir, sepia | magie-lumiere |
 | 00:45.25 |   35.43 |  | E2-02 sépia : premier acte de pardon (suite 1) | clips/E2-02.mp4 @5.01 s ×1.0 | fade, souvenir, sepia |  |
 | 00:48.25 |   38.44 | Genèse, chapitre trois, verset vingt et un | E2-02 sépia (carte Gn 3:21) | clips/E2-02.mp4 @4.0 s ×1.0 | cut, souvenir, sepia |  |
@@ -37,7 +39,7 @@ Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SU
 | 01:10.29 |   60.56 | L'Éternel porta un regard favorable | E2-07 la fumée d'Abel monte vers la lumière | clips/E2-07.mp4 @1.0 s ×1.0 | flash, or, matin | magie-lumiere |
 | 01:14.07 |   63.84 | mais il ne porta pas | E2-08 l'offrande de Caïn (fumée rabattue) | clips/E2-08.mp4 @0.5 s ×0.865 | fade, chute | vent-fort |
 | 01:17.28 |   67.54 | Pourquoi ? | E2-A3 l'Apôtre : « Pourquoi ? » | Apôtre en grand : E2-A3, E2-A4 | cut |  |
-| 01:20.01 |   69.63 |  | E2-A3 l'Apôtre : « Pourquoi ? » | Apôtre en grand : E2-A2, E2-A3, E2-A4 | cut |  |
+| 01:18.17 |   68.17 |  | E2-A3 l'Apôtre : « Pourquoi ? » | Apôtre en grand : E2-A3, E2-A4 | cut |  |
 | 01:22.04 |   71.72 | C'est par la foi qu'Abel | E2-07 (carte Hé 11:4) | clips/E2-07.mp4 @3.0 s ×1.0 | fade, or, matin |  |
 | 01:24.14 |   74.06 |  | E2-07 (carte Hé 11:4) (suite 1) | clips/E2-07.mp4 @5.34 s ×1.0 | fade, or, matin |  |
 | 01:26.24 |   76.40 | Abel est venu avec foi | E2-07 Abel prie | clips/E2-07.mp4 @5.5 s ×1.0 | cut, or, matin |  |
@@ -93,9 +95,9 @@ Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SU
 | 03:29.22 |  199.34 | Abraham se lève de bon matin | E2-22b Abraham à l'aube | clips/E2-22b.mp4 @0 s ×1.0 | flash, desert2 |  |
 | 03:31.14 |  201.08 | Ils marchent trois jours | E2-22 le départ avec l'âne | clips/E2-22.mp4 @2.0 s ×1.0 | fade, desert2 | pas-herbe |
 | 03:32.24 |  202.40 | Isaac porte le bois | E2-23 image : la marche, Isaac porte le bois | images/E2-23.jpg (animée) | fade, poussiere, desert2 | pas-herbe |
-| 03:36.20 |  206.28 | il pose une question | E2-24 Isaac interroge son père | clips/E2-24.mp4 @0 s ×1.0 | fade, desert2 |  |
-| 03:39.17 |  209.17 |  | E2-24 Isaac interroge son père (suite 1) | clips/E2-24.mp4 @2.893 s ×1.0 | fade, desert2 |  |
-| 03:42.14 |  212.07 |  | E2-24 Isaac interroge son père (suite 2) | clips/E2-24.mp4 @5.787 s ×1.0 | cut, desert2 |  |
+| 03:36.20 |  206.28 | il pose une question | E2-24 Isaac interroge son père | clips/E2-24.mp4 @1.3 s ×0.985 | fade, desert2 |  |
+| 03:39.17 |  209.17 |  | E2-24 Isaac interroge son père (suite 1) | clips/E2-24.mp4 @4.15 s ×0.985 | fade, desert2 |  |
+| 03:42.14 |  212.07 |  | E2-24 Isaac interroge son père (suite 2) | clips/E2-24.mp4 @7.0 s ×0.985 | cut, desert2 |  |
 | 03:45.11 |  214.96 | Abraham répond | E2-25 image : Abraham ému | images/E2-25.jpg (animée) | fade, poussiere, desert2 |  |
 | 03:47.29 |  217.56 | Dieu se pourvoira lui-même | E2-22b Abraham, regard vers le ciel | clips/E2-22b.mp4 @5.5 s ×1.0 | flash, desert2 |  |
 | 03:51.28 |  221.54 | Arrivé en haut | E2-26 image : en haut de la montagne (zoom lent vers Abraham) | images/E2-26.jpg (animée) | fade, poussiere, assombrit, desert2 | vent-doux |
@@ -107,11 +109,14 @@ Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SU
 | 04:05.11 |  234.98 | Abraham lève les yeux | E2-26b gros plan : Abraham lève les yeux | clips/E2-26b.mp4 @7.0 s ×1.0 | cut, rayon, desert2 |  |
 | 04:07.20 |  237.28 | un bélier retenu | E2-29 image : le bélier, cornes dans le buisson | images/E2-29.jpg (animée) | fade, poussiere, desert2 | agneau |
 | 04:10.22 |  240.34 | Le bélier meurt à la place | E2-30a image : le bélier sur l'autel, fumée | images/E2-30a.jpg (animée) | fade, or, fumee, desert2 | feu |
-| 04:14.18 |  244.20 | Retenez bien ce mot | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A2, E2-A3, E2-A4 | fade |  |
-| 04:18.05 |  247.77 |  | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A3, E2-A4 | cut |  |
+| 04:14.18 |  244.20 | Retenez bien ce mot | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A3, E2-A4 | fade |  |
+| 04:16.10 |  245.93 |  | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A3, E2-A4 | cut |  |
+| 04:17.04 |  246.73 |  | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A4 | cut |  |
+| 04:17.28 |  247.53 |  | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A4 | cut |  |
+| 04:18.23 |  248.37 |  | E2-A4 l'Apôtre : « à la place » | Apôtre en grand : E2-A4 | cut |  |
 | 04:21.22 |  251.34 | Dieu, ici, cherchait | E2-30c Abraham main sur le cœur | clips/E2-26b.mp4 @6.5 s ×1.0 | fade, crepuscule |  |
 | 04:24.06 |  253.81 |  | E2-30c Abraham main sur le cœur (suite 1) | clips/E2-26b.mp4 @7.383 s ×1.0 | fade, crepuscule |  |
-| 04:25.18 |  255.20 | Le sacrifice n'est pas l'acte | Apôtre en grand : « le sacrifice n'est pas l'acte » | Apôtre en grand : 02-parle-b, E2-A2b | fade |  |
+| 04:25.18 |  255.20 | Le sacrifice n'est pas l'acte | Apôtre en grand : « le sacrifice n'est pas l'acte » | Apôtre en grand : 02-parle-a | fade |  |
 | 04:29.04 |  258.74 | Le premier livre de Samuel | E2-30b prière de dos (carte 1 S 15:22) | clips/E2-30b.mp4 @0 s ×1.0 | fade, or, desert2 |  |
 | 04:31.19 |  261.22 |  | E2-30b prière de dos (carte 1 S 15:22) (suite 1) | clips/E2-30b.mp4 @2.48 s ×1.0 | fade, or, desert2 |  |
 | 04:34.03 |  263.70 |  | E2-30b prière de dos (carte 1 S 15:22) (suite 2) | clips/E2-30b.mp4 @4.96 s ×1.0 | cut, or, desert2 |  |
@@ -132,8 +137,8 @@ Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SU
 | 05:13.01 |  302.62 | une dernière plaie | E2-32 image serrée : la dernière plaie | images/E2-32.jpg (animée) | cut, eclairs, egypte | tonnerre |
 | 05:14.09 |  303.90 | Chaque famille d'Israël | E2-33 la famille et l'agneau | clips/E2-33.mp4 @0 s ×1.0 | fade, egypte | agneau |
 | 05:15.23 |  305.38 | un agneau sans défaut | E2-33 l'agneau sans défaut | clips/E2-33.mp4 @5.0 s ×1.0 | cut, egypte |  |
-| 05:17.20 |  307.28 | et mettre de son sang | E2-34 le sang sur les poteaux | clips/E2-34.mp4 @2.0 s ×1.0 | fade, rougedoux, nuitbleue |  |
-| 05:20.07 |  309.84 | et le linteau | E2-34 le linteau | clips/E2-34.mp4 @6.0 s ×1.0 | cut, rougedoux, nuitbleue |  |
+| 05:17.20 |  307.28 | et mettre de son sang | E2-34 le sang sur les poteaux | clips/E2-34.mp4 @4.5 s ×0.45 | fade, rougedoux, nuitbleue |  |
+| 05:20.07 |  309.84 | et le linteau | E2-34 le linteau | clips/E2-34.mp4 @5.65 s ×0.921 | cut, rougedoux, nuitbleue |  |
 | 05:22.04 |  311.74 | Ils mangent le repas debout | E2-35 le repas, prêts à partir | clips/E2-35.mp4 @0 s ×1.0 | fade, peau, egypte |  |
 | 05:25.05 |  314.78 | Cette nuit-là | E2-36 image : la rue la nuit, l'ombre passe | images/E2-36.jpg (animée) | fade, ombre, nuitbleue | vent-fort |
 | 05:27.27 |  317.50 | Mais Dieu avait dit | E2-36 image (carte Ex 12:13) | images/E2-36.jpg (animée) | cut, ombre, nuitbleue |  |
@@ -143,12 +148,16 @@ Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SU
 | 05:38.07 |  327.84 | C'était le sang sur la porte | E2-34 gros plan sur la porte | clips/E2-34.mp4 @7.0 s ×1.0 | flash, rougedoux, nuitbleue |  |
 | 05:40.02 |  329.68 | Et au matin | E2-37 le peuple sort d'Égypte | clips/E2-37.mp4 @0 s ×1.0 | fade, poussiere, egypte | foule |
 | 05:42.14 |  332.06 | libre | E2-37 libre | clips/E2-37.mp4 @6.0 s ×1.0 | cut, poussiere, egypte |  |
-| 05:44.11 |  333.98 | Attendons un peu | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A2, E2-A3, E2-A4 | fade |  |
-| 05:47.28 |  337.54 |  | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A2, E2-A3, E2-A4 | cut |  |
+| 05:44.11 |  333.98 | Attendons un peu | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A3, E2-A4 | fade |  |
+| 05:45.01 |  334.64 |  | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A3, E2-A4 | cut |  |
+| 05:45.23 |  335.38 |  | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A4 | cut |  |
+| 05:46.10 |  335.92 |  | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A4 | cut |  |
+| 05:48.27 |  338.51 |  | E2-A4 l'Apôtre : « Qu'est-ce que j'ai dit ? » | Apôtre en grand : E2-A4 | cut |  |
 | 05:51.15 |  341.10 | l'obéissance, la foi et la croyance | E2-37b la porte à l'aube | clips/E2-37b.mp4 @0 s ×1.0 | fade, rougedoux, or, dore |  |
 | 05:53.24 |  343.40 |  | E2-37b la porte à l'aube (suite 1) | clips/E2-37b.mp4 @2.3 s ×1.0 | fade, rougedoux, or, dore |  |
 | 05:56.03 |  345.70 | le pardon éternel | E2-37c la croix dans la lumière | clips/E2-37c.mp4 @0 s ×1.0 | flash, or, dore | magie-lumiere |
-| 05:59.04 |  348.72 | Alors, bien-aimés, qu'avons-nous vu | E2-A3 l'Apôtre : « qu'avons-nous vu ? » | Apôtre en grand : E2-A2, E2-A3, E2-A4 | fade |  |
+| 05:59.04 |  348.72 | Alors, bien-aimés, qu'avons-nous vu | E2-A3 l'Apôtre : « qu'avons-nous vu ? » | Apôtre en grand : E2-A3, E2-A4 | fade |  |
+| 06:01.21 |  351.29 |  | E2-A3 l'Apôtre : « qu'avons-nous vu ? » | Apôtre en grand : E2-A3, E2-A4 | cut |  |
 | 06:02.10 |  351.92 | Abel et son agneau | E2-38 panneau 1 : Abel et son agneau | clips/E2-38.mp4 @0 s ×1.0 | fade, dore | whoosh |
 | 06:04.01 |  353.62 | Noé et son autel | E2-38 panneau 2 : Noé et son autel | clips/E2-38.mp4 @1.5 s ×1.0 | cut, dore |  |
 | 06:05.22 |  355.34 | Abraham et le bélier | E2-38 panneau 3 : Abraham et le bélier | clips/E2-38.mp4 @3.0 s ×1.0 | cut, dore |  |
@@ -162,16 +171,18 @@ Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SU
 | 06:28.26 |  378.48 | Ils montraient du doigt | E2-37c la croix | clips/E2-37c.mp4 @5.0 s ×1.0 | flash, or, dore |  |
 | 06:31.04 |  380.72 | Un jour, Dieu se pourvoirait | E2-39 l'agneau de Dieu | clips/E2-39.mp4 @5.0 s ×1.0 | flash, or, dore | agneau |
 | 06:35.01 |  384.62 | Dans le prochain épisode | E2-A1 l'Apôtre en grand (prochain épisode) | Apôtre en grand : E2-A1 | fade |  |
-| 06:37.24 |  387.40 |  | E2-A1 l'Apôtre en grand (prochain épisode) | Apôtre en grand : E2-A1 | cut |  |
-| 06:40.17 |  390.18 |  | E2-A1 l'Apôtre en grand (prochain épisode) | Apôtre en grand : E2-A1 | cut |  |
-| 06:43.11 |  392.96 | Si vous avez des questions | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-b, 02-silence, E2-A2b | fade |  |
-| 06:46.29 |  396.55 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a, 02-silence, E2-A2b | cut |  |
-| 06:50.16 |  400.15 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a, 02-parle-b, 02-silence | cut |  |
-| 06:54.04 |  403.74 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-b | cut |  |
-| 06:57.22 |  407.33 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-b, E2-A2b | cut |  |
-| 07:01.10 |  410.93 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a, 02-silence, E2-A2b | cut |  |
+| 06:39.01 |  388.62 |  | E2-A1 l'Apôtre en grand (prochain épisode) | Apôtre en grand : E2-A1 | cut |  |
+| 06:40.21 |  390.31 |  | E2-A1 l'Apôtre en grand (prochain épisode) | Apôtre en grand : E2-A1 | cut |  |
+| 06:42.19 |  392.24 |  | E2-A1 l'Apôtre en grand (prochain épisode) | Apôtre en grand : E2-A1 | cut |  |
+| 06:43.11 |  392.96 | Si vous avez des questions | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a | fade |  |
+| 06:46.29 |  396.55 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a | cut |  |
+| 06:50.16 |  400.15 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a | cut |  |
+| 06:54.04 |  403.74 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a | cut |  |
+| 06:57.22 |  407.33 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a | cut |  |
+| 07:01.10 |  410.93 |  | Apôtre au pupitre + carte contacts | Apôtre en grand : 02-parle-a, 02-silence | cut |  |
 | 07:04.28 |  414.52 | Merci d'avoir regardé | E2-A5 (E2-01) l'Apôtre devant l'église, main sur le cœur | Apôtre en grand : E2-01 | fade |  |
-| 07:08.15 |  418.10 |  | E2-A5 (E2-01) l'Apôtre devant l'église, main sur le cœur | Apôtre en grand : E2-01 | cut |  |
+| 07:08.01 |  417.62 |  | E2-A5 (E2-01) l'Apôtre devant l'église, main sur le cœur | Apôtre en grand : E2-01 | cut |  |
+| 07:09.14 |  419.07 |  | E2-A5 (E2-01) l'Apôtre devant l'église, main sur le cœur | Apôtre en grand : E2-01 | cut |  |
 
 ## Titres
 

@@ -5,7 +5,7 @@ def mmssf(x): return f"{int(x // 60):02d}:{int(x % 60):02d}.{int(round((x % 1) *
 with open("feuille-de-montage.md", "w") as f:
     f.write("# Feuille de montage — épisode 2 « Le sang des sacrifices »\n\n")
     f.write(f"Temps de la vidéo en mm:ss.images (30 i/s). La voix commence à {V0:.2f} s dans la vidéo : temps vidéo = temps voix + {V0:.2f} s.\n")
-    f.write("Chaque plan commence sur le premier mot de sa phrase (horodatage par mot faster-whisper large-v3) ; les transitions démarrent 3 images avant le mot.\n")
+    f.write("Chaque plan commence sur le premier mot de sa phrase (horodatage par mot faster-whisper large-v3) ; les transitions démarrent 3 images avant le mot. « fade » = passage par le sombre et « flash » = passage par la lumière, en 8 ou 10 images, sans jamais superposer deux images.\n")
     f.write("Ouverture MIDIGRAD 00:00–00:05 ; accroche 00:05–00:10 ; fermeture : « À SUIVRE » puis MIDIGRAD + « PRODUIT PAR GENESIS STUDIO ».\n\n")
     f.write("| Temps vidéo | Temps voix | Phrase (mot déclencheur) | Plan | Source | Effet | Son |\n|---|---|---|---|---|---|---|\n")
     for p in tl["pieces"]:

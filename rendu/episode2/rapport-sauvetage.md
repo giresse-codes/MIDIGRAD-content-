@@ -17,7 +17,7 @@ Plan non livré : **E2-A5** → remplacé par la fin de E2-01 (l'Apôtre devant 
 
 | Plan | Défaut vu | Solution | Fenêtre / source utilisée |
 |---|---|---|---|
-| E2-01 | — (salut de la main) | Apôtre en grand pour l'ouverture et la fermeture (bouche qui bouge seulement quand la voix parle) | parole 1–6 s ; silence 0–0,8 s et 8,5–10 s ; main sur le cœur 6–8,4 s |
+| E2-01 | Bible qui se dédouble vers 1,05–1,30 s ; mains en double vues par Giresse au début (fondus de 3 images entre deux postures différentes) | Bible : fenêtre qui commence après 1,35 s. Mains en double : raccords refaits (voir « Corrections après la revue de Giresse ») | parole 1,35–6 s ; silence 0–0,95 s et 8,5–10 s ; main sur le cœur 6–8,4 s |
 | E2-02 | — | Flash-back : sépia + cadre « souvenir » (filet doré, mention SOUVENIR · ÉPISODE 1) | 0–10 s |
 | E2-03, E2-A1, E2-A2, E2-A2b, E2-A3, E2-A4 | Lecture de la Bible bouche fermée au début de E2-A2, E2-A2b, E2-A4 | Fenêtres « bouche qui bouge » réservées aux moments où la voix parle ; fenêtres « bouche fermée » réservées aux pauses > 0,35 s ; décor constant dans un même passage (pupitre bleu, pupitre aux vitraux, nef, extérieur) | voir `build.py`, table DECOR |
 | E2-04 | — | Clip tel quel, étalonnage matin doré | 0–10 s |
@@ -33,7 +33,8 @@ Plan non livré : **E2-A5** → remplacé par la fin de E2-01 (l'Apôtre devant 
 | E2-16 | Éclairs qui sautent à 7,58 et 8,21 s | Fenêtre ; secousse de l'image et tonnerre (à la place de « porte-lourde », absent de la banque) sur l'impact de la porte | 5,0–8,5 s |
 | E2-17 | — | Pluie et éclairs ajoutés, étalonnage bleu-gris | 0–10 s |
 | E2-18, E2-19, E2-20 | — | Lumière claire ; fumée qui monte sur l'autel de Noé ; arc-en-ciel | 0–10 s |
-| E2-21, E2-22, E2-22b, E2-24 | — | Clips tels quels, désert chaud et doré | 0–10 s |
+| E2-21, E2-22, E2-22b | — | Clips tels quels, désert chaud et doré | 0–10 s |
+| E2-24 | Main d'Abraham qui apparaît sans bras entre 0,5 et 1 s | Fenêtre qui commence après la main (bras visible), ralenti ×0,985 pour garder la durée | 1,3–9,85 s |
 | E2-23 | Plan refusé par Veo (Isaac porte le bois) | IMAGE animée : zoom lent, pseudo-parallaxe 2,5D (le premier plan glisse plus que le fond), poussière dorée, respiration de la lumière | image |
 | E2-25 | Image seulement | IMAGE animée (Abraham ému) | image |
 | E2-26 | Plan refusé par Veo (Isaac sur l'autel) | IMAGE animée : zoom très lent vers Abraham, parallaxe légère ; alternance avec le clip E2-26b | image |
@@ -46,12 +47,26 @@ Plan non livré : **E2-A5** → remplacé par la fin de E2-01 (l'Apôtre devant 
 | E2-31 | Fouet levé vers 4,2–5,5 s | Deux fenêtres qui évitent le fouet | 0–4,2 s ; 5,5–10 s |
 | E2-32 | Clip : Pharaon en rendu 3D et peau claire, trop éloigné du style ; le filtre « dessin » ne suffisait pas | **Clip écarté** ; IMAGE E2-32 animée (plan large, puis plan serré avec éclairs sur « une dernière plaie ») | image |
 | E2-33 | — | Clip tel quel | 0–10 s |
-| E2-34 | — | Clip ; rouge de la porte légèrement désaturé (pas de flou) ; gros plan sur la porte (recadrage ×1,6) pour « C'était le sang sur la porte » | 0–10 s |
+| E2-34 | Le père a trois mains (vu par Giresse dans l'accroche) | Cadre resserré en haut [200,0,800,450] (×1,6) : la troisième main sort du cadre ; fenêtre 4,5–7,4 s ; rouge de la porte légèrement désaturé (pas de flou) ; gros plan sur la porte pour « C'était le sang sur la porte » | 4,5–7,4 s (accroche et récit) ; gros plan 7–10 s |
 | E2-35 | Peaux un peu claires | Correction de la peau (masque de peau) | 0–10 s |
 | E2-36 | Image seulement | IMAGE animée, nuit bleue, ombre douce qui traverse la rue (la mort passe, rien n'est montré) | image |
 | E2-37, E2-37b, E2-37c | — | Clips tels quels, lumière dorée | 0–10 s |
 | E2-38 | Explosion dorée vers 7,2 s | Triptyque : le panneau nommé reste éclairé, les autres s'assombrissent (recadrage ≤ ×1,6) ; l'explosion dorée sert de « lumière qui monte » sur « une vie est donnée » ; version floutée pour « devaient être recommencés » | 0–7 s ; 5,6–9,6 s |
 | E2-39 | — | Clip tel quel | 0–10 s |
+
+## Corrections après la revue de Giresse (mains en double)
+
+Giresse a vu plusieurs mains au début (l'Apôtre devant l'église) et un père à trois mains dans l'accroche (E2-34). On n'a pas recommencé la vidéo : seuls les plans en cause ont été refaits, puis tout a été recontrôlé image par image.
+
+1. **Cause des mains en double chez l'Apôtre** : quand on passait d'un morceau de clip à un autre, un fondu de 3 images mélangeait deux postures différentes, donc deux mains se voyaient en même temps. Les 73 raccords concernés ont été refaits (`outils/episode2/bigfix.py`) :
+   - à chaque raccord, on choisit dans le clip l'image dont la posture est la plus proche de l'image qui sort. Si l'écart est assez faible, un fondu de 3 images est invisible (25 raccords) ;
+   - sinon, coupe franche sans fondu et avec changement de cadrage (18 raccords), donc jamais deux postures l'une sur l'autre ;
+   - respirations de moins de 0,6 s : même geste qui continue, ralenti ×0,45, au lieu d'un changement de prise ;
+   - silence de moins de 0,5 s au début ou à la fin d'un passage : image figée de la prise voisine, bouche fermée.
+2. **Fondus entre deux plans** : l'ancien fondu enchaîné de 8 images superposait deux images (deux Apôtres l'un sur l'autre à 00:34, l'Apôtre sur Abel à 00:10). Tous les fondus passent maintenant par le sombre, et les « flash » par la lumière : l'image qui sort s'efface, puis la suivante apparaît, jamais les deux ensemble. Le départ de chaque transition ne change pas (au plus 3 images avant son mot).
+3. **E2-34** : la troisième main du père est sortie du cadre (cadre resserré en haut).
+4. **E2-24** : la main qui apparaissait sans bras (0,5–1 s) est hors fenêtre.
+5. **Contrôle** : 219 images de tous les plans du récit, plus une image avant et une pendant chacun des 57 raccords de l'Apôtre. Aucune main, aucun visage ni aucune Bible en double. Les autres erreurs déjà évitées restent hors fenêtre (voir le tableau).
 
 ## Images animées utilisées (secours ou plans livrés seulement en image)
 
