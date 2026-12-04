@@ -45,7 +45,7 @@ def merged(gap):
         if out and s_ - out[-1][1] < gap: out[-1][1] = e_
         else: out.append([s_, e_])
     return out
-SP_MED = merged(0.351)   # médaillon : pause <= 0,35 s, la bouche continue
+SP_MED = merged(0.35)    # médaillon : pause < 0,35 s, la bouche continue
 SP_BIG = merged(0.6)     # Apôtre en grand : respiration < 0,6 s = même geste ralenti x0,45
 def voice_talk(tv, big=False):
     return any(s - 0.02 <= tv <= e + 0.02 for s, e in (SP_BIG if big else SP_MED))

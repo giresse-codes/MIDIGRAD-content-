@@ -32,10 +32,9 @@ Temps vidéo = temps voix + 10.40 s (ouverture 5 s + accroche 5 s + 0,4 s). Le c
 
 ## Bouche de l'Apôtre
 
-Images contrôlées : 12639. La piste de l'Apôtre (clips en grand + médaillon) est comparée image par image à la détection de voix (pause > 0,35 s → bouche fermée). Plus long désaccord continu : 1 image(s) ; images en désaccord au-delà de 3 images : 0.
+Images contrôlées : 12639. La piste de l'Apôtre (clips en grand + médaillon) est comparée image par image à la détection de voix (médaillon : pause > 0,35 s → bouche fermée ; Apôtre en grand : respiration < 0,6 s → même geste ralenti ×0,45, pause ≥ 0,6 s → bouche fermée). Plus long désaccord continu : 1 image(s) ; images en désaccord au-delà de 3 images : 0.
 
 ---
-
 
 Fichier contrôlé : `episode2-tiktok.mp4`
 
@@ -69,7 +68,7 @@ Temps vidéo = temps voix + 10.40 s (ouverture 5 s + accroche 5 s + 0,4 s). Le c
 
 ## Bouche de l'Apôtre
 
-Images contrôlées : 12639. La piste de l'Apôtre (clips en grand + médaillon) est comparée image par image à la détection de voix (pause > 0,35 s → bouche fermée). Plus long désaccord continu : 1 image(s) ; images en désaccord au-delà de 3 images : 0.
+Images contrôlées : 12639. La piste de l'Apôtre (clips en grand + médaillon) est comparée image par image à la détection de voix (médaillon : pause > 0,35 s → bouche fermée ; Apôtre en grand : respiration < 0,6 s → même geste ralenti ×0,45, pause ≥ 0,6 s → bouche fermée). Plus long désaccord continu : 1 image(s) ; images en désaccord au-delà de 3 images : 0.
 
 ## Sous-titres, titres, cartes, bruitages
 
