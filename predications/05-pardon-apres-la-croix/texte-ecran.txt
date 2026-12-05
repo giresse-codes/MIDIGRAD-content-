@@ -1,0 +1,57 @@
+# « Faut-il encore demander pardon après la croix ? » — Réponse de l'apôtre Paris Talla (voix à 1,1x)
+# st = sous-titres ; verset / rappel / grand / question / final = blocs (voir outils/reponse_construire.py)
+st :: Paris@ouverture Talla, serviteur de Jésus-Christ, à toi, frère bien-aimé, que la grâce et la paix te soient données de la part de Jésus-Christ, notre Seigneur.
+st :: J'ai lu ton message avec attention, et je vois que ton cœur cherche la vérité.
+st :: Avant de te répondre, je veux reprendre ta question, pour que tous ceux qui écouteront comprennent bien de quoi nous parlons.
+st :: Tu dis qu'il faut faire une distinction importante. Pour toi, le sacrifice de Jésus a payé le prix de nos péchés et nous a ouvert la voie du pardon,
+st :: mais cela ne voudrait pas dire que nous ne devons plus demander pardon à Dieu quand nous faisons le mal.
+st :: Pour appuyer cela, tu cites trois@trois passages.
+rappel=LUC 1:77 :: ~Luc@luc ~chapitre ~un ~verset ~soixante-dix-sept ~qui ~parle ~de « La connaissance du salut par le pardon de leurs péchés. »
+rappel=1 JEAN 1:9 :: ~Première@jean ~épître ~de ~Jean ~chapitre ~un ~verset ~neuf « Si nous confessons nos péchés, il est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité. »
+rappel=MATTHIEU 6:12 :: ~Et@matthieu ~Matthieu ~chapitre ~six ~verset ~douze ~où ~le ~Seigneur ~nous ~enseigne ~à ~prier « Pardonne-nous nos offenses. »
+st :: Tu en conclus que demander pardon après avoir mal agi ne nie pas le sacrifice de Jésus.
+st :: Selon toi, c'est reconnaître sa faute, accueillir la grâce et montrer qu'on veut changer.
+st :: Tu ajoutes que le vrai danger serait de banaliser le péché sous prétexte que Jésus a déjà payé, car la grâce n'est pas une permission de pécher.
+st :: Ta question est donc celle-ci :
+question :: Après@question la croix, le croyant doit-il encore demander o:pardon ? ~à ~Dieu ~pour ~ses ~péchés
+st :: C'est@racine une bonne question, et elle mérite qu'on revienne à la racine.
+st :: Écoute d'abord : d'où vient notre condamnation ?
+verset=ROMAINS 5:12 :: C'est@adam pourquoi, comme par un seul homme le péché est entré dans le monde, et par le péché la mort, et qu'ainsi la mort s'est étendue sur tous les hommes… ~Romains ~chapitre ~cinq ~verset ~douze
+st :: L'homme n'est pas condamné d'abord pour ce qu'il fait,
+grand :: Il est t:condamné pour ce qu'il est : / un o:fils o:d'Adam.
+verset=ROMAINS 3:10 :: Il n'y a point de juste, pas même un seul. ~Romains ~chapitre ~trois ~verset ~dix
+st :: Comment demanderais-tu pardon pour une nature que tu n'as pas choisie ?
+st :: Et@loi la loi ? Elle n'a pas été donnée pour te rendre juste, mais pour te montrer que tu ne l'es pas.
+verset=ROMAINS 3:20 :: C'est par la loi que vient la connaissance du péché. ~Romains ~chapitre ~trois ~verset ~vingt
+verset=ROMAINS 7:7 :: Je n'aurais pas connu la convoitise, si la loi n'eût dit : Tu ne convoiteras point. ~Romains ~chapitre ~sept ~verset ~sept
+verset=ROMAINS 5:20 :: La loi est venue pour que l'offense abondât. ~Romains ~chapitre ~cinq ~verset ~vingt
+verset=JACQUES 2:10 :: ~Jacques@jacques ~dit ~d'ailleurs ~que Celui qui faillit sur un seul point devient coupable de tous. ~Jacques ~chapitre ~deux ~verset ~dix
+st :: L'apôtre@paul Paul lui-même a crié :
+verset=ROMAINS 7:18 :: Je sais que ce qui est bon n'habite pas en moi, c'est-à-dire dans ma chair. ~Romains ~chapitre ~sept ~verset ~dix-huit
+verset=ROMAINS 7:24-25 :: Misérable@miserable que je suis ! Qui me délivrera du corps de cette mort ? // Grâces@graces soient rendues à Dieu par Jésus-Christ notre Seigneur ! ~Romains ~chapitre ~sept ~versets ~vingt-quatre ~vingt-cinq
+verset=ROMAINS 11:32 :: Dieu@renferme a renfermé tous les hommes dans la désobéissance, pour faire miséricorde à tous. ~Romains ~chapitre ~onze ~verset ~trente-deux
+st :: Mais@bonne voici la bonne nouvelle.
+verset=ROMAINS 5:19 :: Comme par la désobéissance d'un seul homme beaucoup ont été rendus pécheurs, de même par l'obéissance d'un seul beaucoup seront rendus justes. ~Romains ~chapitre ~cinq ~verset ~dix-neuf
+verset=2 CORINTHIENS 5:21 :: Celui@cor qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu. ~Deuxième ~épître ~aux ~Corinthiens ~chapitre ~cinq ~verset ~vingt-et-un
+grand :: Ta@justice justice n'est pas / la tienne. / C'est celle / du o:Christ.
+grand :: La@dette dette est / s:payée.@payee
+verset=HÉBREUX 10:14|HÉBREUX 10:18 :: Par@hebreux une seule offrande, il a amené à la perfection pour toujours ceux qui sont sanctifiés. // Et, là où il y a pardon des péchés, une offrande pour le péché n'est plus nécessaire. ~Hébreux ~chapitre ~dix ~versets ~quatorze ~et ~dix-huit
+st :: Retourner@boutique sans cesse supplier, c'est comme aller à la boutique@laboutique réclamer un délai pour une dette déjà réglée.@reglee
+st :: Ce n'est pas de l'humilité. C'est de l'incrédulité,@incredulite comme si la croix n'avait pas suffi.
+verset=ROMAINS 4:8 :: Heureux@heureux l'homme à qui le Seigneur n'impute pas son péché ! ~Romains ~chapitre ~quatre ~verset ~huit
+st :: Regarde@regarde aussi les versets que tu as cités. Luc parle de la connaissance du salut par le pardon.
+grand :: Le@recoit pardon se o:reçoit / et se connaît, / il ne se mendie / pas.
+st :: Quand Jean dit : « Si nous confessons nos péchés »,
+grand :: Confesser,@confesser / c'est o:reconnaître.
+st :: Ce@supplier n'est pas supplier : « Seigneur, pardonne-moi encore. » C'est dire : « Seigneur, je reconnais qu'il n'y a rien de bon dans ma chair. Je suis menteur, je suis voleur. Mais Christ est ma justice. »
+st :: Alors,@reste que reste-t-il ? La repentance et la foi.
+st :: La repentance, c'est reconnaître sa nature devant Dieu. La foi, c'est croire que Christ est mort pour nous justifier.
+verset=ROMAINS 10:9 :: Si@rom109 tu confesses de ta bouche le Seigneur Jésus, et si tu crois dans ton cœur que Dieu l'a ressuscité des morts, tu seras sauvé. ~Romains ~chapitre ~dix ~verset ~neuf
+st :: Tu@raison as raison sur un point : la grâce n'est pas une permission de pécher.
+st :: Mais elle ne se gagne pas non plus par nos supplications. La chair restera faible.
+verset=COLOSSIENS 3:3-4 :: Mais@col votre vie est cachée avec Christ en Dieu. Quand Christ, votre vie, paraîtra, alors vous paraîtrez aussi avec lui dans la gloire. ~Colossiens ~chapitre ~trois ~versets ~trois ~et ~quatre
+st :: Garde@coeur donc ton cœur ouvert. Partage-le. Nourris-toi de la Parole.
+grand :: Car un cœur / o:découvert est / un cœur o:protégé.
+final=ROMAINS 8:1 :: Il@final n'y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ. ~Romains ~chapitre ~huit ~verset ~un
+st :: Que@benediction la grâce de notre Seigneur Jésus-Christ soit avec ton esprit.
+grand :: o:Amen.@amen

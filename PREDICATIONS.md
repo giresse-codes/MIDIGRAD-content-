@@ -81,3 +81,4 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 | 02 | On va tous aller en enfer ? | Romains 3:19, 3:20, 3:23, 3:24, 3:10-12 ; Romains 10:9 ; Actes 16:31 |
 | 03 | La facture (méditation) | 2 Corinthiens 5:19 ; Romains 5:19-20 ; Romains 6:1 |
 | 04 | Tetelestai (méditation) | Jean 3:36 ; Matthieu 23:27 ; Nombres 21:8-9 ; Éphésiens 2:8-9 |
+| 05 | Faut-il encore demander pardon après la croix ? (réponse de l'apôtre, branche `reponse-pardon-apres-la-croix`) | Luc 1:77 ; 1 Jean 1:9 ; Matthieu 6:12 ; Romains 5:12, 3:10, 3:20, 7:7, 5:20, 7:18, 7:24-25, 11:32, 5:19, 4:8, 10:9, 8:1 ; Jacques 2:10 ; 2 Corinthiens 5:21 ; Hébreux 10:14, 18 ; Colossiens 3:3-4 |
