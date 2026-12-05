@@ -6,7 +6,7 @@ import {K, Ton, ton} from './theme';
 export type MotV = {t: string; s: number; e: number; c?: Ton};
 /** ligne = liste d'indices de mots */
 export type Bloc = {
-  type: 'verset' | 'grand' | 'question' | 'rappel' | 'final';
+  type: 'verset' | 'grand' | 'question' | 'rappel' | 'final' | 'colonnes';
   ref?: string;
   refs?: string[] | null;
   start: number;

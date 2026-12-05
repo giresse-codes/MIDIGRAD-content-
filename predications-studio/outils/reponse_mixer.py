@@ -5,7 +5,7 @@ import json, re, subprocess, sys, os
 voix, dj, sortie = sys.argv[1:4]
 SONS = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../sons"))
 fin_voix = json.load(open(dj))["finVoix"]
-FIN = fin_voix + 1.0; DUREE = FIN + 6.0  # mêmes valeurs que ReponsePardon.tsx / CarteFin.tsx
+FIN = fin_voix + 1.0; DUREE = FIN + 8.0 - 0.15  # mêmes valeurs que ReponsePardon.tsx / CarteFin.tsx
 def mesure(src, extra=""):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", src, "-af", (extra + "," if extra else "") + "loudnorm=I=-14:TP=-1:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
     return json.loads(re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr, re.S).group(0))

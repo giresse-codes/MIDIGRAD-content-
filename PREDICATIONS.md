@@ -82,3 +82,36 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 | 03 | La facture (méditation) | 2 Corinthiens 5:19 ; Romains 5:19-20 ; Romains 6:1 |
 | 04 | Tetelestai (méditation) | Jean 3:36 ; Matthieu 23:27 ; Nombres 21:8-9 ; Éphésiens 2:8-9 |
 | 05 | Faut-il encore demander pardon après la croix ? (réponse de l'apôtre, branche `reponse-pardon-apres-la-croix`) | Luc 1:77 ; 1 Jean 1:9 ; Matthieu 6:12 ; Romains 5:12, 3:10, 3:20, 7:7, 5:20, 7:18, 7:24-25, 11:32, 5:19, 4:8, 10:9, 8:1 ; Jacques 2:10 ; 2 Corinthiens 5:21 ; Hébreux 10:14, 18 ; Colossiens 3:3-4 |
+
+## Vidéos courtes (prédications, méditations, réponses)
+
+Règles reprises de la série « Le pardon divin » (branches `serie-pardon-divin-episode-1` / `-2`, `PROMPT-EPISODE-1.md`, `PROMPT-EPISODE-2.md`, `STYLE.md`) et appliquées à **toutes** les vidéos courtes. En cas de conflit avec les sections plus haut, cette section a raison.
+
+### Logos
+- **MIDIGRAD** (`logos/logo-midigrad-detoure.png`) : **seulement à la fin**, sur la carte de fin. Différence avec les épisodes : **pas d'ouverture MIDIGRAD au début** des vidéos courtes.
+- **Genesis Studio** : uniquement en bas de la carte de fin (`logos/logo-genesis-studio-blanc.png`, opacité 70 %, + « PRODUIT PAR GENESIS STUDIO »). **Aucun filigrane, nulle part ailleurs.**
+
+### Carte de fin (au moins 6 s, assez longue pour lire les numéros ; puis fondu au noir)
+Même présentation que la fermeture des épisodes du Pardon divin, réunie avec la carte contacts :
+1. logo MIDIGRAD (détouré, révélé en lumière dorée) ;
+2. « EUD — CONSISTOIRE MIDIGRAD » ;
+3. numéro de MIDIGRAD : **WhatsApp +237 676 547 719** (numéro des cartes de fin MIDIGRAD des méditations précédentes) ;
+4. bloc contacts des épisodes : « POUR PRIER AVEC NOUS OU POSER VOS QUESTIONS », « PASTEUR YANNICK · PASTEUR EMMANUEL », « WHATSAPP : +237 6 71 30 80 90 », « APPEL : +237 678 847 999 » ;
+5. en bas, petit et sobre : logo Genesis Studio blanc (70 %) + « PRODUIT PAR GENESIS STUDIO ».
+Pas de « ABONNE-TOI ». Si un numéro n'est pas connu, s'arrêter et le demander (ne jamais inventer).
+
+### Voix
+- Une seule voix, la même du début à la fin, non retouchée (pas d'égalisation) ; final −14 LUFS, crête −1 dBTP.
+- Accélération demandée (ex. 1,1x) : **uniquement** `atempo` de ffmpeg (étirement temporel, même hauteur, même timbre) ; jamais `asetrate` ni changement de fréquence d'échantillonnage pour accélérer. Contrôler la hauteur (F0 médiane identique avant / après) et la durée (rapport exact).
+- **Transcrire l'audio final (accéléré)**, jamais l'original, puis recaler tout le texte d'écran dessus.
+
+### Synchronisation et texte
+- Transcription par mot (faster-whisper), corrigée avec le texte original (noms propres : Paris Talla, MIDIGRAD, Adam, Ève, Éden, Jacques, Colossiens, Corinthiens, Hébreux…), puis alignement forcé mot à mot ; chaque mot, carte et animation tombe sur sa parole (±3 images).
+- Sous-titres : 2 lignes maximum, ce qui est dit, sans faute ; ils apparaissent avec le premier mot et disparaissent après le dernier.
+- Cartes de versets : référence exacte du verset lu ; texte = ce que lit la voix (Louis Segond 1910 quand la lecture est littérale).
+
+### Son
+- Musique douce `sons/musique.mp3` (piano) en boucle, environ −24 dB sous la voix, fondus d'entrée et de sortie ; bruitages seulement depuis `sons/` (jamais fabriqués).
+
+### Vérifications avant livraison
+Captures au début, sur chaque carte et à la fin : pas de texte coupé, pas de faute, pas de chevauchement, aucune image figée plus de 4 s, vitesse et timbre vérifiés, carte de fin complète (logo, EUD, numéros exacts, Genesis Studio en bas).

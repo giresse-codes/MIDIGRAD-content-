@@ -1,4 +1,4 @@
-# « Faut-il encore demander pardon après la croix ? » — Réponse de l'apôtre Paris Talla (voix à 1,1x)
+# « Faut-il encore demander pardon après la croix ? » — Réponse de l'apôtre Paris Talla — v2 (nouvelle voix, à 1,1x)
 # st = sous-titres ; verset / rappel / grand / question / final = blocs (voir outils/reponse_construire.py)
 st :: Paris@ouverture Talla, serviteur de Jésus-Christ, à toi, frère bien-aimé, que la grâce et la paix te soient données de la part de Jésus-Christ, notre Seigneur.
 st :: J'ai lu ton message avec attention, et je vois que ton cœur cherche la vérité.
@@ -15,7 +15,12 @@ st :: Tu ajoutes que le vrai danger serait de banaliser le péché sous prétext
 st :: Ta question est donc celle-ci :
 question :: Après@question la croix, le croyant doit-il encore demander o:pardon ? ~à ~Dieu ~pour ~ses ~péchés
 st :: C'est@racine une bonne question, et elle mérite qu'on revienne à la racine.
-st :: Écoute d'abord : d'où vient notre condamnation ?
+question :: Qu'est-ce@q1 que / tu as fait / pour devenir / t:pécheur ?
+question :: Est-ce@q2 que / Jésus-Christ est mort / sur la o:croix / pour tes péchés ?
+question :: ~Si@q3 ~Christ ~est ~mort ~sur ~la ~croix ~pour ~tes ~péchés, Quel est le péché / que tu avais fait / pour que Christ / meure pour cela ?
+grand :: ~En@reponse ~vérité, ~la ~mort ~de ~Christ ~sur +La o:croix +: / ~était ~non ~seulement la réponse / à la désobéissance / d'Adam et Ève. ~au ~jardin ~d'Éden,
+st :: mais aussi le pardon et le salut de tous ceux qui vont découler d'Adam et Ève.
+st :: Écoute@ecoute d'abord : d'où vient notre condamnation ?
 verset=ROMAINS 5:12 :: C'est@adam pourquoi, comme par un seul homme le péché est entré dans le monde, et par le péché la mort, et qu'ainsi la mort s'est étendue sur tous les hommes… ~Romains ~chapitre ~cinq ~verset ~douze
 st :: L'homme n'est pas condamné d'abord pour ce qu'il fait,
 grand :: Il est t:condamné pour ce qu'il est : / un o:fils o:d'Adam.
@@ -32,6 +37,13 @@ verset=ROMAINS 7:24-25 :: Misérable@miserable que je suis ! Qui me délivrera d
 verset=ROMAINS 11:32 :: Dieu@renferme a renfermé tous les hommes dans la désobéissance, pour faire miséricorde à tous. ~Romains ~chapitre ~onze ~verset ~trente-deux
 st :: Mais@bonne voici la bonne nouvelle.
 verset=ROMAINS 5:19 :: Comme par la désobéissance d'un seul homme beaucoup ont été rendus pécheurs, de même par l'obéissance d'un seul beaucoup seront rendus justes. ~Romains ~chapitre ~cinq ~verset ~dix-neuf
+colonnes :: ~Comme@colonnes Adam a t:péché, / +→ / nous avons été / t:condamnés, // ~et ~comme@christ Christ a o:obéi, / +→ / plusieurs ont été / s:justifiés.
+st :: Or@or c'est le péché d'Adam qui nous a condamnés, et c'est l'obéissance de Christ qui nous a justifiés.
+grand :: Nous@rien n'avons / rien fait / pour t:pécher.
+st :: Mais nous sommes nés d'Adam. C'est par là que vient la manifestation du péché sur toute l'humanité.
+st :: Maintenant,@obei Jésus-Christ est venu, et il a obéi. Et encore ici, nous n'avons rien fait pour être pardonnés de nos péchés.
+grand :: ~C'est@nes ~juste ~que ~nous ~naissons +Nés de nouveau / en o:Jésus-Christ, / ~Et ~c'est ~parce ~que ~nous ~sommes ~nés ~en ~Jésus-Christ ~que nous sommes / s:justifiés.
+st :: Ce n'est pas parce que nous demandons pardon.
 verset=2 CORINTHIENS 5:21 :: Celui@cor qui n'a point connu le péché, il l'a fait devenir péché pour nous, afin que nous devenions en lui justice de Dieu. ~Deuxième ~épître ~aux ~Corinthiens ~chapitre ~cinq ~verset ~vingt-et-un
 grand :: Ta@justice justice n'est pas / la tienne. / C'est celle / du o:Christ.
 grand :: La@dette dette est / s:payée.@payee

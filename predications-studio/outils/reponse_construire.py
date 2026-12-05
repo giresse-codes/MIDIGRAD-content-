@@ -14,8 +14,8 @@ import numpy as np, torch, torchaudio.functional as F
 from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 
 voix, texte, sortie_mots, sortie = sys.argv[1:5]
-MAX = {"st": 32, "verset": 30, "rappel": 30, "grand": 21, "question": 21, "final": 22}
-LIGNES_PAGE = {"verset": 6, "rappel": 6, "grand": 5, "question": 6, "final": 6}
+MAX = {"st": 32, "verset": 30, "rappel": 30, "grand": 21, "question": 21, "final": 22, "colonnes": 18}
+LIGNES_PAGE = {"verset": 6, "rappel": 6, "grand": 5, "question": 6, "final": 6, "colonnes": 6}
 
 blocs, jetons = [], []
 for l in open(texte, encoding="utf-8"):
@@ -28,14 +28,14 @@ for l in open(texte, encoding="utf-8"):
     fus = []
     for k, tok in enumerate(brut):
         if fus and fus[-1] == "«": fus[-1] = "«\u00a0" + tok; continue
-        if tok not in ("/", "//", "«") and not re.search(r"\w", tok) and fus and fus[-1] not in ("/", "//"):
+        if tok not in ("/", "//", "«") and not tok.startswith("+") and not re.search(r"\w", tok) and fus and fus[-1] not in ("/", "//"):
             fus[-1] = fus[-1] + "\u00a0" + tok; continue
         fus.append(tok)
     for tok in fus:
         if tok == "//": b["toks"].append({"page": True}); continue
         if tok == "/": b["toks"].append({"br": True}); continue
-        j = {"cache": tok.startswith("~")}
-        tok = tok.lstrip("~")
+        j = {"cache": tok.startswith("~"), "affiche": tok.startswith("+")}  # +mot : affiché seulement (non dit), prend l'instant du mot dit suivant
+        tok = tok.lstrip("~+")
         c = None
         m = re.match(r"^([ots]):(.+)$", tok)
         if m: c, tok = m.group(1), m.group(2)
@@ -67,7 +67,7 @@ with torch.inference_mode():
         k0 = (d - a0) // PAS
         morceaux.append(lg[k0:k0 + (min(d + TR, len(audio)) - d) // PAS])
 em = torch.cat(morceaux)[None]
-avec = [(j, ids_de(j["t"])) for j in jetons]
+avec = [(j, [] if j["affiche"] else ids_de(j["t"])) for j in jetons]
 cible = [i for _, ids in avec for i in ids]
 ali, scores = F.forced_align(em, torch.tensor([cible], dtype=torch.int32), blank=proc.tokenizer.pad_token_id)
 ali = ali[0].tolist(); scores = scores[0].exp().tolist()
@@ -87,11 +87,15 @@ for j, ids in avec:
         i += len(ids)
     else:
         j["s"] = j["e"] = None; j["conf"] = 1
+for k, j in enumerate(jetons):  # mot affiché seulement : instant du prochain mot dit
+    if j["affiche"]:
+        n = next(x for x in jetons[k + 1:] if x["s"] is not None)
+        j["s"], j["e"] = n["s"], n["s"]
 for k, j in enumerate(jetons):  # ponctuation seule : collée au mot précédent
     if j["s"] is None:
         p = jetons[k - 1] if k else jetons[k + 1]
         j["s"], j["e"] = p["e"], p["e"]
-json.dump([{"w": j["t"], "s": j["s"], "e": j["e"], "conf": j["conf"]} for j in jetons], open(sortie_mots, "w"), ensure_ascii=False, indent=0)
+json.dump([{"w": j["t"], "s": j["s"], "e": j["e"], "conf": j["conf"]} for j in jetons if not j["affiche"]], open(sortie_mots, "w"), ensure_ascii=False, indent=0)
 fin_voix = max(j["e"] for j in jetons)
 
 # ——— mise en lignes / pages ———

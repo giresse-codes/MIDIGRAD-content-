@@ -19,7 +19,7 @@ const BLOCS = data.blocs as Bloc[];
 const CHUNKS = data.chunks as Chunk[];
 export const FIN_VOIX = data.finVoix;
 export const FIN = FIN_VOIX + 1.0; // on laisse « Amen » respirer, puis la carte de fin (≈ 6 s)
-export const DUREE = FIN + FIN_DUREE;
+export const DUREE = FIN - 0.15 + FIN_DUREE; // même valeur que reponse_mixer.py
 
 const bloc = (type: Bloc['type'], ref?: string, apres = 0) => {
   const b = BLOCS.find((x) => x.type === type && (ref === undefined || x.ref === ref) && x.start >= apres);
@@ -31,12 +31,17 @@ const bloc = (type: Bloc['type'], ref?: string, apres = 0) => {
 const T = {
   rappel: A.luc - 0.35,
   question: A.question - 0.45,
+  reponse: A.reponse - 0.4,
   adam: A.adam - 0.4,
   loi: A.loi - 0.3,
   jacques: A.jacques - 0.3,
   paul: A.paul - 0.3,
   renferme: A.renferme - 0.3,
   bonne: A.bonne - 0.3,
+  colonnes: A.colonnes - 0.35,
+  rien: A.rien - 0.35,
+  nes: A.nes - 0.3,
+  cor: A.cor - 0.35,
   justice: A.justice - 0.3,
   hebreux: A.hebreux - 0.3,
   boutique: A.boutique - 0.3,
@@ -145,6 +150,22 @@ const S_Question: React.FC<{t: number}> = ({t}) => {
   );
 };
 
+// ——— 3b. La croix : la réponse à la désobéissance d'Adam et Ève ——————————————
+const S_Reponse: React.FC<{t: number}> = ({t}) => {
+  const c = prog(t, T.reponse + 0.2, T.reponse + 2.6);
+  const ae = prog(t, A.reponse + 3.2, A.reponse + 4.4);
+  return (
+    <>
+      <Rayon id="rRep" x={540} yBas={SOL} intensite={c} largeurHaut={110} largeurBas={560} couleur={K.or} />
+      <AuSol x={540} opacity={0.8 * c} scale={0.72}>
+        <Croix trace={c} h={430} couleur={K.or} />
+      </AuSol>
+      <Perso x={250} pose={TETE_BASSE} o={ae} s={0.36} couleur={K.brunClair} />
+      <Perso x={330} pose={TETE_BASSE} o={ae} s={0.32} couleur={K.brunClair} sens={-1} />
+    </>
+  );
+};
+
 // ——— 4. D'où vient la condamnation : les fils d'Adam ———————————————————
 const RANG = [180, 340, 540, 740, 900];
 const S_Adam: React.FC<{t: number}> = ({t}) => {
@@ -233,6 +254,110 @@ const S_Bonne: React.FC<{t: number}> = ({t}) => {
       <AuSol x={540} opacity={0.75 * c} scale={0.75}>
         <Croix trace={c} h={430} couleur={K.or} />
       </AuSol>
+    </>
+  );
+};
+
+// ——— 9b. Adam a péché / Christ a obéi (deux colonnes) ——————————————————————
+const S_Colonnes: React.FC<{t: number}> = ({t}) => {
+  const g = prog(t, T.colonnes + 0.2, T.colonnes + 1.2);
+  const d = prog(t, A.christ - 0.2, A.christ + 1.6);
+  return (
+    <>
+      <Lueur x={290} y={SOL + 40} rx={260} ry={120} couleur={K.terre} o={0.09 * g} />
+      <Perso x={290} pose={TETE_BASSE} o={g} s={0.34} couleur={K.brun} />
+      <Rayon id="rCol2" x={790} yBas={SOL} intensite={d * 0.8} largeurHaut={70} largeurBas={360} couleur={K.or} />
+      <AuSol x={790} opacity={0.85 * d} scale={0.6}>
+        <Croix trace={d} h={430} couleur={K.or} />
+      </AuSol>
+    </>
+  );
+};
+
+/** deux colonnes : « Adam a péché → nous avons été condamnés » / « Christ a obéi → plusieurs ont été justifiés » */
+const Colonnes: React.FC<{b: Bloc; fin: number; t: number}> = ({b, fin, t}) => {
+  if (t < b.start - 0.4 || t > fin) return null;
+  const o = interpolate(t, [b.start - 0.4, b.start + 0.1, fin - 0.4, fin], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const sep = interpolate(t, [b.start, b.start + 1.2], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const col = (p: number[][], x: number, cadre: string) => {
+    const deb = MOTS[p[0][0]].s;
+    const oc = interpolate(t, [deb - 0.35, deb + 0.1], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+    return (
+      <div
+        style={{
+          position: 'absolute',
+          left: x,
+          top: 520,
+          width: 440,
+          height: 560,
+          borderRadius: 24,
+          border: `1.5px solid ${cadre}66`,
+          background: 'linear-gradient(180deg, rgba(38,26,16,0.82), rgba(20,13,8,0.85))',
+          boxShadow: `0 0 50px ${cadre}1C`,
+          opacity: oc,
+          transform: `translateY(${(1 - oc) * 16}px)`,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontFamily: MONO,
+          fontWeight: 700,
+          fontSize: 36,
+          letterSpacing: '0.04em',
+          textAlign: 'center',
+        }}
+      >
+        {p.map((l, j) => {
+          const fleche = l.length === 1 && MOTS[l[0]].t === '→';
+          return (
+            <div key={j} style={{lineHeight: fleche ? '96px' : '58px'}}>
+              {l.map((i, k) => {
+                const m = MOTS[i];
+                const om = interpolate(t, [m.s - 0.03, m.s + 0.12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+                const c = m.c === 't' ? K.terre : m.c === 's' ? K.sauge : m.c === 'o' ? K.or : K.creme;
+                return (
+                  <span key={k} style={{opacity: om, color: fleche ? K.or : c, fontSize: fleche ? 64 : 36, textShadow: m.c ? `0 0 14px ${c}66` : 'none'}}>
+                    {m.t.toLocaleUpperCase('fr-FR')}
+                    {k < l.length - 1 ? ' ' : ''}
+                  </span>
+                );
+              })}
+            </div>
+          );
+        })}
+      </div>
+    );
+  };
+  return (
+    <AbsoluteFill style={{opacity: o}}>
+      {col(b.pages[0], 60, K.terre)}
+      {b.pages[1] && col(b.pages[1], 580, K.or)}
+      <div style={{position: 'absolute', left: 539, top: 560 + 240 * (1 - sep), width: 2, height: 480 * sep, background: `linear-gradient(180deg, transparent, ${K.or}88, transparent)`}} />
+    </AbsoluteFill>
+  );
+};
+
+// ——— 9c. Nous n'avons rien fait pour pécher : nés d'Adam ——————————————————
+const S_Rien: React.FC<{t: number}> = ({t}) => {
+  const o = A.obei - 0.2;
+  const l = prog(t, o, o + 2);
+  return (
+    <>
+      <Rayon id="rRien" x={540} yBas={SOL} intensite={l} largeurHaut={110} largeurBas={560} couleur={K.or} />
+      {RANG.map((x, i) => (
+        <Perso key={i} x={x} pose={P(TETE_BASSE, pose('debout'), l)} o={prog(t, T.rien + 0.15 * i, T.rien + 0.9 + 0.15 * i)} s={0.32} couleur={K.brunClair} sens={x < 540 ? 1 : -1} />
+      ))}
+    </>
+  );
+};
+
+// ——— 9d. Nés de nouveau en Jésus-Christ, nous sommes justifiés ——————————————
+const S_Nes: React.FC<{t: number}> = ({t}) => {
+  const l = prog(t, T.nes + 0.2, T.nes + 2.2);
+  return (
+    <>
+      <Rayon id="rNes" x={540} yBas={SOL} intensite={l} largeurHaut={120} largeurBas={620} couleur={K.or} />
+      <Perso x={540} pose={P(pose('genoux'), LEVE, l)} o={prog(t, T.nes, T.nes + 0.7)} s={0.44} />
     </>
   );
 };
@@ -394,12 +519,17 @@ const SCENES: [number, React.FC<{t: number}>][] = [
   [0, S_Ouverture],
   [T.rappel, S_Rappel],
   [T.question, S_Question],
+  [T.reponse, S_Reponse],
   [T.adam, S_Adam],
   [T.loi, S_Loi],
   [T.jacques, S_Jacques],
   [T.paul, S_Paul],
   [T.renferme, S_Tous],
   [T.bonne, S_Bonne],
+  [T.colonnes, S_Colonnes],
+  [T.rien, S_Rien],
+  [T.nes, S_Nes],
+  [T.cor, S_Hebreux],
   [T.justice, S_Justice],
   [T.hebreux, S_Hebreux],
   [T.boutique, S_Boutique],
@@ -423,7 +553,8 @@ const noirDecor = (t: number) => {
 const VERSETS = BLOCS.filter((b) => b.type === 'verset');
 const RAPPELS = BLOCS.filter((b) => b.type === 'rappel');
 const GRANDS = BLOCS.filter((b) => b.type === 'grand');
-const QUESTION = bloc('question');
+const QUESTIONS = BLOCS.filter((b) => b.type === 'question');
+const COLONNES = bloc('colonnes');
 const FINAL = bloc('final');
 
 /** Verset final en grand, avec sa référence */
@@ -482,7 +613,10 @@ export const ReponsePardon: React.FC = () => {
           {RAPPELS.map((b, i) => (
             <CarteVerset key={`r${i}`} b={b} mots={MOTS} yCentre={760} hauteur={560} />
           ))}
-          <GrandTexte b={QUESTION} mots={MOTS} y={800} taille={60} cadre />
+          {QUESTIONS.map((b, i) => (
+            <GrandTexte key={`q${i}`} b={b} mots={MOTS} y={i === 0 ? 800 : 760} taille={i === 0 ? 60 : 58} cadre />
+          ))}
+          <Colonnes b={COLONNES} fin={A.rien - 0.35} t={t} />
           {VERSETS.map((b, i) => (
             <CarteVerset key={`v${i}`} b={b} mots={MOTS} yCentre={790} hauteur={b.pages.some((p) => p.length > 5) ? 660 : 600} />
           ))}
