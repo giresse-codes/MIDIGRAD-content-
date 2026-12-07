@@ -593,3 +593,157 @@ export const Rature: React.FC<IconeProps & {l?: number; h?: number}> = ({couleur
     <Trait d={`M ${l / 2} ${-h / 2} L ${-l / 2} ${h / 2}`} couleur={couleur} trace={Math.max(0, trace * 2 - 1)} ep={8} />
   </N>
 );
+
+// ═══════════ Ajouts méditation n° 5 « N'abandonnons pas nos assemblées » ═══════════
+
+// ——— Masque (visage lisse, deux yeux en amande, sourire figé), centré sur (0,0) ——————
+export const Masque: React.FC<IconeProps & {r?: number}> = ({couleur = C.blanc, trace = 1, r = 46}) => (
+  <N couleur={couleur} fort={0.9}>
+    <Trait
+      d={`M 0 ${-r} C ${r * 0.9} ${-r} ${r} ${-r * 0.35} ${r * 0.92} ${r * 0.15} C ${r * 0.8} ${r * 0.75} ${r * 0.35} ${r * 1.1} 0 ${r * 1.1} C ${-r * 0.35} ${r * 1.1} ${-r * 0.8} ${r * 0.75} ${-r * 0.92} ${r * 0.15} C ${-r} ${-r * 0.35} ${-r * 0.9} ${-r} 0 ${-r} Z`}
+      couleur={couleur}
+      trace={trace}
+      fill={0.12}
+      ep={4}
+    />
+    <Trait d={`M ${-r * 0.62} ${-r * 0.12} Q ${-r * 0.38} ${-r * 0.42} ${-r * 0.14} ${-r * 0.12} Q ${-r * 0.38} ${r * 0.04} ${-r * 0.62} ${-r * 0.12} Z`} couleur={couleur} trace={trace} ep={3.5} />
+    <Trait d={`M ${r * 0.62} ${-r * 0.12} Q ${r * 0.38} ${-r * 0.42} ${r * 0.14} ${-r * 0.12} Q ${r * 0.38} ${r * 0.04} ${r * 0.62} ${-r * 0.12} Z`} couleur={couleur} trace={trace} ep={3.5} />
+    <Trait d={`M ${-r * 0.42} ${r * 0.48} Q 0 ${r * 0.82} ${r * 0.42} ${r * 0.48}`} couleur={couleur} trace={trace} ep={3.5} />
+  </N>
+);
+
+// ——— Petit immeuble de bureaux (4 étages × 3 fenêtres), bas à y=0 ——————————————
+export const FENETRES_IMMEUBLE: [number, number][] = [-1, 0, 1].flatMap((c) => [0, 1, 2, 3].map((e) => [c * 70, -96 - e * 92] as [number, number]));
+export const Immeuble: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <N couleur={couleur} fort={0.8}>
+    <Trait d="M -130 0 L -130 -420 L 130 -420 L 130 0 Z" couleur={couleur} trace={trace} fill={0.07} ep={5} />
+    <Trait d="M -150 -420 L 150 -420 M -40 -420 L -40 -452 L 40 -452 L 40 -420" couleur={couleur} trace={trace} ep={4} />
+    <Trait d="M -24 0 L -24 -52 L 24 -52 L 24 0" couleur={couleur} trace={trace} ep={4} />
+    {FENETRES_IMMEUBLE.map(([x, y], i) => (
+      <Trait key={i} d={`M ${x - 24} ${y - 30} L ${x + 24} ${y - 30} L ${x + 24} ${y + 30} L ${x - 24} ${y + 30} Z`} couleur={couleur} trace={trace} ep={3} opacity={0.55} />
+    ))}
+  </N>
+);
+
+// ——— Mallette (travail), bas à y=0 ———————————————————————————————
+export const Mallette: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait d="M -80 0 L -80 -110 L 80 -110 L 80 0 Z" couleur={couleur} trace={trace} fill={0.12} ep={5} />
+    <Trait d="M -28 -110 L -28 -136 L 28 -136 L 28 -110" couleur={couleur} trace={trace} ep={5} />
+    <Trait d="M -80 -66 L 80 -66 M -12 -74 L 12 -74 L 12 -56 L -12 -56 Z" couleur={couleur} trace={trace} ep={4} opacity={0.8} />
+  </N>
+);
+
+// ——— Plan (rouleau déplié, maison esquissée dessus), bas à y=0 ——————————————
+export const Plan: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait d="M -80 -6 L -80 -136 L 80 -136 L 80 -6 Z" couleur={couleur} trace={trace} fill={0.1} ep={5} />
+    <Trait d="M -90 -136 L 90 -136 M -90 -6 L 90 -6" couleur={couleur} trace={trace} ep={7} />
+    <Trait d="M -44 -30 L -44 -76 L 0 -108 L 44 -76 L 44 -30 Z M -12 -30 L -12 -56 L 12 -56 L 12 -30" couleur={couleur} trace={trace} ep={3} opacity={0.75} />
+  </N>
+);
+
+// ——— Notes de musique (chorale), centrées ————————————————————————————
+export const Notes: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait d="M -30 30 L -30 -50 L 40 -66 L 40 14" couleur={couleur} trace={trace} ep={6} />
+    <Trait d="M -30 -32 L 40 -48" couleur={couleur} trace={trace} ep={6} />
+    <ellipse cx={-44} cy={32} rx={17} ry={12} transform="rotate(-20 -44 32)" fill={couleur} fillOpacity={0.3 * trace} stroke={couleur} strokeWidth={5} opacity={trace} />
+    <ellipse cx={26} cy={16} rx={17} ry={12} transform="rotate(-20 26 16)" fill={couleur} fillOpacity={0.3 * trace} stroke={couleur} strokeWidth={5} opacity={trace} />
+  </N>
+);
+
+// ——— Porte-voix (évangélisation), centré ——————————————————————————
+export const PorteVoix: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait d="M -56 -18 L -20 -18 L 44 -54 L 44 54 L -20 18 L -56 18 Z" couleur={couleur} trace={trace} fill={0.12} ep={5} />
+    <Trait d="M -36 18 L -28 50 L -10 50 L -16 24" couleur={couleur} trace={trace} ep={4} />
+    <Trait d="M 64 -30 Q 80 0 64 30 M 80 -48 Q 104 0 80 48" couleur={couleur} trace={trace} ep={4} opacity={0.75} />
+  </N>
+);
+
+// ——— Badge du protocole (insigne à rubans), centré ———————————————————
+export const Badge: React.FC<IconeProps> = ({couleur = C.or, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait d="M -16 22 L -32 84 L -12 72 L 0 92 M 16 22 L 32 84 L 12 72 L 0 92" couleur={couleur} trace={trace} ep={4} />
+    <Trait d="M 0 -44 A 44 44 0 1 0 0.1 -44" couleur={couleur} trace={trace} fill={0.12} ep={5} />
+    <Trait d="M 0 -26 L 7 -9 L 25 -8 L 11 4 L 16 22 L 0 12 L -16 22 L -11 4 L -25 -8 L -7 -9 Z" couleur={couleur} trace={trace} ep={3} fill={0.2} />
+  </N>
+);
+
+// ——— Feu (flammes qui ondulent), bas à y=0 ——————————————————————————
+export const Feu: React.FC<IconeProps & {phase?: number; h?: number}> = ({couleur = C.or, trace = 1, phase = 0, h = 1}) => {
+  const f = (k: number) => Math.sin(phase * 2.1 + k) * 8;
+  const g = (k: number) => Math.cos(phase * 1.7 + k) * 6;
+  const flamme = (x: number, hh: number, l: number, k: number) =>
+    `M ${x - l} 0 C ${x - l * 1.2} ${-hh * 0.4} ${x - l * 0.4 + g(k)} ${-hh * 0.6} ${x + f(k)} ${-hh} C ${x + l * 0.5 + g(k + 1)} ${-hh * 0.6} ${x + l * 1.2} ${-hh * 0.4} ${x + l} 0 Z`;
+  return (
+    <N couleur={couleur} fort={1.3}>
+      <Trait d={flamme(0, 230 * h, 70, 0)} couleur={couleur} trace={trace} fill={0.16} ep={5} />
+      <Trait d={flamme(-44, 140 * h, 40, 2)} couleur={couleur} trace={trace} fill={0.12} ep={4} />
+      <Trait d={flamme(46, 160 * h, 42, 4)} couleur={couleur} trace={trace} fill={0.12} ep={4} />
+      <Trait d={flamme(2, 110 * h, 30, 6)} couleur={couleur} trace={trace} fill={0.2} ep={3} opacity={0.8} />
+      <Trait d="M -100 4 L 100 -14 M -100 -14 L 100 4" couleur={couleur} trace={trace} ep={7} opacity={0.7} />
+    </N>
+  );
+};
+
+// ——— Poteau avec panneaux de direction (pointes dans tous les sens), bas à y=0 ———————
+export const PANNEAUX: [number, number, number][] = [
+  // [hauteur, angle (deg), sens 1=droite -1=gauche]
+  [-330, -8, 1],
+  [-280, 14, -1],
+  [-228, -22, 1],
+  [-178, 26, -1],
+  [-130, 8, 1],
+];
+export const Panneau: React.FC<IconeProps & {sens?: number; angle?: number}> = ({couleur = C.gris, trace = 1, sens = 1, angle = 0}) => (
+  <g transform={`rotate(${angle}) scale(${sens} 1)`}>
+    <Trait d="M 6 -18 L 120 -18 L 146 0 L 120 18 L 6 18 Z" couleur={couleur} trace={trace} fill={0.1} ep={4} />
+  </g>
+);
+export const Poteau: React.FC<IconeProps & {montres?: number[]}> = ({couleur = C.gris, trace = 1, montres = [1, 1, 1, 1, 1]}) => (
+  <g style={{filter: `drop-shadow(0 0 6px ${couleur}66)`}}>
+    <Trait d="M 0 0 L 0 -370" couleur={couleur} trace={trace} ep={6} />
+    {PANNEAUX.map(([y, a, s], i) =>
+      montres[i] > 0 ? (
+        <g key={i} transform={`translate(0 ${y})`} opacity={montres[i]}>
+          <Panneau couleur={couleur} trace={montres[i]} sens={s} angle={a} />
+        </g>
+      ) : null,
+    )}
+  </g>
+);
+
+// ——— Bouclier (chevalier solitaire), centré ————————————————————————————
+export const Bouclier: React.FC<IconeProps> = ({couleur = C.blanc, trace = 1}) => (
+  <N couleur={couleur} fort={0.9}>
+    <Trait d="M 0 -70 L 54 -52 C 54 0 40 40 0 70 C -40 40 -54 0 -54 -52 Z" couleur={couleur} trace={trace} fill={0.14} ep={5} />
+    <Trait d="M 0 -48 L 0 46 M -30 -12 L 30 -12" couleur={couleur} trace={trace} ep={4} opacity={0.7} />
+  </N>
+);
+
+// ——— Main tendue, paume vers le haut (vue de côté), bas à y=0 ——————————————
+export const MainTendue: React.FC<IconeProps> = ({couleur = C.vert, trace = 1}) => (
+  <N couleur={couleur}>
+    <Trait
+      d="M -170 -30 L -70 -40 C -40 -42 -20 -60 10 -64 L 120 -70 C 136 -70 138 -50 122 -48 L 40 -42 L 140 -40 C 158 -40 158 -18 140 -18 L 30 -14 C 10 -2 -30 4 -70 0 L -170 6"
+      couleur={couleur}
+      trace={trace}
+      fill={0.1}
+      ep={5}
+    />
+    <Trait d="M 6 -64 C 20 -84 52 -92 66 -80" couleur={couleur} trace={trace} ep={4} opacity={0.8} />
+  </N>
+);
+
+// ——— Petite étoile à 4 branches, centrée ————————————————————————————————
+export const Etoile: React.FC<IconeProps & {r?: number}> = ({couleur = C.or, trace = 1, r = 18}) => (
+  <N couleur={couleur} fort={1.2}>
+    <path
+      d={`M 0 ${-r} Q ${r * 0.18} ${-r * 0.18} ${r} 0 Q ${r * 0.18} ${r * 0.18} 0 ${r} Q ${-r * 0.18} ${r * 0.18} ${-r} 0 Q ${-r * 0.18} ${-r * 0.18} 0 ${-r} Z`}
+      fill={couleur}
+      fillOpacity={0.85 * trace}
+    />
+  </N>
+);

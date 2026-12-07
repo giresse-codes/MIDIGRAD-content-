@@ -5,7 +5,8 @@ import {Scene} from './Scene';
 
 /**
  * Carte de fin MIDIGRAD (3 s) : logo détouré en fondu lumineux doux + « EUD — CONSISTOIRE MIDIGRAD » ;
- * en bas, petit et sobre : logo Genesis Studio blanc (~120 px, 70 %) + « PRODUIT PAR GENESIS STUDIO » (gris clair, 22 px).
+ * en bas, petit et sobre : logo Genesis Studio blanc (~120 px, 70 %) + « PRODUIT PAR GENESIS STUDIO » (gris clair, 22 px),
+ * et juste en dessous le numéro de Genesis Studio « +237 673 236 084 » (monospace, gris clair, 22 px).
  * `debut` en secondes.
  */
 export const CARTE_DUREE = 3;
@@ -67,6 +68,7 @@ export const CarteMidigrad: React.FC<{debut: number; duree?: number}> = ({debut,
       <div style={{position: 'absolute', top: 1540, width: W, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: oTexte}}>
         <Img src={staticFile('logo-genesis-studio-blanc.png')} style={{height: 120, width: Math.round((120 * 411) / 360), opacity: 0.7}} />
         <div style={{marginTop: 18, fontFamily: MONO, fontWeight: 700, fontSize: 22, letterSpacing: '0.2em', color: '#B8C0CA'}}>PRODUIT PAR GENESIS STUDIO</div>
+        <div style={{marginTop: 10, fontFamily: MONO, fontWeight: 700, fontSize: 22, letterSpacing: '0.14em', color: '#B8C0CA'}}>+237 673 236 084</div>
       </div>
     </AbsoluteFill>
   );

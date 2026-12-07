@@ -12,7 +12,7 @@ NOM = os.path.splitext(os.path.basename(pjson))[0]
 # silences insérés dans la voix (instant dans la voix d'origine, durée) : même liste que --pause de preparer.py
 PAUSES = {"p04": [(287.55, 1.0)]}.get(NOM, [])  # p04 : « Personne. » seul à l'écran ~2 s
 # (finVoix du json est déjà décalé par les pauses)
-CARTE = fin_voix + {"p03": 1.4, "p04": 1.4}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
+CARTE = fin_voix + {"p03": 1.4, "p04": 1.4, "p05": 0.95}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
 voix = next(os.path.join(dossier, f) for f in ("voix.wav", "voix.mp3") if os.path.exists(os.path.join(dossier, f)))
 
 # (fichier, instant, durée max, volume linéaire, fondu de sortie) — une liste par prédication (nom du json : p01, p02…)
@@ -73,6 +73,21 @@ def bruitages(n):
             ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
             # MANQUANTS (voir sons/LISTE.md) : armoire.mp3 (≈ A["cachee"], A["placard"]), serpent.mp3 (≈ A["brulant"]),
             # chaine-brisee.mp3 (≈ A["ote"])
+        ]
+    if n == "p05":
+        return [
+            ("coeur", A["coeur"] - 0.2, 2.4, 0.2, 0.8),              # le cœur seul au-dessus d'elle
+            ("magie-lumiere", A["tetelestai"] - 0.2, 3.0, 0.18, 1.0),# TETELESTAI en or
+            ("magie-lumiere", A["verset1"] - 0.4, 3.0, 0.18, 1.0),   # carte Hébreux 10:24-25
+            ("magie-lumiere", A["famille"] - 0.2, 2.5, 0.18, 1.0),   # le fil de lumière
+            ("magie-lumiere", A["dons"] - 0.1, 3.0, 0.18, 1.0),      # les étoiles or vers l'église
+            ("magie-lumiere", A["veillons"] - 0.2, 2.5, 0.16, 1.0),  # le halo or
+            ("souffle", A["eteindre"] - 0.1, 1.8, 0.18, 1.0),        # la braise s'éteint
+            ("magie-lumiere", A["aussi"] - 0.1, 2.5, 0.2, 1.0),      # l'église s'allume
+            ("magie-lumiere", A["exhortons"] - 0.2, 2.5, 0.18, 1.0), # exhortons-nous
+            ("magie-lumiere", A["saint"] - 0.2, 3.0, 0.2, 1.2),      # SAINT, JUSTE, PARFAIT
+            ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
+            # MANQUANT (voir sons/LISTE.md) : feu.mp3 (crépitement doux du feu, scène de la braise ≈ A["scene11"])
         ]
     raise SystemExit(f"BRUITAGES à définir pour {n}")
 BRUITAGES = bruitages(NOM)

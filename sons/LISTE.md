@@ -27,3 +27,4 @@ Le dossier `sons/` de Studio-pov (branche studio-finance) ne contient encore auc
 | chaine-brisee.mp3 (aussi) | — | — | n° 4, 04:06 (le péché a été ôté) |
 | armoire.mp3 | wardrobe door creak soft / cabinet open close | Porte d'armoire qui s'entrouvre puis se referme (doux) | n° 4, 02:26 et 02:35 |
 | serpent.mp3 | snake hiss soft | Sifflement léger de serpent (très doux) | n° 4, 02:56 |
+| feu.mp3 | campfire crackle soft / fire crackling gentle | Crépitement doux du feu (la braise qui sort du feu) | n° 5, 02:42.7 |
