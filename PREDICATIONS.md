@@ -81,3 +81,4 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 | 02 | On va tous aller en enfer ? | Romains 3:19, 3:20, 3:23, 3:24, 3:10-12 ; Romains 10:9 ; Actes 16:31 |
 | 03 | La facture (méditation) | 2 Corinthiens 5:19 ; Romains 5:19-20 ; Romains 6:1 |
 | 04 | Tetelestai (méditation) | Jean 3:36 ; Matthieu 23:27 ; Nombres 21:8-9 ; Éphésiens 2:8-9 |
+| 05 | N'abandonnons pas nos assemblées (méditation) | Hébreux 10:24-25 ; Actes 2:42 |
