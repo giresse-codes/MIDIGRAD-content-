@@ -1,0 +1,35 @@
+# Réponse à Loïc 1/3 — « Dieu se révèle-t-il encore à l'homme ? » (voix sans accélération, 2 s d'accroche avant)
+st :: Paris@salut Talla, serviteur de Jésus-Christ, à toi, mon frère bien-aimé Loïc, que la grâce et la paix te soient données de la part de Jésus-Christ, notre Sauveur.
+st :: Ton@message message m'est bien parvenu, et j'ai pris le temps de méditer chacune de tes questions.
+st :: Elles viennent d'un cœur troublé par ce qu'il a vu et entendu dans les églises, mais aussi d'un cœur qui cherche la vérité.
+st :: Avant de te répondre, je veux les reprendre clairement, pour que tous ceux qui écouteront comprennent de quoi nous parlons.
+st :: Ta@premiere première question est celle-ci :
+liste :: Dieu@q1 se révèle-t-il encore à un être humain ? Et si oui, comment ?
+st :: Tu as remarqué que ce que tu as vécu dans les églises que tu as fréquentées semble contraire à ce qu'enseigne l'apôtre Paul.
+st :: Lui dit que la foi naît de ce qu'on entend, et que ce qu'on entend vient de la Parole. Alors, où est la vérité ?
+st :: Ta@deuxieme deuxième question touche ta propre vie.
+liste :: Ceux@q2 qui te prophétisent dans ton église disent-ils vrai ?
+st :: On t'a dit que tu es lié, que quelqu'un dans ta famille te veut du mal, qu'il y a en toi une sorte de possession. Faut-il croire ces paroles ?
+st :: Ta@troisieme troisième question est peut-être la plus profonde.
+liste :: Peut-on@q3 recevoir le salut de soi-même ?
+st :: Si personne ne me prêche, si je ne reçois pas la Parole de la bouche d'un homme, suis-je perdu ? Ne puis-je pas, en lisant seul la Bible, recevoir le salut ?
+st :: Ce@bonnes sont de bonnes questions, Loïc. Je vais y répondre une à une, à la lumière de la Parole.
+st :: Aujourd'hui, commençons par la première.@focus
+grand :: Dieu@revele se révèle-t-il / à l'homme ?
+st :: Quand@pharisiens les pharisiens et les sadducéens sont venus demander un miracle à Jésus-Christ, voici ce qu'il leur a répondu :
+verset=MATTHIEU 16:4 :: « Une@mt164 génération méchante et adultère demande un miracle ; il ne lui sera donné d'autre miracle que celui de Jonas. » ~Matthieu ~chapitre ~seize ~verset ~quatre
+st :: Ils@spectacle cherchaient un spectacle. Mais Dieu préparait bien plus grand.
+st :: Des siècles plus tôt, le prophète Ésaïe l'avait annoncé :
+verset=ÉSAÏE 7:14 :: « C'est@esaie pourquoi le Seigneur lui-même vous donnera un signe : voici, la jeune fille deviendra enceinte, // elle enfantera un fils, et elle lui donnera le nom d'Emmanuel. » ~Ésaïe ~sept ~verset ~quatorze
+st :: Voilà@voila la révélation de Dieu à l'homme : Jésus-Christ.
+st :: Et comprends bien ceci :
+grand :: Jésus-Christ@miracle n'est / pas un o:miracle / parmi d'autres.
+st :: Son@amour acte à la croix est la manifestation même de l'amour de Dieu pour nous.
+st :: Le@hebreux livre des Hébreux nous dit d'ailleurs que l'ancienne alliance a laissé place à la nouvelle :
+verset=HÉBREUX 8:13 :: « En@heb813 disant : une alliance nouvelle, il a déclaré la première ancienne ; or, ce qui est ancien, ce qui a vieilli, est près de disparaître. » ~Hébreux ~huit ~verset ~treize
+st :: Dieu@signes ne se révèle plus par des signes qu'il faudrait chercher sans cesse.
+grand :: +Dieu@enchrist ~Il s'est révélé / en o:Christ. ~et ~il ~se ~fait ~connaître ~par ~sa ~Parole.
+st :: Voilà@voilapour pour ta première question, Loïc. Dans mon prochain message, je répondrai à la deuxième : que penser de ceux qui te prophétisent ?
+st :: D'ici@contacts là, si d'autres questions te viennent à l'esprit, tu peux écrire au pasteur Yannick sur WhatsApp au ++237 6 71 30 80 90 ~plus ~deux ~cent ~trente-sept ~six ~soixante-et-onze ~trente ~quatre-vingts ~quatre-vingt-dix
+st :: ou appeler directement le pasteur Emmanuel au ++237 678 847 999. ~plus ~deux ~cent ~trente-sept ~six ~cent ~soixante-dix-huit ~huit ~cent ~quarante-sept ~neuf ~cent ~quatre-vingt-dix-neuf
+st :: Passe@bonne une bonne journée, Loïc. Que la grâce et la paix te soient données de la part de Jésus-Christ, notre Sauveur. o:Amen.@amen

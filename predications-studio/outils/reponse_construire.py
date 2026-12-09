@@ -14,8 +14,8 @@ import numpy as np, torch, torchaudio.functional as F
 from transformers import Wav2Vec2ForCTC, Wav2Vec2Processor
 
 voix, texte, sortie_mots, sortie = sys.argv[1:5]
-MAX = {"st": 32, "verset": 30, "rappel": 30, "grand": 21, "question": 21, "final": 22, "colonnes": 18}
-LIGNES_PAGE = {"verset": 6, "rappel": 6, "grand": 5, "question": 6, "final": 6, "colonnes": 6}
+MAX = {"st": 32, "verset": 30, "rappel": 30, "grand": 21, "question": 21, "final": 22, "colonnes": 18, "liste": 28}
+LIGNES_PAGE = {"verset": 6, "rappel": 6, "grand": 5, "question": 6, "final": 6, "colonnes": 6, "liste": 6}
 
 blocs, jetons = [], []
 for l in open(texte, encoding="utf-8"):
@@ -27,7 +27,9 @@ for l in open(texte, encoding="utf-8"):
     brut = corps.split()
     fus = []
     for k, tok in enumerate(brut):
-        if fus and fus[-1] == "«": fus[-1] = "«\u00a0" + tok; continue
+        if fus and fus[-1] == "«":
+            m = re.match(r"^([~+]?(?:[ots]:)?)(.+)$", tok)
+            fus[-1] = (m.group(1) + "«\u00a0" + m.group(2)) if m else "«\u00a0" + tok; continue
         if tok not in ("/", "//", "«") and not tok.startswith("+") and not re.search(r"\w", tok) and fus and fus[-1] not in ("/", "//"):
             fus[-1] = fus[-1] + "\u00a0" + tok; continue
         fus.append(tok)
@@ -35,7 +37,7 @@ for l in open(texte, encoding="utf-8"):
         if tok == "//": b["toks"].append({"page": True}); continue
         if tok == "/": b["toks"].append({"br": True}); continue
         j = {"cache": tok.startswith("~"), "affiche": tok.startswith("+")}  # +mot : affiché seulement (non dit), prend l'instant du mot dit suivant
-        tok = tok.lstrip("~+")
+        tok = tok[1:] if tok[:1] in "~+" else tok
         c = None
         m = re.match(r"^([ots]):(.+)$", tok)
         if m: c, tok = m.group(1), m.group(2)
