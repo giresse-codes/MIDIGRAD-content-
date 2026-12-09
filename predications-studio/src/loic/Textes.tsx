@@ -91,8 +91,11 @@ const Pages: React.FC<{b: Bloc; mots: MotV[]; t: number; taille: number; hauteur
   return (
     <>
       {b.pages.map((p, i) => {
-        if (i !== k && i !== k - 1) return null;
-        const o = i === k ? 1 : interpolate(t, [b.pageStart[k] - 0.1, b.pageStart[k] + 0.1], [1, 0], cl);
+        if (i !== k) return null;
+        // fondu enchaîné sans chevauchement : la page sortante s'efface avant que la suivante n'apparaisse
+        const entree = k === 0 ? 1 : interpolate(t, [b.pageStart[k] - 0.1, b.pageStart[k] + 0.08], [0, 1], cl);
+        const sortie = k + 1 < b.pageStart.length ? interpolate(t, [b.pageStart[k + 1] - 0.28, b.pageStart[k + 1] - 0.1], [1, 0], cl) : 1;
+        const o = entree * sortie;
         if (o <= 0) return null;
         return (
           <div key={i} style={{position: 'absolute', textAlign: 'center', fontSize: taille, fontWeight: 700, letterSpacing: esp, opacity: o}}>
