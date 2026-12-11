@@ -32,6 +32,11 @@ import {C, lerp, MONO, prog, SOL} from '../style';
 // « Ne néglige pas ton Église locale » — méditation n° 6 (Apôtre Paris Talla). Voix accélérée 1,1x (atempo).
 const A = data.ancres as Record<string, number>;
 const PHRASES = data.phrases as Phrase[];
+/** instant (s) du premier mot `mot` affiché après `apres` */
+const M = (mot: string, apres = 0) => {
+  for (const p of PHRASES) for (const l of p.lines) for (const w of l) if (w.s >= apres && w.t.replace(/[^\p{L}\d-]/gu, '') === mot) return w.s;
+  throw new Error(`mot introuvable : ${mot}`);
+};
 /** fin (s) de la phrase qui contient l'instant `s` */
 const finPhrase = (s: number) => PHRASES.find((p) => p.start <= s + 0.01 && p.end >= s)!.end;
 
@@ -128,8 +133,8 @@ const Enseignant: React.FC<{x: number; s: number; o: number; couleur?: string}> 
 // ——— Scène 1 (accroche) : l'école ; l'enfant regarde le bâtiment, l'adulte l'enseignant ——————
 const Scene1: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, 0.0, 0.7);
-  const ens = prog(t, A.enseignants - 0.2, A.enseignants + 0.5);
-  const sc = prog(t, A.enfant - 0.2, A.enfant + 0.8) * (0.6 + 0.4 * Math.sin(t * 9));
+  const ens = prog(t, A.enseignants - 0.03, A.enseignants + 0.5);
+  const sc = prog(t, A.enfant - 0.03, A.enfant + 0.8) * (0.6 + 0.4 * Math.sin(t * 9));
   const sE = 1.05;
   return (
     <>
@@ -139,13 +144,13 @@ const Scene1: React.FC<{t: number}> = ({t}) => {
       </AuSol>
       <Enseignant x={540} s={sE} o={0.35 + 0.65 * ens} couleur={ens > 0 ? C.or : C.gris} />
       <AuSol x={225} scale={0.3} opacity={prog(t, 0.1, 0.6)}>
-        <Bonhomme pose={P(pose('debout'), REGARDE_HAUT, prog(t, A.enfant - 0.3, A.enfant + 0.6))} couleur={C.gris} />
+        <Bonhomme pose={P(pose('debout'), REGARDE_HAUT, prog(t, A.enfant - 0.03, A.enfant + 0.6))} couleur={C.gris} />
       </AuSol>
       <AuSol x={865} scale={0.5} opacity={prog(t, 0.1, 0.6)}>
-        <Bonhomme pose={P(pose('debout'), LEVE_TETE, prog(t, A.enseignants - 0.3, A.enseignants + 0.5))} halo sens={-1} />
+        <Bonhomme pose={P(pose('debout'), LEVE_TETE, prog(t, A.enseignants - 0.03, A.enseignants + 0.5))} halo sens={-1} />
       </AuSol>
-      <Mot x={540} y={790} t="ADULTE → ENSEIGNANT" couleur={C.blanc} taille={40} o={1} ecrit={prog(t, A.enseignants - 0.1, A.enseignants + 1.0)} />
-      <Mot x={540} y={870} t="ENFANT → BÂTIMENT" couleur={C.gris} taille={40} o={1} ecrit={prog(t, A.infra - 0.1, A.infra + 1.0)} />
+      <Mot x={540} y={790} t="ADULTE → ENSEIGNANT" couleur={C.blanc} taille={40} o={1} ecrit={prog(t, A.enseignants - 0.03, A.enseignants + 1.0)} />
+      <Mot x={540} y={870} t="ENFANT → BÂTIMENT" couleur={C.gris} taille={40} o={1} ecrit={prog(t, A.infra - 0.03, A.infra + 1.0)} />
     </>
   );
 };
@@ -153,8 +158,8 @@ const Scene1: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 2 : l'hôpital ; l'enfant regarde la façade, l'adulte la blouse ——————————————
 const Scene2: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s2 + 0.1, T.s2 + 1.2);
-  const med = prog(t, A.medecins - 0.3, A.medecins + 0.7);
-  const br = prog(t, A.enfant2 - 0.3, A.enfant2 + 0.8);
+  const med = prog(t, A.medecins - 0.03, A.medecins + 0.7);
+  const br = prog(t, A.enfant2 - 0.03, A.enfant2 + 0.8);
   return (
     <>
       <Lueur x={480} y={SOL - 140} rx={240} ry={160} couleur={C.blanc} o={0.04 * e + 0.05 * br} />
@@ -170,8 +175,8 @@ const Scene2: React.FC<{t: number}> = ({t}) => {
       <AuSol x={945} scale={0.46} opacity={e}>
         <Bonhomme pose={P(pose('debout'), {...LEVE_TETE, tete: 4}, med)} halo sens={-1} />
       </AuSol>
-      <Mot x={540} y={790} t="CE QUI FRAPPE AUX YEUX" couleur={C.gris} taille={38} o={prog(t, A.frappe - 0.2, A.frappe + 0.2)} ecrit={prog(t, A.frappe - 0.1, A.frappe + 0.9)} />
-      <Mot x={540} y={870} t="LE FRUIT" couleur={C.vert} taille={46} o={prog(t, A.fruit - 0.2, A.fruit + 0.3)} ecrit={prog(t, A.fruit - 0.1, A.fruit + 0.4)} />
+      <Mot x={540} y={790} t="CE QUI FRAPPE AUX YEUX" couleur={C.gris} taille={38} o={prog(t, A.frappe - 0.03, A.frappe + 0.2)} ecrit={prog(t, A.frappe - 0.03, A.frappe + 0.9)} />
+      <Mot x={540} y={870} t="LE FRUIT" couleur={C.vert} taille={46} o={prog(t, A.fruit - 0.03, A.fruit + 0.3)} ecrit={prog(t, A.fruit - 0.03, A.fruit + 0.4)} />
     </>
   );
 };
@@ -180,9 +185,9 @@ const Scene2: React.FC<{t: number}> = ({t}) => {
 const Scene3: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s3 + 0.1, T.s3 + 1.0);
   const sw1 = prog(t, A.q1 + 0.2, A.q1 + 1.2);
-  const deux = prog(t, A.q2 - 0.5, A.q2);
+  const deux = prog(t, A.q2 - 0.03, A.q2);
   const sw2 = prog(t, A.q2 + 0.7, A.q2 + 1.7);
-  const q = prog(t, A.q1 - 0.3, A.q1 + 0.6);
+  const q = prog(t, A.q1 - 0.03, A.q1 + 0.6);
   const xa = (u: number) => lerp(240, 840, u);
   const xb = (u: number) => lerp(840, 240, u);
   const arc = (u: number) => Math.sin(Math.PI * u) * 260; // élévation pendant l'échange
@@ -214,7 +219,7 @@ const Scene3: React.FC<{t: number}> = ({t}) => {
 
 // ——— Scène 4 : TETELESTAI en or, puis « TOUT EST ACCOMPLI » en petit ——————————————
 const Scene4: React.FC<{t: number}> = ({t}) => {
-  const w = prog(t, A.tetelestai - 0.2, A.tetelestai + 0.5);
+  const w = prog(t, A.tetelestai - 0.03, A.tetelestai + 0.5);
   const s = prog(t, A.tetelestai + 0.9, A.tetelestai + 1.6);
   return (
     <>
@@ -249,8 +254,8 @@ const Scene5: React.FC<{t: number}> = ({t}) => <Cinq t={t} d0={T.s5} allume={(i)
 const Scene6: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s6 + 0.1, T.s6 + 1.2);
   const fige = prog(t, A.donne, A.donne + 0.8);
-  const toi = prog(t, A.donne2 - 2.8, A.donne2 - 1.6);
-  const lum = prog(t, A.dons - 0.2, A.dons + 0.8);
+  const toi = prog(t, M('EST-CE', A.pps1) - 0.03, M('EST-CE', A.pps1) + 1.0);
+  const lum = prog(t, A.dons - 0.03, A.dons + 0.8);
   const sx = Math.cos(t * 2.6);
   return (
     <>
@@ -277,8 +282,8 @@ const Scene6: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 7 : bâtiment contre enseignement — la grande église s'éteint, la Bible reste allumée ——————
 const Scene7: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s7 + 0.1, T.s7 + 1.2);
-  const eteint = prog(t, A.mature - 0.2, A.mature + 2.2);
-  const bib = prog(t, A.enseignements - 0.4, A.enseignements + 0.6);
+  const eteint = prog(t, A.mature - 0.03, A.mature + 2.2);
+  const bib = prog(t, A.enseignements - 0.03, A.enseignements + 0.6);
   const brille = 1 - eteint;
   return (
     <>
@@ -292,8 +297,8 @@ const Scene7: React.FC<{t: number}> = ({t}) => {
       <AuSol x={540} scale={1.1} opacity={Math.max(0.0, bib)}>
         <Bible trace={bib} />
       </AuSol>
-      <Mot x={540} y={790} t="BIBLIQUE ?" couleur={C.blanc} taille={46} o={prog(t, A.bibliques - 0.15, A.bibliques + 0.25)} />
-      <Mot x={540} y={870} t="DISPENSATIONNEL ?" couleur={C.blanc} taille={46} o={prog(t, A.dispensationnels - 0.15, A.dispensationnels + 0.25)} />
+      <Mot x={540} y={790} t="BIBLIQUE ?" couleur={C.blanc} taille={46} o={prog(t, A.bibliques - 0.03, A.bibliques + 0.25)} />
+      <Mot x={540} y={870} t="DISPENSATIONNEL ?" couleur={C.blanc} taille={46} o={prog(t, A.dispensationnels - 0.03, A.dispensationnels + 0.25)} />
     </>
   );
 };
@@ -301,7 +306,7 @@ const Scene7: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 8 : un instrument entre les mains de Dieu ——————————————————————
 const Scene8: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s8 + 0.1, T.s8 + 1.2);
-  const ins = prog(t, A.instrument - 0.6, A.instrument + 0.6);
+  const ins = prog(t, A.instrument - 0.03, A.instrument + 0.6);
   return (
     <>
       <g opacity={e * (1 - ins)}>
@@ -345,9 +350,9 @@ const VENTS: [number, number, number][] = [
 ];
 const Scene9: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s9 + 0.1, T.s9 + 1.2);
-  const loc = prog(t, A.scene9 + 3.6, A.scene9 + 4.6); // « ton Église locale »
-  const vent = prog(t, A.emporte - 0.9, A.emporte - 0.2);
-  const stable = prog(t, A.stable - 0.3, A.stable + 0.8);
+  const loc = prog(t, M('ÉGLISE', A.scene9 + 2) - 0.03, M('ÉGLISE', A.scene9 + 2) + 0.9); // « ton Église locale »
+  const vent = prog(t, A.emporte - 0.03, A.emporte + 0.7);
+  const stable = prog(t, A.stable - 0.03, A.stable + 0.8);
   const rafale = vent * (1 - stable);
   const bal = Math.sin(t * 2.2) * 16 * rafale + Math.sin(t * 3.7) * 6 * rafale;
   const dx = Math.sin(t * 1.3) * 70 * rafale;
@@ -396,7 +401,7 @@ const Scene10: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s10 + 0.1, T.s10 + 1.2);
   const a = A.assis - 0.2;
   const b = A.maturefin;
-  const toit = prog(t, b - 0.2, b + 0.8);
+  const toit = prog(t, b - 0.03, b + 0.8);
   const s = 0.48;
   return (
     <>
@@ -425,10 +430,10 @@ const Scene10: React.FC<{t: number}> = ({t}) => {
 
 // ——— Scène 10 b : des hommes donnés comme des dons ; l'unité de la foi ——————————
 const Scene10b: React.FC<{t: number}> = ({t}) => {
-  const u = prog(t, A.unite - 0.3, A.unite + 1.0);
+  const u = prog(t, A.unite - 0.03, A.unite + 1.0);
   return (
     <>
-      <Cinq t={t} d0={T.s10b} allume={(i) => prog(t, A.humains2 - 0.3 + 0.2 * i, A.humains2 + 0.4 + 0.2 * i)} s={0.3} />
+      <Cinq t={t} d0={T.s10b} allume={(i) => prog(t, A.humains2 - 0.03 + 0.2 * i, A.humains2 + 0.4 + 0.2 * i)} s={0.3} />
       {u > 0 && (
         <g style={{filter: `drop-shadow(0 0 8px ${C.or})`}}>
           <path d={`M ${RANG5[0]} ${SOL - 250} L ${RANG5[4]} ${SOL - 250}`} stroke={C.or} strokeWidth={4} strokeLinecap="round" pathLength={1} strokeDasharray={1} strokeDashoffset={1 - u} opacity={0.85} />
@@ -448,7 +453,7 @@ const PILIERS: [string, string[]][] = [
 const XP = [210, 420, 660, 870];
 const Scene11: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s11 + 0.2, T.s11 + 1.2);
-  const toit = prog(t, A.piliers - 0.2, A.piliers + 0.9);
+  const toit = prog(t, A.piliers - 0.03, A.piliers + 0.9);
   const hP = 330;
   return (
     <>
@@ -457,7 +462,7 @@ const Scene11: React.FC<{t: number}> = ({t}) => {
         <rect x={130} y={SOL - 18} width={820} height={18} rx={3} fill={C.or} fillOpacity={0.08} stroke={C.or} strokeWidth={3} opacity={0.7} />
       </g>
       {PILIERS.map(([an, lab], i) => {
-        const p = prog(t, A[an] - 0.2, A[an] + 0.6);
+        const p = prog(t, A[an] - 0.03, A[an] + 0.6);
         return (
           <g key={i} opacity={p}>
             <g style={{filter: `drop-shadow(0 0 7px ${C.or})`}}>
@@ -492,7 +497,7 @@ const Scene11: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 11 b : l'autorité spirituelle établie sur toi ——————————————————
 const Scene11b: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s11b + 0.1, T.s11b + 1.0);
-  const au = prog(t, A.autorites - 0.3, A.autorites + 0.8);
+  const au = prog(t, A.autorites - 0.03, A.autorites + 0.8);
   return (
     <>
       <Lueur x={600} y={SOL - 250} rx={200} ry={260} couleur={C.or} o={0.1 * au} />
@@ -510,7 +515,7 @@ const Scene11b: React.FC<{t: number}> = ({t}) => {
 const HP: [number, number][] = [0, 1].flatMap((r) => [0, 1, 2, 3, 4].map((c) => [170 + c * 185, 880 + r * 260] as [number, number]));
 const Scene12: React.FC<{t: number}> = ({t}) => {
   const choisi = 7;
-  const un = prog(t, A.un - 0.2, A.un + 0.6);
+  const un = prog(t, A.un - 0.03, A.un + 0.6);
   return (
     <>
       <Lueur x={HP[choisi][0]} y={HP[choisi][1]} rx={150} ry={120} couleur={C.or} o={0.12 * un} />
@@ -537,8 +542,8 @@ const TROUPEAU: [number, number][] = [
 ];
 const Scene13: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s13 + 0.1, T.s13 + 1.2);
-  const ber = prog(t, A.berger - 0.3, A.berger + 0.7);
-  const lien = prog(t, A.voixberger - 0.3, A.voixberger + 0.9);
+  const ber = prog(t, A.berger - 0.03, A.berger + 0.7);
+  const lien = prog(t, A.voixberger - 0.03, A.voixberger + 0.9);
   const xb = 820;
   return (
     <>
@@ -568,7 +573,7 @@ const Scene13: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 14 : la trompette ——————————————————————————————————————
 const Scene14: React.FC<{t: number}> = ({t}) => {
   const tr = prog(t, T.s14 + 0.2, T.s14 + 1.4);
-  const son = prog(t, A.trompette - 0.2, A.trompette + 0.6);
+  const son = prog(t, A.trompette - 0.03, A.trompette + 0.6);
   return (
     <>
       <Lueur x={540} y={1060} rx={260} ry={120} couleur={C.or} o={0.06 * tr + 0.06 * son} />
@@ -615,23 +620,23 @@ const Scene15: React.FC<{t: number}> = ({t}) => {
       <AuSol x={x} scale={0.42} opacity={e}>
         <Bonhomme pose={marche(t * 5)} couleur={C.gris} sens={sens} />
       </AuSol>
-      <Mot x={540} y={790} t="SANS REPÈRE" couleur={C.gris} taille={40} o={prog(t, A.repere - 0.2, A.repere + 0.2)} ecrit={prog(t, A.repere - 0.1, A.repere + 0.6)} />
-      <Mot x={540} y={860} t="SANS COUVERTURE" couleur={C.gris} taille={40} o={prog(t, A.couverture - 0.2, A.couverture + 0.2)} ecrit={prog(t, A.couverture - 0.1, A.couverture + 0.7)} />
+      <Mot x={540} y={790} t="SANS REPÈRE" couleur={C.gris} taille={40} o={prog(t, A.repere - 0.03, A.repere + 0.2)} ecrit={prog(t, A.repere - 0.03, A.repere + 0.6)} />
+      <Mot x={540} y={860} t="SANS COUVERTURE" couleur={C.gris} taille={40} o={prog(t, A.couverture - 0.03, A.couverture + 0.2)} ecrit={prog(t, A.couverture - 0.03, A.couverture + 0.7)} />
     </>
   );
 };
 
 // ——— Scène 16 : « QUI TE CONNAÎT ? » seul, en or, au centre ——————————————
-const Scene16: React.FC<{t: number}> = ({t}) => <Mot x={540} y={980} t="QUI TE CONNAÎT ?" couleur={C.or} taille={70} o={prog(t, A.connait - 0.1, A.connait + 0.3)} esp={0.12} />;
+const Scene16: React.FC<{t: number}> = ({t}) => <Mot x={540} y={980} t="QUI TE CONNAÎT ?" couleur={C.or} taille={70} o={prog(t, A.connait - 0.03, A.connait + 0.3)} esp={0.12} />;
 
 // ——— Scène 17 : les réseaux sociaux — dizaines de pasteurs en direct, puis la fiche de profil ——————
 const GRILLE: [number, number][] = [0, 1, 2, 3, 4].flatMap((r) => [0, 1, 2, 3].map((c) => [-120 + c * 80, -240 + r * 100] as [number, number]));
 const Scene17: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s17 + 0.1, T.s17 + 1.0);
-  const fiche = prog(t, A.enligne2 - 0.8, A.enligne2 - 0.2);
+  const fiche = prog(t, A.enligne2 - 0.03, A.enligne2 + 0.5);
   const cy = 1000;
   const ligne = (y: number, txt: string, a: number) => (
-    <text x={540} y={cy + y} textAnchor="middle" fontFamily={MONO} fontWeight={700} fontSize={22} letterSpacing="0.06em" fill={C.texte} opacity={prog(t, a - 0.15, a + 0.25)}>
+    <text x={540} y={cy + y} textAnchor="middle" fontFamily={MONO} fontWeight={700} fontSize={22} letterSpacing="0.06em" fill={C.texte} opacity={prog(t, a - 0.03, a + 0.25)}>
       {txt}
     </text>
   );
@@ -661,7 +666,7 @@ const Scene17: React.FC<{t: number}> = ({t}) => {
           <circle cx={540} cy={cy - 170} r={46} fill="none" stroke={C.gris} strokeWidth={4} />
           <circle cx={540} cy={cy - 182} r={16} fill={C.gris} />
           <path d={`M ${540 - 28} ${cy - 140} C ${540 - 28} ${cy - 166} ${540 + 28} ${cy - 166} ${540 + 28} ${cy - 140}`} fill={C.gris} />
-          {ligne(-60, 'PÈRE SPIRITUEL : EN LIGNE', A.enligne2 - 0.4)}
+          {ligne(-60, 'PÈRE SPIRITUEL : EN LIGNE', A.enligne2 + 0.1)}
           <line x1={400} y1={cy - 20} x2={680} y2={cy - 20} stroke={C.gris} strokeWidth={1} opacity={0.4 * fiche} />
           {ligne(30, 'TÊTE-À-TÊTE : 0', A.tete)}
           <line x1={400} y1={cy + 70} x2={680} y2={cy + 70} stroke={C.gris} strokeWidth={1} opacity={0.4 * prog(t, A.tete, A.tete + 0.3)} />
@@ -675,7 +680,7 @@ const Scene17: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 18 : l'orgueil — une couronne grise, il tourne le dos au berger ——————————————
 const Scene18: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s18 + 0.1, T.s18 + 1.2);
-  const c = prog(t, A.orgueil - 0.2, A.orgueil + 0.7);
+  const c = prog(t, A.orgueil - 0.03, A.orgueil + 0.7);
   const s = 0.46;
   return (
     <>
@@ -701,7 +706,7 @@ const Scene18: React.FC<{t: number}> = ({t}) => {
 // ——— Scène 18 b : il a donné les uns comme pasteurs pour notre perfectionnement ——————————
 const Scene18b: React.FC<{t: number}> = ({t}) => {
   const e = prog(t, T.s18b + 0.1, T.s18b + 1.2);
-  const p = prog(t, A.pasteurs2 - 0.3, A.pasteurs2 + 0.8);
+  const p = prog(t, A.pasteurs2 - 0.03, A.pasteurs2 + 0.8);
   return (
     <>
       <Lueur x={540} y={SOL - 200} rx={300} ry={200} couleur={C.or} o={0.04 * e + 0.08 * p} />
@@ -722,13 +727,13 @@ const Scene18b: React.FC<{t: number}> = ({t}) => {
 
 // ——— Scène 19 : tu es saint, juste et parfait en Christ ——————————————————
 const Scene19: React.FC<{t: number}> = ({t}) => {
-  const lum = lerp(0.35, 1, Math.max(prog(t, A.saint - 0.2, A.saint + 0.6) * 0.45, prog(t, A.juste - 0.2, A.juste + 0.6) * 0.72, prog(t, A.parfait - 0.2, A.parfait + 0.8)));
+  const lum = lerp(0.35, 1, Math.max(prog(t, A.saint - 0.03, A.saint + 0.6) * 0.45, prog(t, A.juste - 0.03, A.juste + 0.6) * 0.72, prog(t, A.parfait - 0.03, A.parfait + 0.8)));
   const o = prog(t, T.s19, T.s19 + 0.8);
   return (
     <>
       <Rayon id="r19" x={540} yBas={SOL} intensite={lum * o} largeurHaut={160} largeurBas={900} />
       <AuSol x={540} scale={0.62} opacity={o}>
-        <Bonhomme pose={P(pose('debout'), LEVE_TETE, prog(t, A.saint - 0.3, A.saint + 0.8))} halo />
+        <Bonhomme pose={P(pose('debout'), LEVE_TETE, prog(t, A.saint - 0.03, A.saint + 0.8))} halo />
       </AuSol>
     </>
   );
@@ -781,7 +786,7 @@ export const Predication06: React.FC = () => {
       )}
       <FonduNoir coupures={Object.values(T).concat([CARTE])} debut={0} finNoir={NOIR} />
       <TexteHaut phrases={PHRASES} coupure={CARTE - 0.05} />
-      <RefOr texte="ÉPHÉSIENS 4:14" de={A.emporte} a={finPhrase(A.emporte)} top={530} />
+      <RefOr texte="ÉPHÉSIENS 4:14" de={A.emporte + 0.07} a={finPhrase(A.emporte)} top={530} />
       <BandeauMeditation fin={CARTE} />
       <CarteMidigrad debut={CARTE} />
     </AbsoluteFill>
