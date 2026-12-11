@@ -12,7 +12,7 @@ NOM = os.path.splitext(os.path.basename(pjson))[0]
 # silences insérés dans la voix (instant dans la voix d'origine, durée) : même liste que --pause de preparer.py
 PAUSES = {"p04": [(287.55, 1.0)]}.get(NOM, [])  # p04 : « Personne. » seul à l'écran ~2 s
 # (finVoix du json est déjà décalé par les pauses)
-CARTE = fin_voix + {"p03": 1.4, "p04": 1.4, "p05": 0.95}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
+CARTE = fin_voix + {"p03": 1.4, "p04": 1.4, "p05": 0.95, "p06": 0.9}.get(NOM, 0.25); DUREE = CARTE + 3 + 1  # carte MIDIGRAD 3 s + 1 s de noir
 voix = next(os.path.join(dossier, f) for f in ("voix.wav", "voix.mp3") if os.path.exists(os.path.join(dossier, f)))
 
 # (fichier, instant, durée max, volume linéaire, fondu de sortie) — une liste par prédication (nom du json : p01, p02…)
@@ -73,6 +73,22 @@ def bruitages(n):
             ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                  # carte MIDIGRAD
             # MANQUANTS (voir sons/LISTE.md) : armoire.mp3 (≈ A["cachee"], A["placard"]), serpent.mp3 (≈ A["brulant"]),
             # chaine-brisee.mp3 (≈ A["ote"])
+        ]
+    if n == "p06":
+        return [
+            ("magie-lumiere", A["enseignants"] - 0.2, 2.5, 0.16, 1.0),  # l'enseignant s'allume dans la fenêtre
+            ("magie-lumiere", A["tetelestai"] - 0.2, 3.0, 0.18, 1.0),   # TETELESTAI en or
+            ("magie-lumiere", A["verset1"] - 0.4, 3.0, 0.18, 1.0),      # carte Éphésiens 4:11-12
+            ("magie-lumiere", A["enseignements"] - 0.4, 2.5, 0.16, 1.0),# la Bible reste allumée
+            ("magie-lumiere", A["instrument"] - 0.5, 3.0, 0.18, 1.0),   # les mains de lumière
+            ("vent-doux", A["emporte"] - 0.9, 3.0, 0.22, 1.2),          # tout vent de doctrine
+            ("magie-lumiere", A["stable"] - 0.3, 2.5, 0.16, 1.0),       # dans l'Église, stable
+            ("magie-lumiere", A["piliers"] - 0.2, 2.5, 0.18, 1.0),      # le toit sur les quatre piliers
+            ("magie-lumiere", A["un"] - 0.2, 2.5, 0.16, 1.0),           # un seul haut-parleur s'allume
+            ("magie-lumiere", A["voixberger"] - 0.3, 2.5, 0.16, 1.0),   # la ligne de lumière brebis-berger
+            ("magie-lumiere", A["saint"] - 0.2, 3.0, 0.2, 1.2),         # SAINT, JUSTE, PARFAIT
+            ("logo-reveal", CARTE, 3.0, 0.22, 1.2),                     # carte MIDIGRAD
+            # MANQUANTS (voir sons/LISTE.md) : trompette.mp3 (≈ A["trompette"])
         ]
     if n == "p05":
         return [

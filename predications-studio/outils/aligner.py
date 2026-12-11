@@ -9,7 +9,7 @@ CH = {"3": "trois", "13": "treize", "50": "cinquante", "20": "vingt", "19": "dix
       "12": "douze", "9": "neuf", "5": "cinq", "36": "trente-six", "16": "seize", "31": "trente et un", "237": "deux cent trente-sept", "6": "six",
       "71": "soixante et onze", "30": "trente", "80": "quatre-vingts", "90": "quatre-vingt-dix",
       "678": "six cent soixante-dix-huit", "847": "huit cent quarante-sept", "999": "neuf cent quatre-vingt-dix-neuf",
-      "2": "deux", "42": "quarante-deux", "24": "vingt-quatre", "25": "vingt-cinq"}
+      "2": "deux", "42": "quarante-deux", "24": "vingt-quatre", "25": "vingt-cinq", "4": "quatre", "11": "onze"}
 raw = subprocess.run(["ffmpeg", "-v", "error", "-i", voix, "-ar", "16000", "-ac", "1", "-f", "f32le", "-"], capture_output=True, check=True).stdout
 audio = np.frombuffer(raw, dtype=np.float32)
 proc = Wav2Vec2Processor.from_pretrained(MOD); model = Wav2Vec2ForCTC.from_pretrained(MOD).eval()

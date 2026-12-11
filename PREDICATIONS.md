@@ -83,3 +83,4 @@ Références visuelles : `reference/reference.mp4`, `reference/reference-planche
 | 03 | La facture (méditation) | 2 Corinthiens 5:19 ; Romains 5:19-20 ; Romains 6:1 |
 | 04 | Tetelestai (méditation) | Jean 3:36 ; Matthieu 23:27 ; Nombres 21:8-9 ; Éphésiens 2:8-9 |
 | 05 | N'abandonnons pas nos assemblées (méditation) | Hébreux 10:24-25 ; Actes 2:42 |
+| 06 | Ne néglige pas ton Église locale (méditation) | Éphésiens 4:11-12 ; Éphésiens 4:12 ; Éphésiens 4:13 ; Éphésiens 4:14 |
